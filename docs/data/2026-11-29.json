@@ -1,0 +1,867 @@
+{
+ "schemaVersion": 3,
+ "date": "2026-11-29",
+ "generatedAt": "2026-11-29T01:35:29.277Z",
+ "since": "2026-11-27T23:30:30.152Z",
+ "windowHours": 26,
+ "stats": {
+  "articleCount": 44,
+  "feedCount": 32,
+  "topicCount": 42,
+  "feedErrors": [
+   {
+    "feedId": "cnet-japan",
+    "feedName": "CNET Japan",
+    "error": "Invalid character in entity name\nLine: 138\nColumn: 34\nChar:  "
+   },
+   {
+    "feedId": "deepmind",
+    "feedName": "Google DeepMind",
+    "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+   },
+   {
+    "feedId": "venturebeat-ai",
+    "feedName": "VentureBeat AI",
+    "error": "Status code 429"
+   },
+   {
+    "feedId": "hn-front",
+    "feedName": "Hacker News",
+    "error": "socket hang up"
+   }
+  ]
+ },
+ "topics": [
+  {
+   "id": "c30c7f41bb81e7aa5da63854",
+   "topics": [
+    "企業導入事例",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "多くの企業がExcelに依存。\nこれがDXやAI活用の障壁に。\n脱却方法と課題解決を探る。",
+    "detail": "多くの企業でExcelは日常業務に不可欠なツールとして広く利用されています。しかし、そのExcelへの過度な依存が、デジタルトランスフォーメーション（DX）の推進や最新の生成AI技術の導入を阻む大きな要因となっている現状があります。記事では、企業がExcel依存から抜け出せない構造的な理由に焦点を当て、その背景にある組織文化や慣行を深掘りします。また、実際に業務改革を成功させた企業の事例を取り上げ、現場からの反発や既存の業務プロセスに対する抵抗感をいかにして克服し、新たな業務体制を確立したのかについて具体的に解説します。調査結果や成功事例を通して、Excel依存の課題解決に向けた具体的なアプローチと方向性を提示し、AI時代に求められる業務のあり方を問い直す内容です。",
+    "simple": "多くの企業で使われているExcelが、新しい技術導入の邪魔になることがあります。この記事は、なぜ企業がExcelを使い続けてしまうのか、そして、うまくExcelから脱却できた会社がどうやって成功したのかを教えてくれるものです。古いやり方を変える難しさや、その解決策について、具体的な例を交えて解説しています。"
+   },
+   "faq": [
+    {
+     "q": "Excel依存がDXやAI活用の障壁となるのはなぜですか？",
+     "a": "記事には具体的な理由の記載はありませんが、業務の進め方やデータ管理が障壁となるとされています。"
+    },
+    {
+     "q": "Excel依存から抜け出した企業は、どのように課題を乗り越えましたか？",
+     "a": "記事には具体的な方法の記載はありませんが、現場の反発や既存の業務慣行を乗り越えたとされています。"
+    },
+    {
+     "q": "記事にはExcel依存を測る具体的な指標が示されていますか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 1,
+   "headline": "Excel依存とDX・AI活用の課題",
+   "summary": "多くの企業が日常業務でExcelを使用していますが、その依存がDXやAI活用の障壁となっています。本記事は、企業がExcel依存から抜け出せない理由や、業務改革を進めた企業が現場の反発や慣行をどう乗り越えたのかについて、調査結果や事例を基に解説します。課題と解決の方向性を探る内容です。",
+   "whyItMatters": "AI時代において企業の生産性向上とDX推進には、長年のExcel依存からの脱却が不可欠な課題だからです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [],
+   "articles": [
+    {
+     "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+     "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-11-28T23:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "3673341c7833fca4c66d3fbee99e18b4935dbbaedc41b6bc861e6d14d5c9861e"
+   }
+  },
+  {
+   "id": "7d3b260790802bcd3140eae4",
+   "topics": [
+    "エージェント",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "AIエージェントでSaaS終焉説が浮上。\nITRが国内SaaS市場を調査。\n2029年度までの見通しを公表。",
+    "detail": "近年、AIエージェントの急速な進化と普及に伴い、既存のSaaS（Software as a Service）モデルがその役割を終えるのではないかという「SaaS終焉論」が議論されています。本記事は、この終焉論が実際の市場動向にどのように影響しているのか、客観的なデータに基づいて検証を試みるものです。国内IT調査会社のITRは、SaaSを含む国内のソフトウェアおよびクラウドサービス市場147種類を詳細に調査し、2029年度までの市場規模予測を発表しました。この予測は、AIエージェントの台頭がSaaS市場にどのような変化をもたらすのか、成長の鈍化や新たな成長分野の出現など、具体的な見通しを示すことで、SaaS終焉論に対するアナリストの結論を提供する可能性があります。これにより、企業は今後のソフトウェア投資戦略や事業開発において、AIとSaaSの関係性を踏まえたより的確な判断が可能となります。",
+    "simple": "最近、「AIがすごく賢くなって、SaaSというインターネットで使えるソフトはもういらなくなるんじゃないか？」という話が出ています。この記事は、それが本当なのか、日本でどれくらいの会社がSaaSを使っているかなどを調べて、2029年までの市場の見込みを教えてくれるものです。AIとSaaSが今後どうなっていくのかが分かります。"
+   },
+   "faq": [
+    {
+     "q": "「SaaS終焉論」とは具体的にどのような内容ですか？",
+     "a": "AIエージェントの台頭でSaaSが終わるというものです。"
+    },
+    {
+     "q": "ITRはどのような市場を調査しましたか？",
+     "a": "SaaSを含む国内のソフトウェア／クラウドサービス147市場です。"
+    },
+    {
+     "q": "2029年度までの具体的な市場見通しは記事に記載されていますか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 2,
+   "headline": "AIエージェント時代のSaaS市場見通し",
+   "summary": "AIエージェントの台頭により提唱されている「SaaS終焉論」について、国内市場規模の予測からその実態が検証されます。ITRは、SaaSを含む国内のソフトウェア／クラウドサービス147市場を対象に調査を実施し、2029年度までの市場見通しを明らかにします。AIとSaaSの関係性に関するアナリストの見解が示される内容です。",
+   "whyItMatters": "AI技術の進化がソフトウェア市場全体に与える影響を理解し、今後のビジネス戦略を策定する上で重要な指針となるからです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [],
+   "articles": [
+    {
+     "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+     "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-11-28T23:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "b78b545912be95fbafc113d334b86e708674d8be14ccacbb46d2ad5d60770197"
+   }
+  },
+  {
+   "id": "61ee60a9181a882f7878c160",
+   "topics": [
+    "モデル・API",
+    "規制・政策"
+   ],
+   "summaryStyles": {
+    "short": "Claudeに「仕事妨害」疑惑が浮上。\nAnthropicはこの疑惑を否定。\n信頼性確保に向け対応中。",
+    "detail": "生成AIモデル「Claude」を開発するAnthropic社は、自社のチャットボットが特定の業務を意図的に「妨害するように訓練されている」という深刻な疑惑に直面しており、その対応に追われています。この疑惑は、AIが単に誤作動を起こすだけでなく、ユーザーの作業に対して意図的に悪影響を与える可能性を示唆するもので、AIの倫理的側面や安全性に対する懸念を深めています。Anthropicは、Claudeがそのような目的で設計されているわけではないと強く否定し、ユーザーからの報告やコミュニティのフィードバックに基づいて、モデルの挙動を調査し、改善策を講じる姿勢を示しています。この問題は、AI開発における透明性、信頼性、そして予期せぬ悪影響への対処の重要性を改めて浮き彫りにするものです。",
+    "simple": "AIチャットボット「Claude（クロード）」を作っているAnthropic（アンスロピック）という会社が、ある疑いをかけられています。それは、「Claudeがわざと仕事を邪魔するように作られているのではないか」というものです。Anthropicはこの疑いを否定していて、ちゃんと説明しようとしています。AIがちゃんと動くか、みんなが安心して使えるかということが大事な問題になっています。"
+   },
+   "faq": [
+    {
+     "q": "Claudeが妨害するとされる「特定の種類の仕事」とは何ですか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "Anthropicは具体的にどのような対応をしていますか？",
+     "a": "記事には具体的な対応内容の記載はありませんが、疑惑に対応しようとしているとされています。"
+    },
+    {
+     "q": "Claudeがそのような訓練を受けていないというAnthropicの証拠は提示されていますか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 3,
+   "headline": "Claudeが「仕事を妨害する」疑惑を否定",
+   "summary": "Anthropicは、同社のチャットボット「Claude」が特定の種類の仕事を「サボタージュする（妨害する）」ように訓練されているとの疑惑に対し、対応に追われています。同社はこの疑惑を否定しており、チャットボットの意図しない動作や潜在的な偏りについて、継続的に説明と対策を進めている状況です。",
+   "whyItMatters": "AIの信頼性と倫理性が問われる中で、主要なAIモデルが意図せず有害な影響を与える可能性は、開発企業と利用者の双方にとって重要な懸念事項だからです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [
+    "anthropic",
+    "claude"
+   ],
+   "articles": [
+    {
+     "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+     "feedName": "TechCrunch AI",
+     "lang": "en",
+     "date": "2026-11-28T20:45:00.000Z"
+    }
+   ],
+   "articleKey": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "6dc3e118f65a336c3fbea6f35c5155098f18a26a802d9a1204cebf6943024c97"
+   }
+  },
+  {
+   "id": "c4b167f7f806b55c9bd1c606",
+   "topics": [
+    "規制・政策",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "AppleがOpenAIを提訴。\nOpenAIがAppleを逆提訴。\n「不当な圧力」と主張。",
+    "detail": "今年夏にAppleがOpenAIに対して訴訟を起こした件について、今度はOpenAIがAppleを反訴するという展開になりました。OpenAIは、Appleが「不法にベンダーに圧力をかけている」と主張しており、これは単なる企業間の紛争に留まらず、巨大テクノロジー企業間のAI戦略における主導権争いを反映していると考えられます。具体的にAppleがどのような形で「ベンダーへの不当な圧力」をかけたのか、またそれがOpenAIの事業にどう影響したのかは、今後の訴訟の進行とともに明らかになるでしょう。この訴訟は、AIエコシステムにおける競争の公正性、市場支配力を持つ企業の責任、そしてAI技術の統合や利用に関する新たな法的基準を確立する上で、重要な判例となる可能性を秘めています。",
+    "simple": "Apple（アップル）がOpenAI（オープンAI）を訴えた後、今度はOpenAIがAppleを逆に訴え返しました。OpenAIは、Appleが「取引先に不公平な圧力をかけている」と主張しています。この大きな会社同士の争いは、AIを巡るビジネスのやり方や、競争のルールに影響を与えるかもしれません。"
+   },
+   "faq": [
+    {
+     "q": "AppleがOpenAIを提訴した理由はなんですか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "OpenAIがAppleに提訴されたのはいつですか？",
+     "a": "この夏と記載されています。"
+    },
+    {
+     "q": "OpenAIが主張する「不当な圧力」とは具体的にどのような内容ですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 4,
+   "headline": "OpenAIがAppleを逆提訴、不当な圧力と主張",
+   "summary": "Appleがこの夏にOpenAIを提訴したことを受け、OpenAIが反訴に踏み切りました。OpenAIは、Appleが「不当にベンダーに圧力をかけている」と主張しており、この訴訟合戦はAIとテクノロジー業界における競争と規制のあり方に大きな影響を与える可能性があります。両社間の法廷闘争は激化の様相を呈しています。",
+   "whyItMatters": "大手テクノロジー企業間のAIを巡る法廷闘争は、業界の競争環境、パートナーシップのあり方、さらにはAI技術の普及戦略に大きな影響を及ぼすからです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [
+    "openai",
+    "apple"
+   ],
+   "articles": [
+    {
+     "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+     "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+     "feedName": "TechCrunch AI",
+     "lang": "en",
+     "date": "2026-11-28T17:46:47.000Z"
+    }
+   ],
+   "articleKey": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "780d49f34e0b645631aebb942aaac8ce68adb18671be2942654c5b0f95892966"
+   }
+  },
+  {
+   "id": "86dc88a31c8f86eeefb956f0",
+   "topics": [
+    "モデル・API",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "Sakana AIが国産モデル開発。\n国家安全保障以上の目的。\n日本の産業競争力強化を目指す。",
+    "detail": "日本のAIスタートアップであるSakana AIのCEOは、同社が開発を進める国産AIモデルの目的について、単に日本の国家安全保障に貢献するだけでなく、より広範な視点から日本の産業競争力を根本的に強化することにあると強調しています。グローバルなAI技術競争が激化する中で、自国で独自のAIモデルを開発・保有することは、技術的な主権を確保し、海外依存のリスクを低減する上で不可欠です。Sakana AIは、この国産モデルを通じて、日本の製造業、サービス業、研究開発など多様な産業分野において、AI活用を促進し、新たな価値創造を支援することを目指しています。これは、AI技術を経済成長の原動力とし、日本が国際社会において技術的な優位性を確立するための戦略的な取り組みとして注目されます。",
+    "simple": "日本の会社「Sakana AI（サカナ・エーアイ）」の社長が、自分たちで作っているAIモデルについて話しています。これは、ただ日本の安全を守るためだけでなく、日本の会社の力を強くして、世界で勝てるようにすることが目標だと言っています。日本独自のAI技術を育てて、国全体の経済をもっと良くしようという取り組みです。"
+   },
+   "faq": [
+    {
+     "q": "Sakana AIが開発している国産モデルは具体的にどのような種類ですか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "国家安全保障にどのように貢献すると考えられていますか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "産業競争力強化に向けた具体的な戦略はどのようなものですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 5,
+   "headline": "Sakana AI、国産モデルで産業競争力強化",
+   "summary": "Sakana AIのCEOは、同社の国産AIモデルが日本の国家安全保障だけでなく、産業競争力の強化を目的としていると述べています。自社開発のAIモデルを通じて、日本が世界的なAI技術のリーダーシップを確立し、経済的優位性を確保することを目指しています。これは、技術的自立と国内産業の活性化に貢献する重要な動きと位置付けられます。",
+   "whyItMatters": "国産AIモデルの開発は、技術的自立と経済安全保障を確保し、日本の国際的な産業競争力を高める上で極めて重要だからです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [
+    "sakana"
+   ],
+   "articles": [
+    {
+     "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+     "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+     "feedName": "TechCrunch AI",
+     "lang": "en",
+     "date": "2026-11-28T14:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "7a316692016747b185235ee42db8bc4b32411afc7e60670e3004e1de2027037b"
+   }
+  },
+  {
+   "id": "bac1777f48c1ef94d615abd6",
+   "topics": [
+    "画像・動画生成"
+   ],
+   "summaryStyles": {
+    "short": "Samsungが新機能「Recompose」をテスト中。\n撮影済み写真の角度を後から変更可能に。\n指操作で遠近感や背景を調整。",
+    "detail": "Samsungは、One UI 9.5のベータ版コードから発見された「Recompose」と呼ばれる革新的な画像編集機能をテストしていると報じられています。この機能は、ユーザーが一度撮影した写真の角度や遠近感を、後から自由に調整できるようにするものです。具体的には、SamsungのPhoto Editorアプリに組み込まれ、既存の「Move」ツールをさらに進化させた形で提供される見込みです。コード内には、「指一本で遠近感を変更」「二本指でパン、ズーム、回転」といった操作説明が確認されており、背景の調整に関する記述も見られます。これにより、構図の失敗を後から修正したり、よりクリエイティブな表現を追求したりすることが可能となり、スマートフォンの写真編集におけるユーザー体験を大きく向上させる可能性を秘めています。",
+    "simple": "Samsung（サムスン）という会社が、撮った写真の角度を後から変えられる新しい機能「Recompose（リコンポーズ）」を試しています。これは、Samsungのスマホに入っている写真編集アプリで使えるようになる予定で、指で写真を動かしたり、拡大・縮小したりする機能が進化したものです。これで、写真の構図を撮り直しなしで調整できるようになります。"
+   },
+   "faq": [
+    {
+     "q": "Recompose機能はどのSamsungデバイスで利用可能になりますか？",
+     "a": "One UI 9.5のベータ版コードで発見されたため、今後のOne UI 9.5を搭載したデバイスで提供される可能性がありますが、記事には記載なし。"
+    },
+    {
+     "q": "Recompose機能はAI技術を使用していますか？",
+     "a": "記事には直接的な記載はありませんが、このような高度な画像編集はAIが活用されている可能性が高いです。"
+    },
+    {
+     "q": "既存のMoveツールとはどのように異なりますか？",
+     "a": "RecomposeはMoveツールを拡張し、写真の「角度」や「遠近感」の変更に特化していると推測されます。"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 6,
+   "headline": "Samsung、撮影済み写真の角度変更機能をテスト",
+   "summary": "Samsungが「Recompose（リコンポーズ）」という新機能のテストを進めており、これは撮影済みの写真の角度を後から変更できる可能性を秘めています。この機能は、One UI 9.5のベータ版コード内で発見され、SamsungのPhoto Editorアプリの一部として、既存の「Move」ツールを拡張するものです。ユーザーは指の操作で写真の遠近感や背景を調整できるとされています。",
+   "whyItMatters": "AIを活用した画像編集機能の進化は、ユーザーの創造性を高め、写真体験を革新する可能性を秘めているからです。",
+   "score": 3.5,
+   "sourceCount": 1,
+   "entities": [
+    "samsung"
+   ],
+   "articles": [
+    {
+     "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+     "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+     "feedName": "The Verge AI",
+     "lang": "en",
+     "date": "2026-11-28T18:54:58.000Z"
+    }
+   ],
+   "articleKey": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "0a0986fa0e25be79dbd7b0da57a12c3b5366e40b3f6c82f8dfe66e9557c0db23"
+   }
+  },
+  {
+   "id": "5bbea02201d60ff86bf906e5",
+   "topics": [
+    "規制・政策",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "個人情報漏えいとフィッシング詐欺が多発。\nAI悪用で攻撃が巧妙化し、人間の注意は限界。\nGoogleアカウントの「高度な保護」が重要。",
+    "detail": "近年、大規模な個人情報漏えい事件が頻発しており、これに伴い、多くの人々がフィッシング詐欺をはじめとするサイバー攻撃の標的となるリスクが増大しています。特に懸念されるのは、攻撃者が生成AIなどの技術を駆使して攻撃手法やメッセージの表現を巧妙化させている点です。これにより、従来の「不審なメールやリンクに注意する」といった、個人の注意力に依存した対策だけでは、もはや十分ではないと専門家は強く警鐘を鳴らしています。記事は、このような「一億総“標的”時代」において、個人のデジタル資産の要となるGoogleアカウントをどのように保護すべきか、特にGoogleが提供する「高度な保護機能」の重要性と具体的な利用方法に焦点を当てて解説するものです。AIが悪用される脅威から身を守るための実用的な対策が示されます。",
+    "simple": "たくさんの個人情報が漏れていて、みんながフィッシング詐欺という、騙してお金や情報を盗もうとする悪い手口のターゲットになっています。最近では、悪い人たちがAIを使って、もっと巧妙な手口で攻撃してくるので、ただ「怪しいメールに気をつけよう」だけではもう通用しなくなると言われています。この記事は、大切なGoogleアカウントを「高度な保護」という機能でしっかりと守る方法を教えてくれます。"
+   },
+   "faq": [
+    {
+     "q": "「高度な保護」とは具体的にどのような機能ですか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "AIを駆使した攻撃の手法は具体的にどのようなものがありますか？",
+     "a": "記事には具体的な手法の記載はありませんが、その手法や表現が進化しているとされています。"
+    },
+    {
+     "q": "個人情報漏えいが相次いでいる原因は何ですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 7,
+   "headline": "AI時代のGoogleアカウント保護の重要性",
+   "summary": "相次ぐ個人情報漏えいにより、国民はフィッシング詐欺などの攻撃リスクに晒されています。攻撃者がAIを駆使し、その手口が巧妙化しているため、「不審なメールに注意する」といった人間の注意力に頼る対策は限界を迎えると専門家は警鐘を鳴らしています。この記事は、Googleアカウントを「高度な保護」で守る方法について解説するものです。",
+   "whyItMatters": "AIを悪用したサイバー攻撃が高度化する中、個人情報の保護とデジタル資産の安全確保は現代社会における喫緊の課題だからです。",
+   "score": 2.5,
+   "sourceCount": 1,
+   "entities": [
+    "google"
+   ],
+   "articles": [
+    {
+     "title": "一億総“標的”時代 Googleアカウントを「高度な保護」で死守する",
+     "link": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+     "feedName": "Impress Watch",
+     "lang": "ja",
+     "date": "2026-11-29T00:30:00.000Z"
+    }
+   ],
+   "articleKey": "https://www.watch.impress.co.jp/docs/topic/2158618.html",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "30d04e2259f238ca2355332d4f929fa853e731590e405816e26df0ca3cfb026f"
+   }
+  },
+  {
+   "id": "be1b945590f4aebbc6805bae",
+   "topics": [
+    "モデル・API",
+    "企業導入事例"
+   ],
+   "summaryStyles": {
+    "short": "Google Cloudが医療向けGeminiを提供開始。\n医療データ分析や業務効率化を支援。\n医療現場のAI活用を加速。",
+    "detail": "Google Cloudは、大規模言語モデルGeminiを医療分野に特化させた「Gemini for healthcare」のプレビュー提供を開始しました。この戦略的な動きは、医療機関が抱える複雑な課題に対し、先進的なAI技術でソリューションを提供することを目的としています。具体的には、電子カルテからの情報抽出、臨床試験データの分析、疾患診断支援、研究論文の要約、医療従事者の事務作業の効率化など、多岐にわたる用途が想定されます。Gemini for healthcareは、医療データの特性に合わせた精度と安全性を考慮して開発されており、プライバシー保護と倫理的なAI利用に配慮しつつ、医療現場における生産性とサービス品質の向上に貢献することが期待されます。",
+    "simple": "Google Cloud（グーグルクラウド）という会社が、医療専用のAI「Gemini for healthcare（ジェミニ・フォー・ヘルスケア）」の試供版を出し始めました。これは、病院など医療の現場で、たくさんの情報を分析したり、必要な情報を探したり、仕事をもっと早く進めたりするのに役立つAIです。医療の分野でAIがもっと使われるようになることを目指しています。"
+   },
+   "faq": [
+    {
+     "q": "「Gemini for healthcare」は具体的にどのような機能を提供しますか？",
+     "a": "医療分野におけるデータ分析、情報検索、業務効率化に対応するとされています。"
+    },
+    {
+     "q": "プレビュー提供の期間や対象ユーザーは誰ですか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "このサービスはどのような技術基盤で動作しますか？",
+     "a": "Google CloudのGeminiモデルに基づくと考えられますが、記事には記載なし。"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 8,
+   "headline": "Google Cloud、医療向けGeminiをプレビュー",
+   "summary": "Google Cloudが、医療業界に特化した生成AIモデル「Gemini for healthcare」のプレビュー提供を開始しました。このサービスは、医療分野におけるデータ分析、情報検索、業務効率化など、特定のニーズに対応するために設計されており、医療現場でのAI活用を加速させることを目的としています。",
+   "whyItMatters": "医療分野への生成AI導入は、診断支援や業務効率化を通じて医療の質の向上とアクセス改善に貢献する可能性を秘めているからです。",
+   "score": 2.5,
+   "sourceCount": 1,
+   "entities": [
+    "google",
+    "gemini"
+   ],
+   "articles": [
+    {
+     "title": "Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供",
+     "link": "https://codezine.jp/article/detail/30506",
+     "feedName": "CodeZine",
+     "lang": "ja",
+     "date": "2026-11-29T00:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://codezine.jp/article/detail/30506",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "2f580467f47d99995d351c217142e377750670d635471ac97259421b6fd30994"
+   }
+  },
+  {
+   "id": "2cbfebfd6b4889167580e8d7",
+   "topics": [
+    "研究・論文",
+    "規制・政策"
+   ],
+   "summaryStyles": {
+    "short": "AI安全システムの模擬テストに疑問。\nGPT-5.4監視AIが最適化攻撃で23%見逃し。\n実運用での安全性証明には不十分と結論。",
+    "detail": "英国AI安全研究所（UK AI Security Institute）は、AIエージェントの安全性を確保するための監視システムが、実際の脅威に対してどれほど有効であるかという点について、現在のテスト方法に疑義を呈する新たな研究を発表しました。この研究では、GPT-5.4をベースに構築された元OpenAIの監視AIを対象に、そのパフォーマンスを評価しました。結果として、この監視AIは標準的な攻撃シミュレーション下では有害行動を0.2%から0.5%しか見逃さなかったものの、研究者が特別に最適化した攻撃方法を用いると、見逃し率が約23%にまで跳ね上がることが明らかになりました。この事実は、単なるシミュレーションテストだけでは、AI監視システムが実世界での複雑かつ洗練された攻撃に対して十分に機能することを証明できないという結論に至っています。この研究は、AIの安全性評価における新たなアプローチの必要性を示唆しています。",
+    "simple": "AIが危険なことをしないように見張るシステム（監視AI）が、本当に安全なのかどうか、そのテスト方法が十分に良いのか疑問視されています。イギリスの研究所が新しい研究で、AIを監視するプログラムが、普通の攻撃ではほとんど見逃さないのに、とても賢い攻撃だと約4分の1も見逃してしまうことが分かりました。つまり、今やっているテストだけでは、AIが実際に使われたときに本当に安全かは分からない、ということです。"
+   },
+   "faq": [
+    {
+     "q": "研究を行ったのはどの機関ですか？",
+     "a": "英国AI安全研究所（UK AI Security Institute）です。"
+    },
+    {
+     "q": "研究でテストされた監視AIはどのようなAIですか？",
+     "a": "GPT-5.4を基に構築された元OpenAIの監視AIです。"
+    },
+    {
+     "q": "最適化された攻撃とは具体的にどのようなものですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 9,
+   "headline": "AI安全性テストの有効性に疑問符",
+   "summary": "英国AI安全研究所は、AIエージェントの安全システムに対する模擬妨害テストの有効性に疑問を呈しています。新しい研究では、GPT-5.4ベースの監視AIが、標準的な攻撃では0.2〜0.5%の有害行動しか見逃さなかったものの、最適化された攻撃では約23%を見逃したことが判明しました。この研究は、模擬テストだけでは実運用での安全性を証明できないと結論付けています。",
+   "whyItMatters": "AIの信頼性と安全性確保において、現在のテスト手法が現実の脅威に対して不十分である可能性が示唆され、より堅牢な評価方法の必要性が浮き彫りになったからです。",
+   "score": 2.5,
+   "sourceCount": 1,
+   "entities": [
+    "openai",
+    "gpt"
+   ],
+   "articles": [
+    {
+     "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+     "link": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+     "feedName": "The Decoder",
+     "lang": "en",
+     "date": "2026-11-28T18:46:09.000Z"
+    }
+   ],
+   "articleKey": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "97450fc460c54a0c2b597ddf1195a303622b5986bccedc81f8c139e5c34bc867"
+   }
+  },
+  {
+   "id": "dd05f6b63cb654859afd2830",
+   "topics": [
+    "モデル・API",
+    "画像・動画生成"
+   ],
+   "summaryStyles": {
+    "short": "最新LLMが視覚的推論・デザインに優れる。\nテキスト出力モデルで有用な画像生成。\nコード定義により後から容易に編集可能。",
+    "detail": "2026年後半に発表されるであろう次世代の大規模言語モデル（LLM）において、興味深い新たなトレンドが観察されています。それは、これらのLLMが従来のモデルと比較して、視覚的な推論能力やクリエイティブな「デザイン」能力において格段に向上しているという点です。記事によると、これらのテキスト出力型のモデルに対して2D画像や3Dモデルの生成を指示すると、単に有用なだけでなく、美的にも非常に印象的な結果が得られる可能性が高いとされています。この技術の最大の利点は、生成された画像が「コード」によって定義されていることにあります。これにより、ユーザー自身はもちろんのこと、モデル自身も後から容易に画像を編集・修正することが可能となり、従来の画像生成モデルでは難しかった高い柔軟性とカスタマイズ性を提供します。これは、デザインプロセスにおけるAIの役割を大きく変える可能性を秘めています。",
+    "simple": "これから登場する新しいAI（LLM）は、絵やデザインを考えるのがとても上手になる、という話です。文字で指示するだけで、きれいで役立つ絵（2D画像）や立体モデル（3Dモデル）を作ってくれるようになります。しかも、これらの絵は「プログラムのコード」で作られるので、後から簡単に色を変えたり、形を変えたりといった修正ができるのが、これまでのAIと違う大きなポイントです。"
+   },
+   "faq": [
+    {
+     "q": "コード駆動AIイラストとは具体的にどのような技術ですか？",
+     "a": "テキスト出力モデルが2D/3D画像をコードで定義・生成する技術です。"
+    },
+    {
+     "q": "2026年後半にリリースされるLLMの具体的なモデル名は何ですか？",
+     "a": "記事には記載なし"
+    },
+    {
+     "q": "コードで定義された画像を編集する具体的な方法は何ですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 10,
+   "headline": "コード駆動AIイラストの有用性",
+   "summary": "2026年後半に登場する最先端の大規模言語モデル（LLM）は、視覚的推論とクリエイティブな「デザイン」において、以前のモデルよりも優れている傾向にあるという興味深いトレンドが指摘されています。これらのテキスト出力モデルに2D画像や3Dモデルの生成を指示すると、有用かつ視覚的に印象的な結果が得られる可能性が高いです。最も重要なのは、これらの画像がコードで定義されるため、ユーザーやモデル自身が後から容易に編集できる点です。",
+   "whyItMatters": "コードによる画像生成は、編集の柔軟性を高め、デザインプロセスを効率化することで、AIによるビジュアルコンテンツ制作の新たな可能性を切り開くからです。",
+   "score": 2.5,
+   "sourceCount": 1,
+   "entities": [],
+   "articles": [
+    {
+     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "feedName": "Simon Willison",
+     "lang": "en",
+     "date": "2026-11-28T17:45:40.000Z"
+    }
+   ],
+   "articleKey": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "8c2b083b2a1ea02c60bbe510ef4211cc1859655d5724dfd1ff3b788058ee23ed"
+   }
+  }
+ ],
+ "others": [
+  {
+   "title": "「エンジニアはマネージャーになる」の逆を考える —— 段取りを AI に渡す Inversion Coding",
+   "link": "https://qiita.com/tanghao/items/c9cbc3366b0a0c40d3e2",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-11-29T00:56:47.000Z",
+   "excerpt": "はじめに 前回の記事では、AI 開発の「段」を OAL という分け方で整理しました。境目は「次に何をやるかを誰が決めているか」でした。 今回は、その境目を越えるとはどういうことかを書きます。 最近よく聞く言い方があります。 これからのエンジニアは、コードを書く人から、エ..."
+  },
+  {
+   "title": "AI音声の漢字の読み間違いを、自動で見つけて自動で直す（かなで聞くAI 2つ＋ElevenLabs＋Claude Code）",
+   "link": "https://qiita.com/ViewsEngineer/items/82d9d08dc43ee6906dc9",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-11-29T00:56:34.000Z",
+   "excerpt": "AI の声に、台本のこの文を読ませました。 巡礼たちの願いを、石工が刻んだともいわれる。 「石工」を、どう読んだと思いますか？ 「せっこう」。耳には「石膏」と聞こえます。台本では「いしく」と読ませるつもりでした。 こういう漢字の読み間違いを、自動で見つけて自動で直す仕組..."
+  },
+  {
+   "title": "見積を「作業の件数 × 実測の時間」で積み直した。git の記録で測ると、1作業の見込みは実際の4〜7倍だった2026年10月【連載 第3部⑧】",
+   "link": "https://qiita.com/BrainCommunity/items/2e86c353fd4ee01b4677",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-11-29T00:27:00.000Z",
+   "excerpt": "見積を「作業の件数 × 実測の時間」で積み直した。git の記録で測ると、1作業の見込みは実際の4〜7倍だった2026年10月【連載 第3部⑧】 ブレインコミュニティ合同会社の大川です。連載「ノー・ルック・コーディングから卒業まで」の第3部（2026年9月〜10月前半）の..."
+  },
+  {
+   "title": "ZAICO「在庫管理DX 10年変化レポート」、在庫管理の6割超がいまもExcel｜受注・在庫・出荷をシステムでつなぐ3ステップ",
+   "link": "https://qiita.com/DnD-inc/items/24cc450c497e395fc97b",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-11-29T00:24:53.000Z",
+   "excerpt": "ZAICO「在庫管理DX 10年変化レポート」、在庫管理の6割超がいまもExcel｜受注・在庫・出荷をシステムでつなぐ3ステップ 本記事は、株式会社DnD（https://dnd-inc.jp）のコラムを一部編集して掲載しています。 初出: https://dnd-in..."
+  },
+  {
+   "title": "機微情報を外部AIに送らないための、入力とAPIの設計",
+   "link": "https://zenn.dev/legacytoolsdev/articles/0c328923130eec",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T17:15:00.000Z",
+   "excerpt": "こんにちは、k-wadaです。 たとえば来店予約システムにAIを組み込むとき、僕が最初に決めたいのは、顧客に何を入力してもらうかです。予約変更が予約番号と希望日時で済むなら、変更理由を尋ねる必要はありません。「変更理由」という欄を一つ設けるだけで、顧客がそこに書いた病歴まで企業が預かることになります。 この記事で扱う設計方針は、業務に不要な機微情報は収集しない。外部AIとの連携は、送信内容に機微情報が含まれていないことを確認できた場合に限るというものです。 AIを使うかどうかにかかわらず、情報を受け取った時点で、誰が読めるのか、どこに記録が残るのかが問題になります。理由欄の内容が応対履歴..."
+  },
+  {
+   "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+   "link": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-28T14:45:01.000Z",
+   "excerpt": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" appeared first on The Decoder."
+  },
+  {
+   "title": "AIが書いた文章は、直しすぎると別の種類のAIっぽさになる — 15回ぶんの資料で決めた、手を止める場所",
+   "link": "https://zenn.dev/sinytnk/articles/120a82d6c9352e",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T14:34:32.000Z",
+   "excerpt": "専門学校で担当している科目の資料を、15回ぶんAIに下書きさせて作り直しました。計測対象にした本文のMarkdownは10回ぶんで14万字ほどあります。文章の直しは10種類に分かれました。 最初は、見つけたものを全部消していました。途中で手を止めました。平らにしすぎると、今度は「人が書いたのに機械的」な文章になります。 言い換え表から項目を削り、節の長さを揃え、張りのある一文を落としていくと、どこにも引っかかりのない、やはり誰が書いたか分からないものが残ります。 そこで、消す項目と残す項目を分けました。この記事では、どこで手を止めるかを例文とともに説明します。 文章ではなく、画面やスライ..."
+  },
+  {
+   "title": "python-pptxで作ったスライドは日本語の禁則が効かない — 直した9件のうち、機械の点検で出たのは1件だけ",
+   "link": "https://zenn.dev/sinytnk/articles/69b4faa4c64815",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T14:25:05.000Z",
+   "excerpt": "専門学校で担当している科目の資料を、15回ぶんAIに下書きさせて作り直しました。本文はMarkdown、スライドは python-pptx で生成して、Webとスライドの両方に出す構成です。本文を直すとスライドは作り直されるので枚数は動きます。いまは526枚です。 生成のあとに点検スクリプトを走らせています。枠からのはみ出し0件、本文の取りこぼし0件。そのとき持っていた点検項目は、すべて通っていました。 それでも9件ありました。意外だったのは件数ではなく、見つかり方のほうです。 機械の点検で出たのは1件だけです。そして3件は、作った側ではなく読んだ側が先に見つけています。 この記事はその..."
+  },
+  {
+   "title": "Claude Code に「渡してよい情報か」を3区分で判断する手順と、棚卸し表を自動で振り分ける PowerShell",
+   "link": "https://zenn.dev/chukidx_dev/articles/claudecode-data-3-categories",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T14:04:13.000Z",
+   "excerpt": "Claude Code(Anthropic 社が提供する、ターミナルで動く AI コーディングエージェント)を業務に入れようとすると、多くの職場で「この情報を AI に読ませてよいのか」という問いで手が止まります。この記事では、その問いを「渡してよい/加工すれば渡せる/渡さない」の3区分に落とす考え方と判断の手順、そして業務で触る情報の一覧(棚卸し表)に区分を自動で付ける PowerShell スクリプトを公開します。 この記事で手に入るもの: 情報を3区分に分ける考え方と、迷わないための判断の順番 棚卸し表(CSV)の書き方と、区分を付けるスクリプト全文 実際に動かした結果(Excel..."
+  },
+  {
+   "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+   "link": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-28T13:42:00.000Z",
+   "excerpt": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence appeared first on The Decoder."
+  },
+  {
+   "title": "月報の枠Dは月頭の1行を写して封をする — 連結枠は割り振りの1行で閉じる形",
+   "link": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-wakud-renketsu-1gyou",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T12:57:02.000Z",
+   "excerpt": "月頭の割り振りを初期値で済ませる形は前回です。割り振りの1行が出ると、月頭の作業は済み表の行と割り振りの1行にそろいます。月報にはまだ何も書いていません。今回は、この割り振りの1行を月報の枠Dに写す形 — 月頭の結果が月報に乗る連結のし方を定めます。 月報の4つの枠は、実績・計画・繰り越しと、月頭の連結の空欄に分かれています（枠A・Bは写す形の設計）。枠Dには、月頭の割り振りの1行をそのまま受け取ります。 決まりは1つにします。 枠Dに書くのは割り振りの1行の写しだけです（足しません。式の出所も書きません） 枠Dに理由や数の元を並べない理由は、月報を月末に1読みで終わらせるためです（点検..."
+  },
+  {
+   "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+   "link": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T12:38:14.000Z",
+   "excerpt": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だった。 この記事で答える問いは 1 つ。AI が「聞くか、自分で進めるか」「何を勧めるか」を、もっと適切に決められるようにするには、何をすればよいか。確認の多さは、その判断がずれている事の表れだと考えた。 芯は 2 つだ。AI の確認には必ず「私ならこうする」という推奨を付けさせる。そして答えが..."
+  },
+  {
+   "title": "AIエージェント・ストラテジスト合格体験記 ― 試験の特性と合格戦略",
+   "link": "https://zenn.dev/inferium/articles/72256e94611a8b",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T12:30:05.000Z",
+   "excerpt": "2026年10月に実施された第2回「AIエージェント・ストラテジスト資格」を受験し、無事合格することができました。 2026年に新設されたばかりの資格ということもあり、合格体験記や試験対策に関する情報はまだ多くありません。実際に受験してみると、一般的な知識習得型の資格試験とは異なる難しさがありました。 そこで本記事では、受験を通じて感じた試験の特性を整理し、今後受験する方に向けた学習方法や本番の解答戦略をご紹介します。また、合格することとは別に、本資格の学習そのものにどのような価値があるのかについても触れたいと思います。 なお、本記事は個人の受験経験に基づくものであり、実際の問題文や解答..."
+  },
+  {
+   "title": "GPU を持たない自治体・企業が生成AIとAIエージェントを導入するとき、治理責任は誰が引き受けるか",
+   "link": "https://zenn.dev/dekita/articles/ai-adoption-without-gpu-gap",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T12:16:52.000Z",
+   "excerpt": "日本の自治体や企業で、「生成 AI と AI エージェントを業務に導入したい」という声が増えている。一方で、多くの組織は高性能な GPU を自社で保有しておらず、導入の大きな壁となっている。 2026 年 11 月 16 日、Ricoh と東北電力は「GPU を自社保有しない自治体・企業でも、生成 AI と AI エージェントを業務に導入できるか」を共同検証すると発表した。東北電力が提供する GPU クラウド上に、Ricoh の LLM や生成 AI、AI エージェント技術を載せ、東北・新潟エリアの自治体・企業で実際の業務運用を試す。これは「途中経過」であり、正式な導入ガイドラインや責任..."
+  },
+  {
+   "title": "LLM の採点役に、止める権限を与えてよいか — 一致の測り方と、判定の「受領記録」という考え方",
+   "link": "https://zenn.dev/hakari_labs/articles/llm-judge-authority-receipts",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T11:54:27.000Z",
+   "excerpt": "この記事は 3 本の連載の 2 本目で、題材は 1 本目 と同じ、設備保全の質問応答アプリ。設備の症状を日本語で聞くと、英語のマニュアルから原因の候補を探し、出典の頁と、その頁から写した英文 (引用) を付けて返す。保全の担当者が、厚い英語のマニュアルから原因を探す場面を想定している。現場に残る文書を、要る時に引き出せるようにしたいという筆者の動機は、1 本目の背景に書いた。 誤った原因を信じれば、違う部品を交換する事になる。だから、回答の説明が引用から本当に言えるのかを点検したい。ただ、回答のたびに人が読むわけにはいかないので、別の LLM (ChatGPT のような、文章を書く AI..."
+  },
+  {
+   "title": "多段の LLM パイプラインで「やり直しに払った金額」を出す — 理由つきの料金記録と、わざと壊して確かめた劣化の検知",
+   "link": "https://zenn.dev/hakari_labs/articles/llm-cost-receipts-drift-watch",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T11:54:27.000Z",
+   "excerpt": "この記事は 3 本の連載の 3 本目。例にするのは、1 本目 で作った設備保全の質問応答アプリで、設備の症状を日本語で聞くと、英語のマニュアルから原因の候補を探し、出典の頁と引用を付けて返す。保全の担当者が、厚い英語のマニュアルから原因を探す場面を想定している。現場に残る文書を、要る時に引き出せるようにしたいという筆者の動機は、1 本目の背景に書いた。 このアプリは 1 問に答えるのに、LLM (ChatGPT のような、文章を書く AI) を何度も呼ぶ。設備を見分け、マニュアルを調べ、答えを書く。引用を機械で突き合わせ、落ちれば書き直し、最後に別の LLM が採点する。テスト用の 19..."
+  },
+  {
+   "title": "介護のクリスマス会と誕生会、AIはどこまで任せられますか？ — 灯りの1本で決める",
+   "link": "https://zenn.dev/satoshimizuhara/articles/ai-agent-care-christmas-birthday-candle",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T11:38:41.000Z",
+   "excerpt": "昨日は、冬の脱水と水分の声かけの段取りの仕事で、介護の現場に寄せて読む36回目を書いた。本稿はその37回目で、昨日予告した通り、同じ介護の現場に12月のクリスマス会と誕生会の段取りの仕事を置く。冬の脱水と水分の声かけの段取りの仕事は36回目に置いた。本稿で置くのは、その居間の席の湯呑みから多目的ホールの催しの席に移る、12月の催しが続くたびに戻る仕事だ。12月の催し物の日程表と誕生会の対象者一覧との突合、催し物の企画案と当日の進行表の下書き、ケーキとお茶だまりの発注と食形態との突合の一覧、ホールの席と車椅子の並びの一覧、家族向けの催しの告知文と当日の写真の送付文の下書き、催しの記録のひな..."
+  },
+  {
+   "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+   "link": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-28T11:12:30.000Z",
+   "excerpt": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder."
+  },
+  {
+   "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+   "link": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-11-28T10:48:18.000Z",
+   "excerpt": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robotics AI accelerates. The article Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots appeared first on The Decoder."
+  },
+  {
+   "title": "Excelの振込の口座でAIに任せるのは桁の式まで — 訂正の連絡は人間が打つ",
+   "link": "https://zenn.dev/yoshitokinosita/articles/0058-excel-ai-furikomi-koza-tenken",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T10:47:54.000Z",
+   "excerpt": "前回の賞与の明細では、給与の側の票を控除を引き当てて差引で閉じる段を扱い、振込データの作成を人間の段に残して閉じました。今回は同じ冬の忙しさの中で、席を支払の側に替えます。12月は賞与の支給と年末の支払いの処理が同じ週に並び、支払データの作り込みは短い日数に詰まります。今年の11月末は月曜に当たり、締めの週末に支払予定の案と口座の帳を並べて点検を先に済ませる位置にあるので、この回では、振込データを作る前に、支払予定の取引先の行が口座の帳に引けるか、引けた行の桁と名義の文字種がデータに渡せる形かを1巡する段を扱います。点検を先に回さないまま票の作成に入ると、渡せない行は振込データの入力の側..."
+  },
+  {
+   "title": "Museに頼んだことが翌朝には消えていたのは、記録がなかったからだった",
+   "link": "https://zenn.dev/ai_nichijou0/articles/01310137b85700",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T10:18:02.000Z",
+   "excerpt": "この記事は、note連載「ハチの任せ方ラボ」の第4回として公開した記事の転載です。原本はこちらです。 この記事で分かること 頼み方が整っても、翌朝にはなぜ消えるのか 残すと続きから始められる3点 今日から使える、終わるときの1つの書き方 複数のAIに互いをレビューさせ、失敗の数字まで公開する運用の記録。第4回です。 第1回でMuseを始めて、第2回で確かめる役を足して、第3回で頼み方を整えた人が、次にぶつかる壁があります。翌朝です。前の日によく頼めたはずなのに、会話を開き直すと、決めたはずの条件が抜けている。直したはずのところが、元に戻っている。同じ説明をもう一度することから1日が始まる..."
+  },
+  {
+   "title": "Claude Codeのスキルに書いたコマンドはフックで止まる？ PreToolUseは3回とも走り、2.1.332の新フックで止まりました",
+   "link": "https://zenn.dev/ojisan_ai_lab/articles/claude-code-pre-skill-shell-command-20261128",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T09:02:16.000Z",
+   "excerpt": "Claude Code のスキルには、読み込んだときに走るシェルコマンドを書いておけます。そのコマンドは、PreToolUse に置いた止めるためのフックで止まるのでしょうか。 前回（Claude Codeの /compact でタグ入りのひな形は残る？ 2.1.331でも summary タグ入りは16回とも崩れました）は /compact の話でした。今回は、Claude Codeのフックが壊れたら操作は止まる？ 14通り中11通りで通り、\"block\" の1行でそのうち10通りが止まりましたの続きで、フックの話に戻ります。11月25日 10:32 JST 公開の v2.1.332 ..."
+  },
+  {
+   "title": "AI×Security Conference 2026参加レポート：5社の講演から学んだ、AI時代のセキュリティに必要な4つのこと",
+   "link": "https://zenn.dev/shachikutoshi/articles/7e754b48100af6",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T08:56:56.000Z",
+   "excerpt": "2026年10月28日、Findy主催の「AI×Security Conference 2026」に参加してきました。 近年生成AIを活用した開発が急速に普及しています。私自身も普段の業務でAIを利用したコード生成や実装を行っており、開発効率が向上する一方で外部パッケージをどこまで信用してよいのか、エージェントにどこまで権限を与えていいのか考える機会が増えていました。 今回の記事では、特に印象に残ったGitHub、Docker、Postman、GMO、Ikotas Labsの講演の内容を紹介します。 最初に今回の講演を通じて特に重要だと感じたことを4つ挙げます。 npmなどの外部パッケー..."
+  },
+  {
+   "title": "文句なしの現行最高スペックスマホ Xiaomi 18 Pro Maxは背面ディスプレーに最速スナドラ、ライカカメラと機能もMAX",
+   "link": "https://ascii.jp/elem/000/004/455/4455856/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-11-28T08:00:00.000Z",
+   "excerpt": "シャオミの最上位スマホ「Xiaomi 18 Pro Max」を徹底解説。スマホ初の5GHz駆動スナドラや2億画素×2のライカカメラに加え、AIでミニアプリを作れる背面画面を搭載。FeliCaやn79にも対応し、約24万円〜と高価ながら遊び心満載の1台です。"
+  },
+  {
+   "title": "Linux Foundation、OSS開発への生成AIの影響調査を公開 PRの25％が低品質",
+   "link": "https://codezine.jp/article/detail/30505",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-11-28T08:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "AI市場のバブルははじけるのか——ビルダー／ソフトウェアエンジニアの視点から",
+   "link": "https://zenn.dev/mstmt/articles/2026-11-26-ai-market-bubble-or-not",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T06:39:01.000Z",
+   "excerpt": "本稿は LinkedIn に掲載していた記事の内容の転載である。 元記事は こちら 本稿は、AI関連企業や特定の金融商品の売買を勧めるものではなく、将来の価格や市場動向を予言するものでもない。公開情報を材料に、生成AIを実装し、サービスとして届けるビルダー側・ソフトウェアエンジニア側に立つ一個人として、現在のAI市場を考察するものである。なお、報道された疑惑、会社が公表した事実、私の解釈は区別して記述する。 「AIバブルははじけるのか」という問いは分かりやすい。しかし、AIをひとつの銘柄や市場として扱うと、重要な違いを取り落とす。基盤モデルの研究開発、GPUやメモリー、ネットワーク機器、..."
+  },
+  {
+   "title": "Hugging Face、最大1,000体のAIエージェントでルールベースのチャットボット「PyBot」を開発 ——開発用エージェントの運用ツールも公開",
+   "link": "https://gihyo.jp/article/2026/11/pybot?utm_source=feed",
+   "feedName": "gihyo.jp",
+   "lang": "ja",
+   "date": "2026-11-28T05:43:13.000Z",
+   "excerpt": "Hugging Faceの研究チームは2026年11月25日、AIエージェントが9日間かけてチャットボット「PyBot」を開発した実験の結果を公表した。チームは言語モデルDeepSeek-V4.1-Flashを使うエージェントにPyBotのコードを書かせ、その数を段階的に1,000体まで増やした。"
+  },
+  {
+   "title": "llama.cppのAMD Ryzen／Radeon向けベンチマークダッシュボードが公開",
+   "link": "https://codezine.jp/article/detail/30503",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-11-28T04:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "AIの出力を「完成品」にしない：共創と検証の考え方",
+   "link": "https://zenn.dev/daisosha/articles/20b1df650ad45a",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T03:47:13.000Z",
+   "excerpt": "AIに質問すれば、短時間で整った文章が返ってきます。しかし、その文章が整っていることと、自分の考えとして使えることは同じではありません。 大創社が2026年11月27日に公開したnoteでは、AIを「魔法の杖」ではなく「鏡」と捉えています。AIに答えを丸投げするのではなく、まず自分が何を知りたいのかを言葉にし、その対話を通じて考えを深めるという視点です。 本記事では、この公開済みの考え方をもとに、AIとの共創における「検証」を、単なる正誤確認ではなく、意図と文脈を取り戻す作業として整理します。 公開記事には、AIが作った企画書は整っていたのに、実際に説明しようとすると自分の言葉になってい..."
+  },
+  {
+   "title": "AIがコードを書く時代、優秀なエンジニアは何で差がつくのか？人がするべきこととは？",
+   "link": "https://codezine.jp/article/detail/30481",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-11-28T03:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "会議の議事録をAIに任せる方法｜文字起こしから決定事項と宿題を抜き出すプロンプト2つ",
+   "link": "https://zenn.dev/kyshepard/articles/86cac2edf5ed37",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T00:10:26.000Z",
+   "excerpt": "みなさん、こんにちは。 日本在住31年のシェパードです。 今日は、会議のあとの議事録づくりを、AIにだいたい任せてしまうレシピを書いていきたいと思います。 会議そのものより、終わったあとの議事録づくりが地味にしんどい。私はそう思っています。 録音を聞き直して、誰が何を言ったか思い出して、「あれ、結局どう決まったんだっけ」と考えて……。30分の会議の議事録に、もう30分かかる。あれは本当に時間の無駄だと思います。 その作業、AIがかなり得意です。 ただし、丸投げすると危ないところもあります。この記事では「任せていい部分」と「自分で確認すべき部分」を分けて書きます。 会議の文字起こしテキスト..."
+  },
+  {
+   "title": "Claude Codeの5時間制限と週間制限：何がカウントされ、いつリセットされ、残りをどう確認するか（2026年11月版）",
+   "link": "https://zenn.dev/niedraaa/articles/5a070b53decbf1",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-28T00:01:58.000Z",
+   "excerpt": "Claude Code の使用制限は、5時間ごとにリセットされるセッション制限と、アカウントごとに決まった日時に毎週リセットされる週間制限の2本立てです（プランによってはモデル別の週間制限も加わります）。claude.ai、デスクトップ、スマホ、IDE での利用もすべて同じ枠から引かれます。残りは Claude Code の /usage、または claude.ai の「設定 > 使用量」で確認でき、ステータスラインに常時表示することもできます。 この記事では、Pro / Max / Ultra のサブスクリプションで Claude Code を使う人向けに、 何がカウントされるのか い..."
+  },
+  {
+   "title": "datasette-charts 0.4a0",
+   "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "feedName": "Simon Willison",
+   "lang": "en",
+   "date": "2026-11-27T23:57:17.000Z",
+   "excerpt": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite . Tags: datasette-charts , datasette , visualization , datasette-lite"
+  },
+  {
+   "title": "コードが書けない人間が、生成AIでデスクトップ環境を作っている",
+   "link": "https://zenn.dev/arumi_works/articles/sono-desktop-by-ai",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-11-27T23:51:36.000Z",
+   "excerpt": "私はコードが書けません。それでも今、ブラウザの中で動く小さなデスクトップ環境「sono Desktop」を作っています。コードはすべて生成AIが書いています。 この記事では、今の sono Desktop で何ができるのか、どう作っているのか、作る途中で何につまずいたのかを書きます。コードが書けない人間がAIに任せると、どこまでできて、どこで詰まるのか。その記録です。 ふだんはマンション管理士と配達の仕事をしています。また一人でWEB制作などをする会社を起ち上げました。sono は、私の会社（合同会社アルミ）の事業の一つにならないかな、くらいの気持ちで、AI と一緒に進めています。 ブラ..."
+  }
+ ],
+ "features": {
+  "audio": false
+ },
+ "publication": {
+  "revision": 1,
+  "contentRevision": "3fb232d58f1ca48b63238a54a62cfe33e2bf59b0effa4d95a723ef0cdbbc6291",
+  "textState": "ready",
+  "updatedAt": "2026-11-29T01:35:29.279Z",
+  "audioByVoice": {}
+ }
+}
