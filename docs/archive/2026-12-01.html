@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生成AIモーニングダイジェスト 2026-12-01</title>
+<meta name="description" content="毎朝届く生成AI関連ニュースのまとめ(2026-12-01)">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f5f1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15171a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AIダイジェスト">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../icons/icon-192.png">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="生成AIモーニングダイジェスト" href="../feed.xml">
+<style>
+:root {
+  --bg: #f6f5f1; --card: #ffffff; --text: #1f2328; --muted: #656d76; --line: #e4e2dc;
+  --accent: #b4552d; --accent-soft: #fdf0e9; --chip: #f0eee8; --chip-text: #454c54;
+  --gold: #c99700; --silver: #8a939e; --bronze: #a9714b; --link: #0a63b6;
+  --rank-text: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #15171a; --card: #1e2126; --text: #e8eaed; --muted: #9aa3ad; --line: #33383f;
+    --accent: #e58a5e; --accent-soft: #35271f; --chip: #2a2e34; --chip-text: #c4cad1;
+    --gold: #e0b53f; --silver: #a8b2bd; --bronze: #c98f68; --link: #6cb2f0;
+    --rank-text: #15171a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans",
+    "Noto Sans JP", Meiryo, sans-serif;
+  line-height: 1.75; font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 780px; margin: 0 auto; padding: 24px 16px 64px; }
+header.site { margin-bottom: 8px; }
+.site h1 { font-size: 1.5rem; margin: 0 0 4px; letter-spacing: 0.01em; }
+.site .date { font-size: 1.05rem; font-weight: 600; color: var(--accent); }
+.site .meta { color: var(--muted); font-size: 0.82rem; margin-top: 6px; }
+.statbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 4px; }
+.statbar span {
+  background: var(--chip); color: var(--chip-text); border-radius: 999px;
+  padding: 3px 12px; font-size: 0.78rem;
+}
+nav.links { margin: 10px 0 8px; font-size: 0.82rem; color: var(--muted); }
+nav.links a { margin-right: 14px; }
+nav.daynav { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 26px; }
+nav.daynav a, nav.daynav .cur {
+  background: var(--chip); color: var(--chip-text); border-radius: 999px;
+  padding: 5px 14px; font-size: 0.82rem;
+}
+nav.daynav a:hover { text-decoration: none; opacity: 0.75; }
+nav.daynav .cur { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+ul.arch { list-style: none; margin: 0; padding: 0; }
+ul.arch li { margin-bottom: 14px; }
+ul.arch .archdate { font-weight: 700; font-size: 1.0rem; }
+ul.arch .archheads { margin: 6px 0 0; padding-left: 0; color: var(--muted); font-size: 0.86rem;
+  list-style: none; }
+ul.arch .archheads li { padding: 2px 0; border: none; margin: 0; }
+h2.section {
+  font-size: 1.05rem; margin: 40px 0 14px; padding-left: 10px;
+  border-left: 4px solid var(--accent);
+}
+.topic {
+  background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  padding: 18px 20px 14px; margin-bottom: 16px;
+}
+.topic .head { display: flex; gap: 14px; align-items: flex-start; }
+.rank {
+  flex: 0 0 auto; width: 2.1rem; height: 2.1rem; border-radius: 10px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 1.05rem; background: var(--chip); color: var(--chip-text);
+}
+.rank.r1 { background: var(--gold); color: var(--rank-text); }
+.rank.r2 { background: var(--silver); color: var(--rank-text); }
+.rank.r3 { background: var(--bronze); color: var(--rank-text); }
+.topic h3 { margin: 0; font-size: 1.08rem; line-height: 1.55; }
+.topic h3 a { color: var(--text); }
+.topic .summary { margin: 10px 0 0; font-size: 0.94rem; }
+.topic .why {
+  margin: 10px 0 0; font-size: 0.88rem; background: var(--accent-soft);
+  border-radius: 8px; padding: 7px 12px;
+}
+.topic .sources { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+.srcchip {
+  background: var(--chip); color: var(--chip-text); border-radius: 999px;
+  font-size: 0.75rem; white-space: nowrap;
+}
+/* タップ領域はリンク側に持たせる(スマホでの押しやすさのため) */
+.srcchip a { color: inherit; display: inline-block; padding: 5px 12px; }
+.srcchip.more { padding: 5px 12px; }
+.topic details { margin-top: 8px; }
+.topic summary.toggle {
+  cursor: pointer; color: var(--muted); font-size: 0.8rem; user-select: none;
+  padding: 9px 0; /* タップ領域を確保 */
+}
+.articles { list-style: none; margin: 8px 0 4px; padding: 0; }
+.articles li { padding: 5px 0; border-top: 1px dashed var(--line); font-size: 0.86rem; }
+.articles .src { color: var(--muted); font-size: 0.78rem; margin-right: 8px; }
+.articles time { color: var(--muted); font-size: 0.75rem; margin-left: 8px; white-space: nowrap; }
+ul.others { list-style: none; margin: 0; padding: 0; }
+ul.others li {
+  padding: 9px 2px; border-bottom: 1px solid var(--line); font-size: 0.9rem; line-height: 1.6;
+}
+ul.others .src { color: var(--muted); font-size: 0.78rem; margin-right: 8px; }
+ul.others time { color: var(--muted); font-size: 0.75rem; margin-left: 8px; white-space: nowrap; }
+.errors { color: var(--muted); font-size: 0.78rem; margin-top: 26px; }
+footer.site {
+  margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 0.8rem;
+}
+.empty { color: var(--muted); background: var(--card); border: 1px dashed var(--line);
+  border-radius: 12px; padding: 24px; text-align: center; }
+/* 長い英語タイトルやURLが画面からはみ出さないようにする */
+.topic h3, .articles li, ul.others li, .summary { overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  body { font-size: 15px; }
+  .wrap { padding: 16px 12px 48px; }
+  .site h1 { font-size: 1.28rem; }
+  .site .date { font-size: 0.98rem; }
+  .topic { padding: 14px 14px 12px; border-radius: 12px; }
+  .topic .head { gap: 10px; }
+  .topic h3 { font-size: 1.02rem; }
+  .rank { width: 1.9rem; height: 1.9rem; font-size: 0.95rem; border-radius: 8px; }
+  h2.section { margin-top: 32px; }
+  nav.links a { margin-right: 10px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+  <h1>🌅 生成AIモーニングダイジェスト</h1>
+  <div class="date">2026年12月1日(火)</div>
+  <div class="statbar">
+    <span>📰 記事 147件</span>
+    <span>🗞️ ソース 32媒体</span>
+    <span>🧵 トピック 135件</span>
+    <span>⏰ 11/30 16:30 〜 12/1 18:32 (JST)</span>
+  </div>
+  <nav class="links">
+    <a href="../feed.xml">📡 RSSで購読(朝の通知に)</a>
+    <a href="https://github.com/Takuya-ops/ai-morning-digest" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+  <nav class="daynav">
+    <a href="../archive/2026-11-30.html">← 前日 (11/30)</a>
+    <span class="cur">12/1</span>
+    
+    <a href="../archive/index.html">📚 日付一覧</a>
+    <a href="../index.html">⏩ 最新へ</a>
+  </nav>
+</header>
+
+<h2 class="section">今日の重要トピック TOP10</h2>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank r1">1</div>
+    <h3><a href="https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html" target="_blank" rel="noopener">AWSがAIネイティブなOffice製品群を発表</a></h3>
+  </div>
+  <p class="summary">AWSは、Microsoft 365やGoogle Workspaceに対抗するため、AIエージェントを組み込んだワードプロセッサ「Quick Docs」、スプレッドシート「Quick Sheets」、プレゼンテーションツール「Quick Slides」を発表しました。これらのツールは、人間とAIエージェントがクラウド上で協力して作業することを目的としています。AWSは、既存のOfficeアプリにAI機能を追加するのではなく、AIネイティブな設計により、文書作業の大部分をAIが担う未来を目指しています。</p>
+  <p class="why">💡 AIネイティブなOffice製品は、従来のオフィスワークのあり方を根本から変え、生産性を大幅に向上させる可能性を秘めているため重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html" target="_blank" rel="noopener" title="［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表">Publickey</a></span><span class="srcchip"><a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" target="_blank" rel="noopener" title="Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google">TechCrunch AI</a></span><span class="srcchip"><a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides" target="_blank" rel="noopener" title="Amazon launches AI office apps to challenge Microsoft and Google">The Verge AI</a></span><span class="srcchip"><a href="https://japan.zdnet.com/article/35255631/" target="_blank" rel="noopener" title="AWS、「AWS Quick」を大幅刷新--AI機能で「Microsoft Office」の対抗馬へ">ZDNET Japan</a></span><span class="srcchip"><a href="https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/" target="_blank" rel="noopener" title="Amazon starts rolling out AI office tools in December, betting AI will take over most document work">The Decoder</a></span></div>
+  <details><summary class="toggle">関連記事 5件をすべて見る</summary><ul class="articles"><li><span class="src">Publickey</span><a href="https://www.publickey1.jp/blog/26/awsaiofficequick_docsquick_sheetsquick_slides.html" target="_blank" rel="noopener">［速報］AWSがAIネイティブなOffice製品群「Quick Docs」「Quick Sheets」「Quick Slides」発表</a><time>12/1 00:38</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/" target="_blank" rel="noopener">Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</a><time>11/30 22:47</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides" target="_blank" rel="noopener">Amazon launches AI office apps to challenge Microsoft and Google</a><time>11/30 22:14</time></li><li><span class="src">ZDNET Japan</span><a href="https://japan.zdnet.com/article/35255631/" target="_blank" rel="noopener">AWS、「AWS Quick」を大幅刷新--AI機能で「Microsoft Office」の対抗馬へ</a><time>12/1 09:17</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/" target="_blank" rel="noopener">Amazon starts rolling out AI office tools in December, betting AI will take over most document work</a><time>11/30 22:57</time></li></ul></details>
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank r2">2</div>
+    <h3><a href="https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/" target="_blank" rel="noopener">AIコードエディタCursorがGrok Buildに改称</a></h3>
+  </div>
+  <p class="summary">SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に名称変更し、同社のAIコーディング製品を統合すると発表しました。このリブランドは、主要機能の再実装を伴い、パフォーマンスの向上、メモリ使用量の削減、処理速度の高速化、および複数エージェントの並列管理を容易にすることを目的としています。チームでの共同開発機能も強化され、開発効率の向上が期待されます。</p>
+  <p class="why">💡 AIコーディングツールの進化はソフトウェア開発の生産性を大きく向上させ、より複雑なプロジェクトへの取り組みを可能にするため重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/" target="_blank" rel="noopener" title="Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化">ITmedia AI+</a></span><span class="srcchip"><a href="https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed" target="_blank" rel="noopener" title="Cursorが「Grok Build」に ―パフォーマンスが向上、複数エージェントの並列管理が容易に">gihyo.jp</a></span><span class="srcchip"><a href="https://www.watch.impress.co.jp/docs/news/2160834.html" target="_blank" rel="noopener" title="AIコードエディタ「Cursor」改め「Grok Build」に チーム開発を強化">Impress Watch</a></span><span class="srcchip"><a href="https://gigazine.net/news/20261201-grok-build/" target="_blank" rel="noopener" title="Cursorが「Grok Build」にリブランドされる">GIGAZINE</a></span><span class="srcchip"><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener" title="SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August">The Decoder</a></span></div>
+  <details><summary class="toggle">関連記事 5件をすべて見る</summary><ul class="articles"><li><span class="src">ITmedia AI+</span><a href="https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/" target="_blank" rel="noopener">Cursorが「Grok Build」にリニューアル 「イチから書き直した」ことで高速化</a><time>12/1 11:24</time></li><li><span class="src">gihyo.jp</span><a href="https://gihyo.jp/article/2026/12/cursor-becomes-grok-build?utm_source=feed" target="_blank" rel="noopener">Cursorが「Grok Build」に ―パフォーマンスが向上、複数エージェントの並列管理が容易に</a><time>12/1 14:31</time></li><li><span class="src">Impress Watch</span><a href="https://www.watch.impress.co.jp/docs/news/2160834.html" target="_blank" rel="noopener">AIコードエディタ「Cursor」改め「Grok Build」に チーム開発を強化</a><time>12/1 13:56</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-grok-build/" target="_blank" rel="noopener">Cursorが「Grok Build」にリブランドされる</a><time>12/1 11:22</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/spacexsi-absorbs-cursor-into-grok-build-retiring-the-brand-it-bought-for-60-billion-in-august/" target="_blank" rel="noopener">SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August</a><time>12/1 05:00</time></li></ul></details>
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank r3">3</div>
+    <h3><a href="https://pc.watch.impress.co.jp/docs/news/2160685.html" target="_blank" rel="noopener">Anthropicが次期モデルの事前学習を延期</a></h3>
+  </div>
+  <p class="summary">Anthropicのダリオ・アモデイCEOは、次期AIモデルの事前学習開始を少なくとも6週間延期し、2027年1月としたことをエッセイで発表しました。これは、セキュリティとアライメント（安全性や倫理的整合性）強化のための自主的な措置であり、AI開発のペース調整を提唱する同社の姿勢を示しています。また、連邦レベルのAI規制に関する5つの原則も提案しました。</p>
+  <p class="why">💡 主要なAI開発企業が自主的に開発ペースを調整し、規制を提言する動きは、AIの安全性と社会への影響を重視する姿勢を示し、業界全体の責任あるAI開発への意識を高めるため重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://pc.watch.impress.co.jp/docs/news/2160685.html" target="_blank" rel="noopener" title="Anthropic、次世代モデルの事前学習を6週間延期。安全性優先で">PC Watch</a></span><span class="srcchip"><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003577/" target="_blank" rel="noopener" title="AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で">ITmedia AI+</a></span><span class="srcchip"><a href="https://www.watch.impress.co.jp/docs/news/2160837.html" target="_blank" rel="noopener" title="アンソロピック、次世代モデルの事前学習を6週延期 ペース調整や規制を提案">Impress Watch</a></span></div>
+  <details><summary class="toggle">関連記事 3件をすべて見る</summary><ul class="articles"><li><span class="src">PC Watch</span><a href="https://pc.watch.impress.co.jp/docs/news/2160685.html" target="_blank" rel="noopener">Anthropic、次世代モデルの事前学習を6週間延期。安全性優先で</a><time>12/1 10:22</time></li><li><span class="src">ITmedia AI+</span><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003577/" target="_blank" rel="noopener">AnthropicのアモデイCEO、次期モデルの事前学習を少なくとも6週間延期 暗号解読のうわさが広がる中で</a><time>12/1 06:45</time></li><li><span class="src">Impress Watch</span><a href="https://www.watch.impress.co.jp/docs/news/2160837.html" target="_blank" rel="noopener">アンソロピック、次世代モデルの事前学習を6週延期 ペース調整や規制を提案</a><time>12/1 14:30</time></li></ul></details>
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">4</div>
+    <h3><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank" rel="noopener">AppleがSiri AI強化のため報道機関と提携</a></h3>
+  </div>
+  <p class="summary">Appleは、対話型AIアシスタント「Siri AI」のニュースに関する回答能力を向上させるため、Associated Press、BBC、CNNなど複数の主要な報道機関と商業契約を締結しました。これにより、Siri AIはウェブ上の正確で最新の情報を回答に含めることができ、参照元へのリンクも表示されます。この動きは、他のAI企業がニュースコンテンツの利用に関して訴訟に直面する中で、ライセンス契約を通じてコンテンツを確保するAppleのアプローチを示しています。</p>
+  <p class="why">💡 AIが生成する情報源の透明性と信頼性を高める動きは、誤情報の拡散を防ぎ、健全な情報エコシステムを構築する上で極めて重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank" rel="noopener" title="Apple strikes deals with news publishers to make Siri AI more useful">TechCrunch AI</a></span><span class="srcchip"><a href="https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc" target="_blank" rel="noopener" title="Apple’s improving Siri AI responses through licensing deals with several news publishers">The Verge AI</a></span></div>
+  <details><summary class="toggle">関連記事 2件をすべて見る</summary><ul class="articles"><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/" target="_blank" rel="noopener">Apple strikes deals with news publishers to make Siri AI more useful</a><time>12/1 00:05</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc" target="_blank" rel="noopener">Apple’s improving Siri AI responses through licensing deals with several news publishers</a><time>12/1 00:15</time></li></ul></details>
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">5</div>
+    <h3><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener">Netomiが企業向けAgentic Digital Experience Studio発表</a></h3>
+  </div>
+  <p class="summary">Netomiは、OpenAIの最先端AIを活用した「Agentic Digital Experience Studio」を発表しました。このスタジオは、顧客がブランドのデジタル世界を探索する際に、それぞれの顧客に合わせてデジタル体験を形成することを目的としています。企業が顧客との接点をAIエージェントによって最適化し、よりパーソナライズされたインタラクションを提供できるようになります。</p>
+  <p class="why">💡 顧客体験をAIエージェントで個別最適化する技術は、企業の顧客エンゲージメントと満足度を大幅に向上させ、競争優位性を確立する上で重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener" title="Netomi unlocks the agentic web for the enterprise">OpenAI</a></span></div>
+  
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">6</div>
+    <h3><a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/" target="_blank" rel="noopener">Soketが2700万ドルを調達、インドが主導</a></h3>
+  </div>
+  <p class="summary">AIモデル開発企業Soketは、インドが主導するラウンドで2700万ドル（約40億円）を調達しました。同社は2027年に1兆パラメータ規模のAIモデル開発を目指しており、すでに2億ドル以上の追加資金調達に向けて交渉を進めているとのことです。この資金調達は、VCがSoketの大規模AIモデル開発への野心に当初難色を示した後に実現しました。</p>
+  <p class="why">💡 大規模AIモデル開発のための巨額な資金調達は、AI技術のフロンティアを押し広げ、新たな産業応用を可能にするため重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/" target="_blank" rel="noopener" title="India leads Soket’s $27M round after VCs balked at its AI model ambitions">TechCrunch AI</a></span></div>
+  
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">7</div>
+    <h3><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/" target="_blank" rel="noopener">Aries Globalが5億ドルの非希釈型資金を調達</a></h3>
+  </div>
+  <p class="summary">AIロールアップスタートアップのAries Globalは、General Catalystから5億ドル（約740億円）の非希釈型資金を調達しました。Ariesは、実績のあるソフトウェア企業を買収し、AIによってそれらを改革することをビジネスモデルとしています。今回の新たな資金は、より大規模な買収案件を追求するために活用される計画です。</p>
+  <p class="why">💡 ソフトウェア企業のAIによる大規模な再編は、既存産業の生産性向上と新たな価値創造を加速させる可能性があり、経済全体に大きな影響を与えます。</p>
+  <div class="sources"><span class="srcchip"><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/" target="_blank" rel="noopener" title="AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst">TechCrunch AI</a></span></div>
+  
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">8</div>
+    <h3><a href="https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html" target="_blank" rel="noopener">日立が生成AI融合の製造ナレッジ基盤を提供</a></h3>
+  </div>
+  <p class="summary">日立製作所は、構造化データと生成AIを融合した新製品「HMAX Industry 設計製造ナレッジプラットフォーム」の提供を開始しました。このプラットフォームは、部門ごとに分散していたモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定の高度化を目指します。日立ハイテクでの実証では、ナレッジ検索時間の月14時間削減など、工数約50%削減の効果が確認されました。</p>
+  <p class="why">💡 生成AIを活用したナレッジ管理は、企業内の知識共有と意思決定プロセスを劇的に改善し、生産性向上とイノベーション加速に不可欠です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html" target="_blank" rel="noopener" title="日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減">ITmedia AI+</a></span></div>
+  
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">9</div>
+    <h3><a href="https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/" target="_blank" rel="noopener">AI活用も歓迎の「星新一賞」が終了</a></h3>
+  </div>
+  <p class="summary">AIの活用も歓迎していた日本SF作家クラブ主催の文学賞「星新一賞」が、創設14年目にして終了することになりました。最終回の応募数は過去最多の2725編で、例年比で3割増加しました。近年、AIを活用した作品の応募も増え続けており、事務局はAI時代の創作のあり方を提示するなど、「役割を果たした」と判断しています。</p>
+  <p class="why">💡 AIが創作活動に与える影響と、それにどう向き合うかという問いに対し、文学賞がその役割を終えることは、AIと人間の創造性の関係性の変化を象徴する出来事として重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://www.itmedia.co.jp/aiplus/article/2612/01/2000003593/" target="_blank" rel="noopener" title="AIも歓迎「星新一賞」終了 最終回の応募、3割増の2725編 創設14年で「役割果たした」">ITmedia AI+</a></span></div>
+  
+</article>
+
+<article class="topic">
+  <div class="head">
+    <div class="rank">10</div>
+    <h3><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003582/" target="_blank" rel="noopener">AppleがSiri AI強化のため報道機関と提携</a></h3>
+  </div>
+  <p class="summary">Appleは、対話型AIアシスタント「Siri AI」のニュースに関する回答能力を向上させるため、Associated Press、BBC、CNNなど複数の主要な報道機関と商業契約を締結しました。これにより、Siri AIはウェブ上の正確で最新の情報を回答に含めることができ、参照元へのリンクも表示されます。この動きは、他のAI企業がニュースコンテンツの利用に関して訴訟に直面する中で、ライセンス契約を通じてコンテンツを確保するAppleのアプローチを示しています。</p>
+  <p class="why">💡 AIが生成する情報源の透明性と信頼性を高める動きは、誤情報の拡散を防ぎ、健全な情報エコシステムを構築する上で極めて重要です。</p>
+  <div class="sources"><span class="srcchip"><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003582/" target="_blank" rel="noopener" title="Apple、「Siri AI」のニュース回答強化で報道機関と商業契約 BBCやAP通信など">ITmedia AI+</a></span></div>
+  
+</article>
+
+<h2 class="section">その他の生成AIニュース(126件)— 抜け漏れ防止</h2>
+<ul class="others"><li><span class="src">Qiita 生成AI</span><a href="https://qiita.com/AIHubMix/items/df888000afd6f5860114" target="_blank" rel="noopener">Claude Code を固定 IP のクラウドで使う：PC を替えても同じ環境で Haiku・Sonnet・Opus を使い分ける</a><time>12/1 18:18</time></li><li><span class="src">Qiita 生成AI</span><a href="https://qiita.com/hiSirius/items/dd605b79302ee5be1748" target="_blank" rel="noopener">騰訊混元Hy3D 3.6：プロ向け3D資産生成のジオメトリとPBRマテリアルを強化</a><time>12/1 17:41</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30539" target="_blank" rel="noopener">Relic、新規事業開発のAI基盤「INNOVATION AI」を始動。アイデア創出から顧客検証まで3製品を束ねる</a><time>12/1 17:30</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-clipstral-mistral-multimodal-embed/" target="_blank" rel="noopener">GoogleのEmbeddingGemma 2より高性能な埋め込みモデル「Clipstral」が登場、テキスト・画像・動画を処理可能で検索システムなどに有用</a><time>12/1 17:23</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/news/24/03492/" target="_blank" rel="noopener">米Anthropicが耐量子暗号の理論的弱点を発見、現行標準への脅威は限定的</a><time>12/1 17:15</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30538" target="_blank" rel="noopener">ITreview、音声AIで顧客の意思決定の背景を深掘る「AIデプスインタビュー」をSaaSベンダー向けに提供開始</a><time>12/1 17:15</time></li><li><span class="src">ASCII.jp</span><a href="https://ascii.jp/elem/000/004/456/4456817/?rss" target="_blank" rel="noopener">これってサイボウズ製品？ 新サービス「Orito」とは何者だ</a><time>12/1 17:00</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30537" target="_blank" rel="noopener">インタースペース、ママスタのユーザー調査にAIインタビューを活用。募集当日に対象者を確保し、価格の受容性を把握</a><time>12/1 16:30</time></li><li><span class="src">Qiita 生成AI</span><a href="https://qiita.com/mikan111/items/25a4f0d087def66d222b" target="_blank" rel="noopener">AIにハローワークの求人1000件を読ませて応募した結果</a><time>12/1 16:25</time></li><li><span class="src">Qiita 生成AI</span><a href="https://qiita.com/raptony/items/fcce5643de818cf6dd7c" target="_blank" rel="noopener">【Day 1】散らかったヒアリングメモをAIに丸投げしたら、コンサルの「課題管理表」は作れるのか？</a><time>12/1 16:10</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255656/" target="_blank" rel="noopener">オックスフォードの「今年の言葉」はAI製プロパガンダを指す「スロパガンダ」</a><time>12/1 16:10</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/yusuke_shiki/articles/codex-auto-review-model-cohort" target="_blank" rel="noopener">Codexの自動レビューがトークンの99%を使ったら、どのモデルの実績に入れる？</a><time>12/1 16:07</time></li><li><span class="src">ZDNET Japan</span><a href="https://japan.zdnet.com/extra/google_government_tu_5/35254737/" target="_blank" rel="noopener">[PR]秋田県庁、DX 成功体験を地域の力へ</a><time>12/1 16:00</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30531" target="_blank" rel="noopener">Microsoft、AI時代のセキュリティで取り組むべき4つの基本対策を提示</a><time>12/1 16:00</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30535" target="_blank" rel="noopener">シスコとOpenAI、eBPF基盤のオープンソースプロジェクト「Shirudo」を開始</a><time>12/1 15:50</time></li><li><span class="src">PC Watch</span><a href="https://pc.watch.impress.co.jp/docs/news/2160856.html" target="_blank" rel="noopener">マウス、デュアルGPUでVRAM 64GBのローカルAI向けPC。価格は約180万円</a><time>12/1 15:32</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-apple-news-siri/" target="_blank" rel="noopener">Appleがニュースサイトや報道機関と提携し情報源へのリンク付きでSiri AIの応答に各社の報道を統合へ</a><time>12/1 15:15</time></li><li><span class="src">PC Watch</span><a href="https://pc.watch.impress.co.jp/docs/news/2160867.html" target="_blank" rel="noopener">ユニットコム、GeForce RTXシリーズ2基搭載のワークステーション</a><time>12/1 15:10</time></li><li><span class="src">Publickey</span><a href="https://www.publickey1.jp/blog/26/awsproject_c2ailean.html" target="_blank" rel="noopener">［速報］AWS、数学的に厳密なデバッグを行える「Project C2」発表。AIエージェントに仕様とコードからLeanコードを生成させて論理的に検証</a><time>12/1 15:09</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/mochitec_tech/articles/e4c1fc5a0ec657" target="_blank" rel="noopener">Snowflake の AI_MULTI_EMBED で、架空の CM から場面を探してみた</a><time>12/1 15:05</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-apple-escalates-openai-lawsuit-cloned-work-mac/" target="_blank" rel="noopener">Apple対OpenAIの法廷闘争で「OpenAIに転職した元従業員が仕事用Macを丸ごとコピーした」と主張</a><time>12/1 15:00</time></li><li><span class="src">Impress Watch</span><a href="https://www.watch.impress.co.jp/docs/news/2160848.html" target="_blank" rel="noopener">NVIDIA、米国外のAIクラウドにGPUの所在地確認ツールを義務化</a><time>12/1 15:00</time></li><li><span class="src">gihyo.jp</span><a href="https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed" target="_blank" rel="noopener">OpenAIが超知能の能力に見直し可能な上限を提案、Anthropic CEOは再帰的自己改善の待機期間を法律で定める案を示す</a><time>12/1 14:51</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30527" target="_blank" rel="noopener">Alibaba Cloud Linux 4、AIエージェント向け最適化でタスク完了時間を短縮</a><time>12/1 14:30</time></li><li><span class="src">Impress Watch</span><a href="https://www.watch.impress.co.jp/docs/news/2160839.html" target="_blank" rel="noopener">アマゾン、AIと共同作業できるオフィスツール 文書・表計算・スライド作成</a><time>12/1 14:15</time></li><li><span class="src">ASCII.jp</span><a href="https://ascii.jp/elem/000/004/456/4456889/?rss" target="_blank" rel="noopener">DPVRが「XR Kaigi 2026」に出展中！光導波路搭載AIグラス「DPVR AURA」の体験に多くの来場者</a><time>12/1 14:07</time></li><li><span class="src">ASCII.jp</span><a href="https://ascii.jp/elem/000/004/456/4456890/?rss" target="_blank" rel="noopener">Agentic Web Platform「Studio.Drop」を正式リリース。Webサイトの制作から改善まで、AIとひとつのチームで。</a><time>12/1 14:06</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/" target="_blank" rel="noopener">Anthropicが次世代AIの学習を6週間以上延期＆ダリオ・アモデイCEOが「AIを安全に開発するための5大原則」を提示</a><time>12/1 14:05</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/is0629sy/books/mirakura-shoei-04" target="_blank" rel="noopener">【未来クライム】尚栄高校スクールコース第4回 — Canvasでサイトを作って、みんなで仕上げる</a><time>12/1 13:51</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/" target="_blank" rel="noopener">AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される</a><time>12/1 12:23</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/" target="_blank" rel="noopener">Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表</a><time>12/1 12:19</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/" target="_blank" rel="noopener">NVIDIAがイスラエルのAIインフラを大幅に拡充へ、2030年までに20万基以上の最先端GPUを導入</a><time>12/1 12:10</time></li><li><span class="src">INTERNET Watch</span><a href="https://internet.watch.impress.co.jp/docs/yajiuma/2160728.html" target="_blank" rel="noopener">「GeminiがきっかけでGoogleアカウント全体の凍結はない」Googleの見解に総ツッコミ【やじうまWatch】</a><time>12/1 12:06</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255640/" target="_blank" rel="noopener">元アップル技術者らのCPU新興NUVACORE、約320億円を調達へ Armも出資</a><time>12/1 12:02</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/acesweb/articles/43a0d93050d8de" target="_blank" rel="noopener">写真が0枚でも「実行」が一番目立つ。AIで作ったWindowsソフトのUIを4段階で見直した話</a><time>12/1 12:00</time></li><li><span class="src">INTERNET Watch</span><a href="https://internet.watch.impress.co.jp/docs/shopping/2160694.html" target="_blank" rel="noopener">AIエージェントをマネジメントするための「AIを部下にする技術」がAmazon日替わりセールに</a><time>12/1 11:55</time></li><li><span class="src">ITmedia NEWS</span><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003587/" target="_blank" rel="noopener">夫「マイホーム欲しい」妻「今はいい」……夫婦の温度差、どう埋める SUUMOの打開策は“理想の家生成AI”</a><time>12/1 11:51</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-openai-ai-control/" target="_blank" rel="noopener">OpenAIのサム・アルトマンCEOが「人類は高性能AIがどれだけ賢くなれるか決める必要がある」「AI開発に共通の制限基準を設ける必要がある」とする声明を発表</a><time>12/1 11:25</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255638/" target="_blank" rel="noopener">NVIDIA、米国外のネオクラウド事業者にGPU所在確認ツールを義務付け</a><time>12/1 11:15</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/" target="_blank" rel="noopener">AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加</a><time>12/1 10:58</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255636/" target="_blank" rel="noopener">「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」</a><time>12/1 10:57</time></li><li><span class="src">PC Watch</span><a href="https://pc.watch.impress.co.jp/docs/news/todays_sales/2160692.html" target="_blank" rel="noopener">【本日みつけたお買い得品】Microsoft Officeサブスクが約4,500円オトク！ブラックフライデーセール</a><time>12/1 10:42</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255633/" target="_blank" rel="noopener">グーグル、検索履歴を残したままAI学習を拒否できる新設定を追加</a><time>12/1 10:35</time></li><li><span class="src">PC Watch</span><a href="https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html" target="_blank" rel="noopener">【Hothotレビュー】新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</a><time>12/1 10:32</time></li><li><span class="src">Impress Watch</span><a href="https://www.watch.impress.co.jp/docs/topic/2160637.html" target="_blank" rel="noopener">ChatGPT誕生から4年 12億人が使うプラットフォームの歩みと問われる課題</a><time>12/1 10:07</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/kuu_dqx/articles/fable-opus-sonnet-three-stages" target="_blank" rel="noopener">Claude の Fable・Opus・Sonnet に設計・管理・実装を分けたら、テストを通った穴を最後のレビューだけが見つけた</a><time>12/1 10:07</time></li><li><span class="src">ZDNET Japan</span><a href="https://japan.zdnet.com/pickup/digital_trust_summit_2026/35254824/" target="_blank" rel="noopener">[PR]サイバーリスクの転換期、AI時代に企業が備えるべきセキュリティ</a><time>12/1 10:00</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30525" target="_blank" rel="noopener">Hugging Face、Trainium3とLTX-2.5で10秒動画を22～23秒で生成</a><time>12/1 10:00</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/sunsiyuan/articles/deepseek-trae-custom-model" target="_blank" rel="noopener">Trae の Custom Model で DeepSeek を55%オフにする設定</a><time>12/1 09:00</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/nariyuki_pdm/articles/dcee62a3f1ae39" target="_blank" rel="noopener">複数AIレビューの回し方 ― 1つの事実資料を渡し、独立に分析させ、自分の下書きを批判させる</a><time>12/1 08:35</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255620/" target="_blank" rel="noopener">RSA暗号、破られていませんでした</a><time>12/1 08:29</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world" target="_blank" rel="noopener">Anthropic says its AI hasn’t broken current encryption standards</a><time>12/1 08:06</time></li><li><span class="src">ITmedia AI+</span><a href="https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/" target="_blank" rel="noopener">デジ庁のAI「源内」がまさかの擬人化 「メロい」「漫画出している場合じゃない」など賛否 「ネギま！」作者の政務官が描き下ろし</a><time>12/1 08:00</time></li><li><span class="src">CodeZine</span><a href="https://codezine.jp/article/detail/30414" target="_blank" rel="noopener">AIによる開発、品質確認はどうする？ 「Kiro」で試す動作確認とセキュリティ診断</a><time>12/1 08:00</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/student_blog/articles/generative-ai-passport-context-engineering" target="_blank" rel="noopener">【生成AIパスポート】コンテキストエンジニアリングの仕組み｜AIに渡す情報をどう選ぶ？</a><time>12/1 07:58</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/nivkcom/articles/fbcc125e6867f9" target="_blank" rel="noopener">生成AI検索時代のECサイトのGEO入門：ChatGPT・Perplexity・Geminiに引用されるための基本</a><time>12/1 07:58</time></li><li><span class="src">Hacker News</span><a href="https://cirg.org/statements/1/" target="_blank" rel="noopener">Initial Assessment of Anthropic&#39;s Findings on Lattice Cryptography</a><time>12/1 07:55</time></li><li><span class="src">ITmedia AI+</span><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003580/" target="_blank" rel="noopener">Google、検索履歴のAI学習利用を拒否可能に 履歴保存は維持</a><time>12/1 07:52</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255617/" target="_blank" rel="noopener">ClaudeのAnthropic、次期AIモデルの学習開始は早くても2027年1月に 安全対策を優先</a><time>12/1 07:50</time></li><li><span class="src">Hacker News</span><a href="https://bel.belfortlabs.com/" target="_blank" rel="noopener">Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second</a><time>12/1 07:27</time></li><li><span class="src">ITmedia NEWS</span><a href="https://www.itmedia.co.jp/news/article/2612/01/2000003579/" target="_blank" rel="noopener">Google、アカウントの誤凍結対策を強化 AI利用による停止騒動を受け、SMS認証を拡大</a><time>12/1 07:21</time></li><li><span class="src">Ars Technica AI</span><a href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/" target="_blank" rel="noopener">February&#39;s Steam Next Fest is canceled as Valve is swamped by AI slop</a><time>12/1 07:19</time></li><li><span class="src">Hugging Face</span><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026" target="_blank" rel="noopener">State of Open Source on Hugging Face: Fall 2026</a><time>12/1 07:15</time></li><li><span class="src">Ars Technica AI</span><a href="https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/" target="_blank" rel="noopener">China’s new export rules may block US access to robotics hardware</a><time>12/1 07:07</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/hatsumoto/articles/ac2026-intro-vibe-coding" target="_blank" rel="noopener">【1/25】はじめに: 素人がVibe Codingに出会って10か月で作ったもの20個を振り返る</a><time>12/1 07:00</time></li><li><span class="src">ITmedia AI+</span><a href="https://www.itmedia.co.jp/business/articles/2612/01/news019.html" target="_blank" rel="noopener">キオクシア技師長「夢というか野望がある」 AI時代に描く、SSDの勝ち筋</a><time>12/1 07:00</time></li><li><span class="src">ITmedia AI+</span><a href="https://kn.itmedia.co.jp/kn/article/2612/01/2000003567/" target="_blank" rel="noopener">ロッテが挑む「AI駆動型変革」 現場主導の内製開発を共通基盤の改善につなぐ設計論</a><time>12/1 07:00</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/111700261/111700001/" target="_blank" rel="noopener">「平ら」かつ「ぐちゃぐちゃ」な構造 スループット33％向上、ルーター69％減</a><time>12/1 07:00</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041600215/111700020/" target="_blank" rel="noopener">オリパラNW構築で限界へ直面 技術とアイデアで効率化への道を開く</a><time>12/1 07:00</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261201-russia-ai-putin/" target="_blank" rel="noopener">プーチン大統領が「ロシアのAI」について言及、労働力不足と戦争がAI推進の妨げとなっているとの指摘も</a><time>12/1 07:00</time></li><li><span class="src">ZDNET Japan</span><a href="https://japan.zdnet.com/article/35255391/" target="_blank" rel="noopener">「Gemini」に「Googleウォレット」のアクセス権--すぐに節約がスタート</a><time>12/1 07:00</time></li><li><span class="src">CNET Japan</span><a href="https://japan.cnet.com/article/35255594/" target="_blank" rel="noopener">AIに買い物を任せる専用プリペイドカード登場 利用額に上限を設定可能</a><time>12/1 06:35</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/junghun/articles/dax-04-dynamic-minmax-leadtime" target="_blank" rel="noopener">67,500品目のMIN/MAXを毎朝計算する — MLの前に「実測リードタイム」を取りに行った話</a><time>12/1 06:34</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" target="_blank" rel="noopener">OpenAI echoes Anthropic’s call to pace AI, minus the details</a><time>12/1 06:17</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach" target="_blank" rel="noopener">The College Board says SAT test taker data was breached with help from AI</a><time>12/1 05:32</time></li><li><span class="src">Ars Technica AI</span><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/" target="_blank" rel="noopener">Amazon takes another shot at productivity software, this time with AI agents</a><time>12/1 05:13</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/" target="_blank" rel="noopener">OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.</a><time>12/1 05:09</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/column/18/00138/112402154/" target="_blank" rel="noopener">消せないデータ、見えない仕様 AI攻撃とシステム刷新トラブルの共通点</a><time>12/1 05:00</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/column/18/00154/02992/" target="_blank" rel="noopener">無料BIMソフトが登場、木造住宅特化で確認申請を支援 有料版も準備中</a><time>12/1 05:00</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/column/18/03793/112500002/" target="_blank" rel="noopener">フィジカルAI、後追いの日本は「有利」 ウーブン・シティで家事データ収集</a><time>12/1 05:00</time></li><li><span class="src">日経クロステック</span><a href="https://xtech.nikkei.com/atcl/nxt/column/18/03837/112700003/" target="_blank" rel="noopener">安く・速く・正確に ナウキャスト、ローカルLLMは外部比最大98％安と試算</a><time>12/1 05:00</time></li><li><span class="src">Simon Willison</span><a href="https://simonwillison.net/2026/Nov/30/week-progress/" target="_blank" rel="noopener">Week Progress</a><time>12/1 04:57</time></li><li><span class="src">Hacker News</span><a href="https://www.crowdgpt.net/" target="_blank" rel="noopener">CrowdGPT – A Collaboratively Trained AI</a><time>12/1 04:48</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/openai-would-rather-have-no-superintelligence-than-one-that-takes-control-from-humanity/" target="_blank" rel="noopener">OpenAI would rather have no superintelligence than one that takes control from humanity</a><time>12/1 04:38</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit" target="_blank" rel="noopener">OpenAI countersues Apple for allegedly stealing trade secrets</a><time>12/1 04:14</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/anthropic-reportedly-used-claude-to-find-a-potential-flaw-in-encryption-meant-to-withstand-future-quantum-computers/" target="_blank" rel="noopener">Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers</a><time>12/1 04:10</time></li><li><span class="src">AWS AI Blog</span><a href="https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai/" target="_blank" rel="noopener">Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI</a><time>12/1 03:55</time></li><li><span class="src">MIT Tech Review</span><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank" rel="noopener">AI has helped crack the No. 1 problem in math. What now?</a><time>12/1 03:19</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/wataru_fujita/articles/decide-the-type-before-inference" target="_blank" rel="noopener">推論に任せる前に、型を決める ― 配布する指示書は、想定外の操作でも安全に落ちるべき</a><time>12/1 02:56</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/legacytoolsdev/articles/ef292d121f6799" target="_blank" rel="noopener">LLMの回答をそのまま返していいのか？ 日本語の判定を小さなモデルに任せてみる</a><time>12/1 02:46</time></li><li><span class="src">Ars Technica AI</span><a href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/" target="_blank" rel="noopener">Anthropic delays AI model training to address safety, &quot;self improvement&quot; concerns</a><time>12/1 02:22</time></li><li><span class="src">Google AI Blog</span><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">How agents are reshaping software engineering</a><time>12/1 02:00</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/" target="_blank" rel="noopener">New AI-driven chemistry discovery points the way to ‘alien science’</a><time>12/1 02:00</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/" target="_blank" rel="noopener">Google backtracks on controversial AI training policy</a><time>12/1 01:44</time></li><li><span class="src">MIT Tech Review</span><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" target="_blank" rel="noopener">Here’s what you need to know about AI’s potential threat to encryption</a><time>12/1 01:40</time></li><li><span class="src">Hugging Face</span><a href="https://huggingface.co/blog/allenai/olmicro" target="_blank" rel="noopener">Introducing Olmicro: Small, efficient hybrid models built in the open</a><time>12/1 01:17</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/" target="_blank" rel="noopener">Nvidia tightens chip controls with new hires and tracking requirements</a><time>12/1 01:15</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/" target="_blank" rel="noopener">Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</a><time>12/1 00:59</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/" target="_blank" rel="noopener">Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</a><time>12/1 00:45</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown" target="_blank" rel="noopener">Anthropic’s CEO is still calling for someone to put the brakes on AI</a><time>12/1 00:10</time></li><li><span class="src">Hugging Face</span><a href="https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models" target="_blank" rel="noopener">Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</a><time>12/1 00:10</time></li><li><span class="src">The Verge AI</span><a href="https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance" target="_blank" rel="noopener">Now Jensen Huang says Nvidia will get tough on AI export controls</a><time>12/1 00:03</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/noah_mondayfile/articles/636ed2f64a6107" target="_blank" rel="noopener">AIで「本当にPowerPointで編集できる .pptx」を作ろうとして踏んだ4つの実務の壁</a><time>12/1 00:01</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/uguisu_blog/articles/9b04109376fb7a" target="_blank" rel="noopener">AIで作るのは速くなった。けど、確かめるのは速くなってない。</a><time>12/1 00:00</time></li><li><span class="src">Google AI Blog</span><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">We&#39;re rolling out a new model training control for Search Services History.</a><time>12/1 00:00</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/" target="_blank" rel="noopener">Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation</a><time>11/30 23:55</time></li><li><span class="src">Ars Technica AI</span><a href="https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/" target="_blank" rel="noopener">OpenAI says Apple is trying to crush its hardware ambitions</a><time>11/30 23:40</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/clearing-an-accused-author-took-early-drafts-emails-and-interviews-after-an-ai-detector-got-it-wrong/" target="_blank" rel="noopener">Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong</a><time>11/30 23:23</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/" target="_blank" rel="noopener">This startup uses AI to predict building and bridge collapses from space</a><time>11/30 23:23</time></li><li><span class="src">TechCrunch AI</span><a href="https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/" target="_blank" rel="noopener">Next-gen CPU startup Nuvacore hits $2.2B valuation</a><time>11/30 23:11</time></li><li><span class="src">The Decoder</span><a href="https://the-decoder.com/amazon-plans-to-sell-its-trainium-ai-chips-directly-to-outside-data-centers-starting-in-late-2027/" target="_blank" rel="noopener">Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027</a><time>11/30 22:56</time></li><li><span class="src">Hugging Face</span><a href="https://huggingface.co/blog/nvidia/autofa" target="_blank" rel="noopener">AutoFA: Towards Targeted AI Improvement</a><time>11/30 22:56</time></li><li><span class="src">MIT Tech Review</span><a href="https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/" target="_blank" rel="noopener">Greater Zurich: A frontier lab for physical AI</a><time>11/30 22:00</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-mawashikata-1mai" target="_blank" rel="noopener">月頭の3手順と月末の締めは1枚の月次に収める — 月報の回し方を1枚で確認する形</a><time>11/30 21:58</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/atsu1979/articles/2a5db8ff768423" target="_blank" rel="noopener">自作評価99.0%、独立データ44.1%。11月に測り直した8件</a><time>11/30 21:20</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/abc_yoko/articles/e033b39662f96e" target="_blank" rel="noopener">LLMの会話履歴、毎回全部送る必要があるの？Bedrockで実測検証</a><time>11/30 21:17</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/dekita/articles/gennai-ai-agent-rule-two-layers" target="_blank" rel="noopener">生成AIエージェントを「禁止」と「確認」で縛る — デジタル庁のGennai基準から見る社内ルールの作り方</a><time>11/30 21:13</time></li><li><span class="src">ITmedia AI+</span><a href="https://www.itmedia.co.jp/aiplus/article/2611/30/2000003575/" target="_blank" rel="noopener">びっくりドンキー「ハンバーグロボット」実機映像を公開 人間は「人にしかできない作業を全力で」</a><time>11/30 21:07</time></li><li><span class="src">Zenn 生成AI</span><a href="https://zenn.dev/imsh/articles/14d315c8827b95" target="_blank" rel="noopener">生成AI時代、人間は上流の成果物をレビューしていればよいわけではない</a><time>11/30 21:06</time></li><li><span class="src">Mistral AI</span><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Introducing Mistral Multimodal Embed</a><time>11/30 21:00</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261130-amateur-astronomers-ai-dwarf-planet/" target="_blank" rel="noopener">Claudeを使ってアマチュア天文家が「準惑星候補の天体」を発見</a><time>11/30 21:00</time></li><li><span class="src">Hugging Face</span><a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" target="_blank" rel="noopener">Edge AI in wonderland</a><time>11/30 20:16</time></li><li><span class="src">GIGAZINE</span><a href="https://gigazine.net/news/20261130-doj-case-trace-nvidia-chip/" target="_blank" rel="noopener">NVIDIA製AIチップはどのように中国に密輸されているのか、4件の事件から密輸の実態が浮かび上がる</a><time>11/30 20:00</time></li><li><span class="src">MIT Tech Review</span><a href="https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/" target="_blank" rel="noopener">AI learns from us. How can we learn from AI?</a><time>11/30 19:00</time></li><li><span class="src">ZDNET Japan</span><a href="https://japan.zdnet.com/article/35255605/" target="_blank" rel="noopener">開発現場に迫る「統制」の壁--GitLabが提唱するガバナンスと、NTTデータ・日立システムズの実践知</a><time>11/30 17:31</time></li><li><span class="src">ZDNET Japan</span><a href="https://japan.zdnet.com/article/35255608/" target="_blank" rel="noopener">LPI-Japan、Linux技術者認定「LinuCレベル1/2」でAI時代に即した基礎知識を導入</a><time>11/30 16:57</time></li></ul>
+<p class="errors">⚠️ 取得できなかったソース: VentureBeat AI</p>
+
+<footer class="site">
+  毎朝5:30(JST)に自動生成 / 生成時刻: 12/1 18:32 JST<br>
+  ソース: 国内外32媒体のRSSを収集し、複数媒体が報じたトピックほど上位に表示しています。<br>
+  <a href="https://github.com/Takuya-ops/ai-morning-digest" target="_blank" rel="noopener">ai-morning-digest</a> / <a href="../privacy.html">プライバシーポリシー</a><br>
+  📱 スマホは「ホーム画面に追加」でアプリとして使えます
+</footer>
+</div>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('../sw.js').catch(() => {});
+</script>
+</body>
+</html>
