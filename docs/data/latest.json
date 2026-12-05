@@ -1,19 +1,14 @@
 {
  "schemaVersion": 3,
- "date": "2026-12-04",
- "generatedAt": "2026-12-03T20:41:45.511Z",
- "since": "2026-12-02T18:40:41.282Z",
+ "date": "2026-12-05",
+ "generatedAt": "2026-12-05T02:37:48.631Z",
+ "since": "2026-12-04T00:36:02.483Z",
  "windowHours": 26,
  "stats": {
-  "articleCount": 173,
+  "articleCount": 122,
   "feedCount": 32,
-  "topicCount": 154,
+  "topicCount": 116,
   "feedErrors": [
-   {
-    "feedId": "deepmind",
-    "feedName": "Google DeepMind",
-    "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
-   },
    {
     "feedId": "venturebeat-ai",
     "feedName": "VentureBeat AI",
@@ -23,100 +18,66 @@
  },
  "topics": [
   {
-   "id": "eae4398f254163a266e9a3f4",
+   "id": "349546b5f6d2dba56e60ac7b",
    "topics": [
     "モデル・API",
-    "音声"
+    "研究・論文"
    ],
    "summaryStyles": {
-    "short": "Googleが音声対話モデル「Gemini 4 Live」を発表。\n応答開始速度が0.39秒に短縮され翻訳も強化。\nアプリやスマートグラスなどに順次展開される。",
-    "detail": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」および音声翻訳モデル「Gemini 4 Live Translate」を発表した。応答開始までの時間を0.39秒に大幅短縮し、70以上の言語に対応する同時通訳機能や映像から自発的に話しかける機能を追加した。GeminiアプリやGoogle翻訳、スマートグラス等に順次展開される。",
-    "simple": "Googleが音声会話AI「Gemini 4 Live」などを発表しました。話し始めてから応答するまでの時間が0.39秒と非常に高速になり、70以上の言語でリアルタイムの同時通訳が利用できるようになります。アプリやスマートグラスに導入されます。"
+    "short": "アリババが新モデル「Qwen4-35B-A3B」を公開\n約3分の1のサイズで上位モデルと同等の性能を実現\nApache 2.0ライセンスで商用利用も可能",
+    "detail": null,
+    "simple": "中国のアリババが、新しい高性能なAIモデルを無料で公開しました。これまでのモデルに比べてサイズが約3分の1とコンパクトになり、パソコンなどの手元の環境でも動かしやすくなっています。それでありながら優れた性能を持ち、ビジネスなどでも自由に使えるライセンスで提供されています。"
    },
    "faq": [
     {
-     "q": "Gemini 4 Liveの応答速度は何秒ですか？",
-     "a": "応答開始まで0.39秒です。"
+     "q": "モデルはどこからダウンロードできますか？",
+     "a": "Hugging FaceやModelScopeからダウンロード可能です。"
     },
     {
-     "q": "対応言語数はいくつですか？",
-     "a": "音声翻訳モデルは70以上の言語に対応しています。"
+     "q": "商用利用は可能ですか？",
+     "a": "Apache 2.0ライセンスで公開されており、商用利用や改変、再配布が広く認められています。"
     },
     {
-     "q": "どこで利用できますか？",
-     "a": "GeminiアプリやGoogle翻訳、スマートグラスなどに順次展開されます。"
+     "q": "どのようなハードウェア要件で動作しますか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 1,
-   "headline": "Google、応答速度0.39秒の音声対話モデル「Gemini 4 Live」発表",
-   "summary": "Googleは、リアルタイム音声対話モデル「Gemini 4 Live」と音声翻訳モデル「Gemini 4 Live Translate」を発表した。応答開始までの時間を0.39秒に短縮し、70以上の言語の同時通訳に対応する。GeminiアプリやGoogle翻訳、スマートグラスなどに順次展開される。",
-   "whyItMatters": "音声対話の遅延が大幅に短縮され、より自然なリアルタイムのコミュニケーションが可能になるため。",
-   "score": 29.5,
-   "sourceCount": 8,
+   "headline": "アリババ、新AIモデル「Qwen4-35B-A3B」をオープン公開",
+   "summary": "Alibaba CloudのAI開発チームQwenは、Qwen4世代で初となるオープンウェイトモデル「Qwen4-35B-A3B」を公開しました。従来のQwen3.8-27Bの性能を上回り、約3分の1のサイズでありながらQwen3.8-Flash-Nextと同等の性能をうたっています。モデルの重みはHugging FaceやModelScopeから取得可能で、改変や商用利用が認められたApache 2.0ライセンスで提供されます。",
+   "whyItMatters": "ローカル環境で動作する軽量かつ高性能なオープンモデルの拡充により、コストを抑えたAI活用の選択肢が広がります。",
+   "score": 11,
+   "sourceCount": 3,
    "entities": [
-    "google",
-    "gemini"
+    "alibaba",
+    "huggingface",
+    "qwen"
    ],
    "articles": [
     {
-     "title": "Googleが音声会話AI「Gemini 4 Live」とリアルタイム通訳AI「Gemini 4 Live Translate」をリリース、GeminiアプリやGoogle翻訳で使える",
-     "link": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+     "title": "「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう",
+     "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-04T07:36:58.000Z"
+    },
+    {
+     "title": "ローカルで動く高性能AI「Qwen4-35B-A3B」が登場、Qwen3.8-Flash-Nextと同等性能",
+     "link": "https://gigazine.net/news/20261204-qwen4-35b-a3b/",
      "feedName": "GIGAZINE",
      "lang": "ja",
-     "date": "2026-12-03T03:46:00.000Z"
+     "date": "2026-12-04T03:53:00.000Z"
     },
     {
-     "title": "Google、音声対話モデル「Gemini 4 Live」発表 応答開始まで0.39秒に 70以上の言語の同時通訳モデルも",
-     "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003657/",
-     "feedName": "ITmedia NEWS",
+     "title": "Qwen3.8-27B超え「Qwen4-35B-A3B」無償公開。Qwen3.8-Flash-Nextに匹敵",
+     "link": "https://pc.watch.impress.co.jp/docs/news/2161928.html",
+     "feedName": "PC Watch",
      "lang": "ja",
-     "date": "2026-12-02T23:33:22.000Z"
-    },
-    {
-     "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
-     "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
-     "feedName": "Ars Technica AI",
-     "lang": "en",
-     "date": "2026-12-02T19:21:36.000Z"
-    },
-    {
-     "title": "グーグル、音声応答が3倍高速な「Gemini 4 Live」 翻訳も強化",
-     "link": "https://www.watch.impress.co.jp/docs/news/2161582.html",
-     "feedName": "Impress Watch",
-     "lang": "ja",
-     "date": "2026-12-03T04:44:55.000Z"
-    },
-    {
-     "title": "Google、リアルタイムの音声対話、音声翻訳の品質と速度を大幅に向上させた新モデル「Gemini 4 Live」「Gemini 4 Live Translate」を発表",
-     "link": "https://gihyo.jp/article/2026/12/gemini-4-live-gemini-4-live-translate?utm_source=feed",
-     "feedName": "gihyo.jp",
-     "lang": "ja",
-     "date": "2026-12-03T03:08:00.000Z"
-    },
-    {
-     "title": "Google翻訳、話し始めてから訳が聞こえるまで2秒未満に 「Gemini 4 Live Translate」発表",
-     "link": "https://japan.cnet.com/article/35255743/",
-     "feedName": "CNET Japan",
-     "lang": "ja",
-     "date": "2026-12-02T22:55:00.000Z"
-    },
-    {
-     "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
-     "link": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
-     "feedName": "The Decoder",
-     "lang": "en",
-     "date": "2026-12-02T19:43:05.000Z"
-    },
-    {
-     "title": "Gemini 4 Live とは：最初の音声まで 0.39 秒、音声エージェント開発者への影響と今週の確認",
-     "link": "https://zenn.dev/kenji_harada/articles/gemini-4-live-live-translate-announcement-daa4e30b",
-     "feedName": "Zenn 生成AI",
-     "lang": "ja",
-     "date": "2026-12-03T10:15:12.000Z"
+     "date": "2026-12-04T03:01:55.000Z"
     }
    ],
-   "articleKey": "https://gigazine.net/news/20261203-gemini-4-live-translate/",
+   "articleKey": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -124,90 +85,78 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "4e40ae3ee53912dfe52158cb09692ad9b91ce4204b2f61533940454c1ed21e53"
+    "scriptHash": "f8fe73ce8f1d7800a803128e9d0e81cd2b22b9c9b0b32d5ea452778f3b246db3"
    }
   },
   {
-   "id": "9d0a0ba597f516af9e88e6d5",
+   "id": "e044096dde7cc81571435176",
    "topics": [
+    "開発ツール",
     "エージェント",
-    "モデル・API"
+    "企業導入事例"
    ],
    "summaryStyles": {
-    "short": "常時稼働AIエージェント「dots」がPlusプランに対応。\nバックグラウンドで作業を継続しUIも刷新された。\n欧州など提供地域も拡大している。",
-    "detail": "OpenAIは、常駐型の常時稼働AIエージェント「dots」の提供範囲を広げ、月額20ドルの「ChatGPT Plus」プランのユーザーでも利用可能にした。会話をしていない間もバックグラウンドで自律的に作業を行い、進捗を確認できる「Activity」画面や1Password連携機能を新たに搭載。さらに、欧州経済領域（EEA）、英国、スイスへも提供地域が拡大された。",
-    "simple": "OpenAIは、指示がなくてもバックグラウンドで動き続けるAIエージェント「dots」を、ChatGPTの一般的な有料プラン（Plus）でも使えるようにしました。作業状況を確認できる画面などが追加され、より便利に使えます。"
+    "short": "NECがClaude Code活用の近代化サービスを開始\n高速、安全、ガバナンスの3つの特徴を提示\n現場での設定や運用パターンの共有も進展",
+    "detail": null,
+    "simple": "プログラミング作業を自律的に支援するAI「Claude Code」を、NECが企業の古いシステムを新しくする事業に導入しました。また、個人の開発者たちの間でも、このAIを効率的かつ安全に使いこなすためのルールやツールの組み合わせが積極的に研究されています。"
    },
    "faq": [
     {
-     "q": "dotsが利用できるプランはどれですか？",
-     "a": "ChatGPT Plus、Pro、Business、Enterpriseプランで利用可能です。"
+     "q": "NECのモダナイゼーションサービスの特徴は何ですか？",
+     "a": "高速、安全、ガバナンスの3つの特徴があるとされています。"
     },
     {
-     "q": "どのような新機能が追加されましたか？",
-     "a": "作業状況を確認できるActivity画面や1Password連携が追加されました。"
+     "q": "Claude Codeの「/goal」コマンドは何をする機能ですか？",
+     "a": "完了条件を事前に設定しておくと、評価モデルが条件を満たしたか判定し、満たすまで自動で作業を継続する仕組みです。"
     },
     {
-     "q": "提供地域はどこまで広がりましたか？",
-     "a": "欧州経済領域（EEA）、英国、スイスが新たに追加されました。"
+     "q": "NECのサービスの提供価格や開始日はいつですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 2,
-   "headline": "OpenAI、常時稼働AIエージェント「dots」をPlusプランにも提供拡大",
-   "summary": "OpenAIは、常駐型の常時稼働AIエージェント「dots」の提供対象を、月額20ドルの「ChatGPT Plus」ユーザーへ拡大した。会話していない間もバックグラウンドで作業を継続し、作業状況を確認するActivity画面や1Password連携が追加された。また、欧州など提供地域も拡大されている。",
-   "whyItMatters": "高度な自律型エージェント機能がより安価な有料プランで利用可能になり、ユーザーの作業効率向上が期待されるため。",
-   "score": 24,
-   "sourceCount": 6,
+   "headline": "NECがClaude Code活用サービス開始、開発現場での実践も進む",
+   "summary": "NECは、AIコーディング支援ツール「Claude Code」を活用したシステムのモダナイゼーションサービスを開始すると発表しました。高速性、安全性、ガバナンスの確保を特徴として掲げています。また、開発現場ではClaude Codeなどの自律型エージェントの運用ノウハウの共有や、他ツールと連携させた開発環境の構築など、実践的な活用事例が広がっています。",
+   "whyItMatters": "AIエージェントによるコーディング支援が個人利用にとどまらず、企業の基幹システム刷新や組織的な開発運用に組み込まれ始めています。",
+   "score": 7.5,
+   "sourceCount": 3,
    "entities": [
-    "openai",
-    "chatgpt"
+    "claude",
+    "nec",
+    "deepseek"
    ],
    "articles": [
     {
-     "title": "ChatGPT Plusでも常時稼働AIエージェント「dots」が利用可能に",
-     "link": "https://pc.watch.impress.co.jp/docs/news/2161505.html",
-     "feedName": "PC Watch",
+     "title": "NEC、「Claude Code」を使ったモダナイゼーションサービスを開始",
+     "link": "https://japan.zdnet.com/article/35255850/",
+     "feedName": "ZDNET Japan",
      "lang": "ja",
-     "date": "2026-12-03T02:45:31.000Z"
+     "date": "2026-12-04T05:49:00.000Z"
     },
     {
-     "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
-     "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
-     "feedName": "ITmedia AI+",
+     "title": "Codex と Claude Code 併用：セルフホストの TaroBird ADE で役割を分ける",
+     "link": "https://qiita.com/devEric_ai/items/b20215b3e008e9c6101a",
+     "feedName": "Qiita 生成AI",
      "lang": "ja",
-     "date": "2026-12-03T08:44:05.000Z"
+     "date": "2026-12-05T01:03:34.000Z"
     },
     {
-     "title": "ChatGPTの常駐型AIエージェント「dots」、月額20ドルのPlusでも利用可能に モバイルアプリも刷新",
-     "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003674/",
-     "feedName": "ITmedia NEWS",
+     "title": "Claude Code の既定モデルを Sonnet にして、Statusline に利用金額を円で出した話",
+     "link": "https://zenn.dev/dearone/articles/ddccb9f31cca29",
+     "feedName": "Zenn 生成AI",
      "lang": "ja",
-     "date": "2026-12-03T01:59:29.000Z"
+     "date": "2026-12-04T06:48:50.000Z"
     },
     {
-     "title": "米OpenAI、ChatGPT Plus向けに常時稼働エージェント「dots」を提供開始",
-     "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03494/",
-     "feedName": "日経クロステック",
+     "title": "Claude Codeの「使いこなし」は設定と運用で決まる。実践者がやっている5つの型",
+     "link": "https://zenn.dev/onigo/articles/289b88d7df3006",
+     "feedName": "Zenn 生成AI",
      "lang": "ja",
-     "date": "2026-12-03T01:15:00.000Z"
-    },
-    {
-     "title": "OpenAI、常時稼働AIエージェント「dots」をChatGPT Plusに開放 機能も強化",
-     "link": "https://www.watch.impress.co.jp/docs/news/2161413.html",
-     "feedName": "Impress Watch",
-     "lang": "ja",
-     "date": "2026-12-02T22:00:00.000Z"
-    },
-    {
-     "title": "ChatGPT、指示がなくても動くAI「Dots」をPlusプランにも開放 Museに対抗",
-     "link": "https://japan.cnet.com/article/35255733/",
-     "feedName": "CNET Japan",
-     "lang": "ja",
-     "date": "2026-12-02T21:01:00.000Z"
+     "date": "2026-12-04T03:57:39.000Z"
     }
    ],
-   "articleKey": "https://pc.watch.impress.co.jp/docs/news/2161505.html",
+   "articleKey": "https://japan.zdnet.com/article/35255850/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -215,78 +164,54 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "fafd7a1eb913928f62f3ced06d26eed85f6cae53fc5e7d59b72b9888bad6f9ef"
+    "scriptHash": "19c325cf35f9827a07e9fdcb90572f20594780085ace152ee8c57dbaaec97a3d"
    }
   },
   {
-   "id": "c4d30de812a60c30d8a7f13f",
+   "id": "7dd96501f27b5a89d487bc23",
    "topics": [
-    "開発ツール",
-    "資金調達・M&A"
+    "企業導入事例",
+    "規制・政策"
    ],
    "summaryStyles": {
-    "short": "OpenAIが旧Cursorへのモデル提供継続で合意。\n提供終了の方針を撤回し最新モデル等を提供する。\nモデル利用の保護策も強化された。",
-    "detail": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのAIモデル提供を継続することでSpaceXと合意した。今年8月に報じられた提供終了の方針を撤回する形となり、最新の最上位モデル「Astra」を含む「GPT-6」ファミリーが同ツールから利用可能になる。新たな契約においては、モデルや出力の利用に関する保護策が強化されている。",
-    "simple": "OpenAIは、プログラミング支援ツール「Grok Build（旧Cursor）」へのAIモデル提供を続けることで合意しました。以前は提供を終了する方針でしたが撤回され、最新の「Astra」などのモデルが引き続き使えます。"
+    "short": "OpenAIがカリフォルニア州の公的機関へAI提供を拡大\n月額基本料が無料、利用料は50%オフで提供\n対象はChatGPT Enterprise",
+    "detail": null,
+    "simple": "AIを開発するOpenAI社が、米カリフォルニア州の市役所や州政府などの公的機関に対して、ビジネス向けの高性能ChatGPTを破格の条件で提供することを決めました。基本料金を無料にし、使った分の費用も半額にすることで、公務員が業務でAIを使いやすくしています。"
    },
    "faq": [
     {
-     "q": "対象となったツールは何ですか？",
-     "a": "Grok Build（旧Cursor）です。"
+     "q": "割引の対象となるプランは何ですか？",
+     "a": "ChatGPT Enterpriseです。"
     },
     {
-     "q": "どのモデルが利用可能になりますか？",
-     "a": "Astraを含むGPT-6ファミリーのモデルが利用可能になります。"
+     "q": "どのような割引が適用されますか？",
+     "a": "1ユーザーごとの月額プラットフォーム料金が無料になり、利用料が50%オフになります。"
     },
     {
-     "q": "提供終了の方針はどうなりましたか？",
-     "a": "8月に示されていた提供終了方針は撤回されました。"
+     "q": "日本など他の地域の自治体にも同様の割引は適用されますか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 3,
-   "headline": "OpenAI、旧Cursorへのモデル提供継続でSpaceXと合意",
-   "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結した。8月に示していた提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーの提供を行う。新契約ではモデル利用の保護策が強化されている。",
-   "whyItMatters": "主要な開発者向けツールにおける最新AIモデルの継続利用が担保され、開発エコシステムへの影響が回避されたため。",
-   "score": 18,
-   "sourceCount": 4,
+   "headline": "OpenAI、カリフォルニア州公的機関向けにChatGPT割引提供へ",
+   "summary": "OpenAIは、米カリフォルニア州の公務員向けにAIアクセスの提供を拡大すると発表しました。対象となる州および地方自治体の機関は、1ユーザーあたりの月額プラットフォーム基本料金が無料となり、利用料金が50%オフで「ChatGPT Enterprise」を導入できます。これにより、行政機関における生成AIの業務活用を後押しする狙いがあります。",
+   "whyItMatters": "公共部門への大幅な割引提供により、行政サービスにおけるAI導入の障壁が下がり普及が加速する可能性があります。",
+   "score": 5.5,
+   "sourceCount": 1,
    "entities": [
-    "openai",
-    "gpt",
-    "grok",
-    "cursor"
+    "chatgpt"
    ],
    "articles": [
     {
-     "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続 終了方針から一転、「Astra」も提供へ",
-     "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
-     "feedName": "ITmedia AI+",
-     "lang": "ja",
-     "date": "2026-12-03T04:06:27.000Z"
-    },
-    {
-     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-     "feedName": "TechCrunch AI",
+     "title": "Expanding AI access for California’s public servants",
+     "link": "https://openai.com/index/expanding-ai-access-california-government",
+     "feedName": "OpenAI",
      "lang": "en",
-     "date": "2026-12-03T02:10:36.000Z"
-    },
-    {
-     "title": "OpenAI、旧Cursorへのモデル提供でSpaceXと合意 「GPT-6.2 Astra」も利用可能に",
-     "link": "https://japan.cnet.com/article/35255756/",
-     "feedName": "CNET Japan",
-     "lang": "ja",
-     "date": "2026-12-03T05:10:00.000Z"
-    },
-    {
-     "title": "Grok Build(Cursor)、OpenAIの最新モデルが復活",
-     "link": "https://www.watch.impress.co.jp/docs/news/2161528.html",
-     "feedName": "Impress Watch",
-     "lang": "ja",
-     "date": "2026-12-03T03:06:53.000Z"
+     "date": "2026-12-04T16:00:00.000Z"
     }
    ],
-   "articleKey": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+   "articleKey": "https://openai.com/index/expanding-ai-access-california-government",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -294,64 +219,53 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "4f576286f4b1139bdabb21f0233eb08043826c2613d22d9678fb08a28c7642cd"
+    "scriptHash": "4b319f50a20ed8c07d9338b3467e0985413efcddca143bf9223a465915fd5a0a"
    }
   },
   {
-   "id": "b6e1cbabe56afd87591ea3b0",
+   "id": "39c310c23ba3fb012435f791",
    "topics": [
-    "モデル・API",
-    "企業導入事例"
+    "規制・政策"
    ],
    "summaryStyles": {
-    "short": "AWSが独自AIモデル「Ergo」を発表した。\nAmazon BedrockでCyberモデルも提供開始。\n年次イベントre:Inventで明らかにされた。",
-    "detail": "Amazon Web Servicesは年次イベント「AWS re:Invent 2026」にて、独自開発のオープンウエートAIモデル「Amazon Ergo」を発表した。また、OpenAIとの提携拡大に伴い、Amazon Bedrockにおいて「GPT-6 Cyber」モデルの提供を開始することも明らかにされ、クラウドサービスにおけるAIラインナップが強化されている。",
-    "simple": "AWSが年次イベントで独自開発のAIモデル「Amazon Ergo」を発表しました。さらに、Amazon Bedrockを通じてOpenAIのモデルが利用できるようになるなど、AWSのAIサービスがさらに拡充されています。"
+    "short": "Nvidiaが四半期報告書の提出遅延の理由を説明\n経営幹部の姿勢に問題があったと報告\nフアンCEOへの調査も継続中",
+    "detail": null,
+    "simple": "AI向け半導体で世界を牽引するエヌビディア社が、公的な財務レポートの提出が遅れている原因について、経営トップの姿勢や企業風土に問題があったと公表しました。同社のジェンスン・フアンCEOに対する調査も続いており、企業管理体制への注目が集まっています。"
    },
    "faq": [
     {
-     "q": "AWSが発表した独自AIモデルは何ですか？",
-     "a": "Amazon Ergoです。"
+     "q": "Nvidiaが報告書遅延の理由として挙げた表現は何ですか？",
+     "a": "「tone at the top（経営トップの姿勢・企業風土）」に問題があったと指摘しています。"
     },
     {
-     "q": "どのイベントで発表されましたか？",
-     "a": "AWS re:Invent 2026です。"
+     "q": "誰に対する調査が続いていますか？",
+     "a": "ジェンスン・フアンCEOに対する調査が続いています。"
     },
     {
-     "q": "どのモデルがBedrockで提供されますか？",
-     "a": "GPT-6 Cyberなどが提供されます。"
+     "q": "四半期報告書はいつ提出される予定ですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 4,
-   "headline": "AWS、独自開発のオープンウエートAIモデル「Ergo」を発表",
-   "summary": "Amazon Web Servicesは、年次イベント「AWS re:Invent 2026」において、独自開発のオープンウエートAIモデル「Amazon Ergo」を発表した。あわせて、OpenAIの「GPT-6 Cyber」モデルもAmazon Bedrock経由で利用可能になるなど、提携拡大が明らかにされた。",
-   "whyItMatters": "AWSが独自モデルの展開と主要AI企業との連携強化を同時に進め、クラウド上のAI基盤を拡充しているため。",
-   "score": 7,
-   "sourceCount": 2,
+   "headline": "米エヌビディア、経営陣の姿勢を問題視　SEC報告遅延で",
+   "summary": "Nvidiaは米証券取引委員会（SEC）への新たな提出書類において、四半期報告書の提出が遅れている理由として経営陣の姿勢（tone at the top）に問題があったと指摘しました。同社を巡ってはジェンスン・フアンCEOに対する調査が続いており、社内統制の不備が露呈した形となっています。",
+   "whyItMatters": "半導体大手のトップに対する調査と内部統制の懸念は、市場の信頼や今後の企業ガバナンスに影響を与える恐れがあります。",
+   "score": 4.5,
+   "sourceCount": 1,
    "entities": [
-    "gpt",
-    "amazon",
-    "aws",
-    "openai"
+    "nvidia"
    ],
    "articles": [
     {
-     "title": "AWSがオープンウエートのAIモデル「Ergo」発表、GPT-6 Cyberも利用可能に",
-     "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120300004/",
-     "feedName": "日経クロステック",
-     "lang": "ja",
-     "date": "2026-12-03T20:00:00.000Z"
-    },
-    {
-     "title": "OpenAI、AWSとの提携を拡大 Amazon BedrockでCyberモデルを提供",
-     "link": "https://codezine.jp/article/detail/30557",
-     "feedName": "CodeZine",
-     "lang": "ja",
-     "date": "2026-12-03T02:30:00.000Z"
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "feedName": "TechCrunch AI",
+     "lang": "en",
+     "date": "2026-12-05T01:29:08.000Z"
     }
    ],
-   "articleKey": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120300004/",
+   "articleKey": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -359,67 +273,54 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "e0085383a6b45b699fc1a248a4d53a0fdeb2db63872f76191e13a5c9a1cd2783"
+    "scriptHash": "f771249cc598c5777a1917450c00c5aaba4d9f0466c96e52aeee2fce7576742e"
    }
   },
   {
-   "id": "f037a82d01e0436b62639681",
+   "id": "8070e13f8298167de8bf94c6",
    "topics": [
-    "企業導入事例",
-    "研究・論文"
+    "資金調達・M&A",
+    "モデル・API"
    ],
    "summaryStyles": {
-    "short": "AWSがデータセンター向けに外部AI提供を開始。\n生成AIの実測検証でモデルごとの癖が判明。\n実務での利用時の注意点が浮き彫りに。",
-    "detail": "AWSは顧客のデータセンターにAI基盤を構築する「AWS AI Factories」において、OpenAIやAnthropicのモデルに対応することを発表した。これに加え、ChatGPT、Claude、Geminiの各モデルを同一条件で比較した実測テストでは、要約時に数字を落とす事例や、計算途中で自己訂正する動きなどが確認され、実務導入における精度検証の重要性が示されている。",
-    "simple": "AWSは企業のデータセンターにOpenAIやAnthropicのAIを導入できる新サービスを発表しました。また、各社AIの実測テストでは、要約で数字が抜けるなどの失敗例も報告されており、実務での慎重な利用が求められます。"
+    "short": "OpenAIの年換算売上高が約500億ドル規模と報道\n四半期売上は停滞、新モデルの請求問題が影響か\n広告収入の改善傾向も示唆",
+    "detail": null,
+    "simple": "OpenAI社の年間換算の売上が約500億ドル（数兆円規模）に達していると報じられました。直近の3カ月間は売上の伸びが一時的に止まっていましたが、新しいAIモデルの利用料金の請求トラブルが原因と説明されています。また、広告による収入が増えている兆しもあります。"
    },
    "faq": [
     {
-     "q": "AWS AI FactoriesでどのAIモデルが提供されますか？",
-     "a": "OpenAIおよびAnthropicのAIモデルが提供されます。"
+     "q": "四半期の売上が停滞した要因として何が挙げられていますか？",
+     "a": "2つの新しい最先端モデルにおいて請求上の問題（billing issue）があったと説明されています。"
     },
     {
-     "q": "実測テストでどのような問題が見つかりましたか？",
-     "a": "要約タスクで数字が抜け落ちる、計算タスクで一時的に誤答するなどの現象が確認されました。"
+     "q": "年換算売上高はいくらと報じられましたか？",
+     "a": "約500億ドル規模と報じられています。"
     },
     {
-     "q": "検証はいつ実施されましたか？",
-     "a": "2026年11月23日に実施されました。"
+     "q": "問題が発生した2つのフロンティアモデルの具体的な名前は何ですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 5,
-   "headline": "AWS、顧客データセンターに外部AIモデル提供へ 実測検証も実施",
-   "summary": "Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」で、OpenAIやAnthropicのモデル提供を発表した。一方、生成AI各社の要約・計算タスクに関する同一条件での実測検証では、モデルごとに数値の欠落や一時的な誤答といった特有の課題が見つかっている。",
-   "whyItMatters": "オンプレミス環境での先端AI利用が進む一方、実務適用におけるモデルの挙動の癖やリスクへの注意喚起となるため。",
-   "score": 6,
-   "sourceCount": 2,
+   "headline": "OpenAIの年換算売上高が約500億ドル規模で推移と報道",
+   "summary": "OpenAIの年換算売上高が約500億ドル規模で推移していると報じられました。直近四半期の売上は横ばい状態だったとされていますが、同社によれば2つの新たな最先端モデルにおいて請求関連の不具合が発生していたことが影響したとされています。一方で広告収入は改善傾向にある可能性も伝えられています。",
+   "whyItMatters": "AI市場のトップランナーであるOpenAIの収益成長ペースと新たな収益源の確立状況を示す重要な指標となります。",
+   "score": 4.5,
+   "sourceCount": 1,
    "entities": [
-    "openai",
-    "chatgpt",
-    "anthropic",
-    "claude",
-    "amazon",
-    "aws",
-    "gemini"
+    "openai"
    ],
    "articles": [
     {
-     "title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
-     "link": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
-     "feedName": "Publickey",
-     "lang": "ja",
-     "date": "2026-12-03T15:29:28.000Z"
-    },
-    {
-     "title": "AIチャットの要約は数字を落とすのか — ChatGPT・Claude・Geminiを同一条件で実測した記録",
-     "link": "https://zenn.dev/aitool_times/articles/6111bbdbb37340",
-     "feedName": "Zenn 生成AI",
-     "lang": "ja",
-     "date": "2026-12-03T08:13:10.000Z"
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "feedName": "TechCrunch AI",
+     "lang": "en",
+     "date": "2026-12-05T00:14:47.000Z"
     }
    ],
-   "articleKey": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+   "articleKey": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -427,54 +328,52 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "8e762726de084e2e8b6e06ade2742d00879de2e1f8e00a1aca12c10721ec7e46"
+    "scriptHash": "be9c170ea14b63261002326df065ed8ad03507e465c254c939c841c96328a900"
    }
   },
   {
-   "id": "4cb875fa8c036c79f5f03afb",
+   "id": "5ff8b8fa02737c6f2eefe9ae",
    "topics": [
-    "企業導入事例",
-    "モデル・API"
+    "国内動向",
+    "企業導入事例"
    ],
    "summaryStyles": {
-    "short": "IntuitとOpenAIが「NightFalcon」を構築。\nセキュリティワークフローの調査を自動化する。\nビジネス知識とサイバー能力を統合した。",
-    "detail": "IntuitとOpenAIは、複雑なワークフローのセキュリティ保護を目的とした新システム「NightFalcon」を構築した。本システムは、Intuitの持つ詳細なビジネスコンテキストとOpenAIの高度なサイバーセキュリティ機能を統合することで、インシデントの調査自動化や修復プロセスのガイドを行う。",
-    "simple": "IntuitとOpenAIが協力し、企業のセキュリティ対策や調査を自動化するシステム「NightFalcon」を作りました。ビジネスの文脈理解とAIのサイバー技術を組み合わせています。"
+    "short": "ローソンがロボット調理ラーメンを販売\nスマホ注文で「鍋さばきロボ」が店内調理\n3店舗限定で展開",
+    "detail": null,
+    "simple": "コンビニ大手のローソンが、ロボットが鍋を振ってラーメンを調理する新しい試みを始めました。お客さんはスマホから注文し、お店の中でロボットが作ったできたてのラーメンを受け取ることができます。まずは限定された3店舗で導入されています。"
    },
    "faq": [
     {
-     "q": "NightFalconは何を目的としていますか？",
-     "a": "複雑なワークフローのセキュリティ保護、調査の自動化、修復のガイドです。"
+     "q": "どのようにして注文を行いますか？",
+     "a": "スマートフォンから注文します。"
     },
     {
-     "q": "どの企業が共同で構築しましたか？",
-     "a": "IntuitとOpenAIです。"
+     "q": "何店舗で販売されていますか？",
+     "a": "3店舗限定で販売されています。"
     },
     {
-     "q": "どのような強みを組み合わせていますか？",
-     "a": "IntuitのビジネスコンテキストとOpenAIのサイバーセキュリティ能力を組み合わせています。"
+     "q": "対象となる3店舗の場所やラーメンの価格はいくらですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 6,
-   "headline": "IntuitとOpenAI、複雑な業務ワークフロー保護の「NightFalcon」構築",
-   "summary": "IntuitとOpenAIは、複雑なセキュリティワークフローの調査自動化と修復支援を行う新システム「NightFalcon」を共同で構築した。Intuitが持つ豊富なビジネスコンテキストと、OpenAIのサイバーセキュリティ領域における能力を組み合わせている。",
-   "whyItMatters": "金融・ビジネス領域の複雑な脅威やセキュリティインシデントへの対応を、AIで高度に自動化できるため。",
-   "score": 5.5,
+   "headline": "ローソン、「鍋さばきロボ」が店内調理するラーメンを発売",
+   "summary": "ローソンは、調理ロボットを活用して店内で仕上げるラーメンの販売を開始しました。利用者はスマートフォンから注文を行い、専用のロボットが鍋をさばいて調理を行う仕組みです。本取り組みは3店舗限定で実施されています。",
+   "whyItMatters": "外食・小売業界における人手不足の解消に向け、店舗内調理の自動化・ロボット活用の実証が進んでいます。",
+   "score": 4.5,
    "sourceCount": 1,
-   "entities": [
-    "openai"
-   ],
+   "entities": [],
    "articles": [
     {
-     "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-     "link": "https://openai.com/business/customer-stories/intuit",
-     "feedName": "OpenAI",
-     "lang": "en",
-     "date": "2026-12-03T14:00:00.000Z"
+     "title": "ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定",
+     "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-04T23:00:00.000Z"
     }
    ],
-   "articleKey": "https://openai.com/business/customer-stories/intuit",
+   "articleKey": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -482,52 +381,53 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "ed75e1468278157c37f518f7b8dc6bf96cfbc0e74a3750c22f44d1e17c6ce9f4"
+    "scriptHash": "2ce73ac9fb078b06336b13375a80340453a5b15819a47b50ba2a099949a4e888"
    }
   },
   {
-   "id": "945434b71ed25cba06492454",
+   "id": "805c523ed4bf278e45997c6b",
    "topics": [
-    "研究・論文",
-    "規制・政策"
+    "資金調達・M&A"
    ],
    "summaryStyles": {
-    "short": "OpenAIがアライメントの計測手法を公開。\n静的評価やトレーニング中の監視などを活用。\n各手法の有効性と限界について解説。",
-    "detail": "OpenAIは、AIモデルのアライメント（安全性や意図の整合性）を計測するための手法について公表した。具体的には、静的な評価手法、トレーニングやデプロイメントの過程におけるリアルタイム監視、外部からの敵対的監査の3つを組み合わせて実施している。それぞれの検証アプローチが明らかにできることと、対応しきれない限界についても説明している。",
-    "simple": "OpenAIは、AIの安全性を確認する「アライメント」の測定方法について解説しました。静的なテストや訓練中の監視、攻撃的なテストなどを組み合わせて安全性を測っています。"
+    "short": "TSMCが米アリゾナ工場に1000億ドルを追加投資へ\n旺盛な半導体需要に対応\n現地での供給体制を大幅強化",
+    "detail": null,
+    "simple": "世界最大の半導体製造企業である台湾のTSMCが、アメリカのアリゾナ州に作っている半導体工場に、さらに1,000億ドル（約15兆円規模）という巨額の追加資金を投じることを決めました。世界中でAI用などの半導体が足りなくなっていることに対応するためです。"
    },
    "faq": [
     {
-     "q": "アライメント計測に用いる主なアプローチは何ですか？",
-     "a": "静的評価、モニタリング、敵対的監査の3つです。"
+     "q": "追加投資の金額はいくらですか？",
+     "a": "1,000億ドルです。"
     },
     {
-     "q": "モニタリングはどの段階で行われますか？",
-     "a": "トレーニング中およびデプロイ時に行われます。"
+     "q": "投資の対象となる拠点はどこですか？",
+     "a": "米国アリゾナ州の新しいチップ工場です。"
     },
     {
-     "q": "手法の公開目的は何ですか？",
-     "a": "アライメント計測で何がわかり、どこに限界があるかを説明するためです。"
+     "q": "追加投資によって建設される工場の稼働開始時期はいつですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 7,
-   "headline": "OpenAI、AIモデルのアライメント計測手法について解説",
-   "summary": "OpenAIは、開発するAIモデルの意図整合性（アライメント）をどのように測定しているかについての詳細を公開した。静的な評価、トレーニングおよびデプロイ時のモニタリング、敵対的監査（アドバーサリアル・オーディティング）という3つのアプローチを活用している。",
-   "whyItMatters": "AIの安全性や信頼性を担保するための検証プロセスと、その限界を透明性高く示す取り組みであるため。",
-   "score": 5.5,
+   "headline": "TSMC、半導体需要急増で米アリゾナ工場に1000億ドル追加投資へ",
+   "summary": "半導体受託製造大手のTSMCが、米アリゾナ州に建設中の新工場へさらに1,000億ドルを追加投資する方針であることが報じられました。世界的なチップ需要の過熱に応えるための増産体制の強化を目的としています。",
+   "whyItMatters": "巨額の追加投資は、AIインフラの基盤となる先端半導体の長期的な需要拡大と、米国国内での製造強化を強く裏付けています。",
+   "score": 4.5,
    "sourceCount": 1,
-   "entities": [],
+   "entities": [
+    "tsmc"
+   ],
    "articles": [
     {
-     "title": "How we measure alignment",
-     "link": "https://openai.com/index/how-we-measure-alignment",
-     "feedName": "OpenAI",
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "feedName": "TechCrunch AI",
      "lang": "en",
-     "date": "2026-12-03T12:00:00.000Z"
+     "date": "2026-12-04T22:07:35.000Z"
     }
    ],
-   "articleKey": "https://openai.com/index/how-we-measure-alignment",
+   "articleKey": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -535,51 +435,57 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "efa97130de6d0fa4d10416156f5f3f98f4dcbdb61d02535f57ba98704f6f2bcc"
+    "scriptHash": "8b2c930f09f55735d9a6b0adac4a9422ed0166929f09d1255a3550012146ebb0"
    }
   },
   {
-   "id": "3e66faa090f5761e701ab1de",
+   "id": "8711f53ce12ed7c85f60def2",
    "topics": [
-    "企業導入事例"
+    "音声",
+    "モデル・API",
+    "開発ツール"
    ],
    "summaryStyles": {
-    "short": "法律事務所PillsburyがAI活用を刷新。\n過去の法的知識を効率的に引き出す。\n判断は弁護士が行いAIが業務を支援する。",
-    "detail": "法律事務所PillsburyのチーフAIオフィサーを務めるOz Benamram氏が、組織内の法的な集合知へのアクセス方法の刷新について言及した。最終的な法的判断を下すのは人間である弁護士としつつ、事務所内の過去の膨大な業務実績や知見をAIが効率的に引き出して活用を支援する仕組みを構築している。",
-    "simple": "法律事務所Pillsburyでは、過去の法務データや知見をAIを使って効率よく引き出す仕組みを取り入れています。最終的な判断は弁護士が行い、AIはリサーチや過去の事例の参照をサポートします。"
+    "short": "ClaudeがApple Watchでの音声対話に対応\n手元で直接音声によるやり取りが可能に\n無料プランを含む全プランで利用可能",
+    "detail": null,
+    "simple": "Anthropic社のAI「Claude（クロード）」が、Apple Watchを使って声で会話できるようになりました。有料プランの人だけでなく、無料のアカウントを使っているすべての人が手元の時計に話しかけてAIを利用できます。"
    },
    "faq": [
     {
-     "q": "PillsburyのチーフAIオフィサーは誰ですか？",
-     "a": "Oz Benamram氏です。"
+     "q": "どのプランのユーザーが利用できますか？",
+     "a": "無料プランを含むすべてのプランで利用可能です。"
     },
     {
-     "q": "AIはどのような役割を果たしますか？",
-     "a": "過去の業務実績や法的知識を引き出して弁護士の作業を支援します。"
+     "q": "対応した端末は何ですか？",
+     "a": "Apple Watchです。"
     },
     {
-     "q": "法的判断は誰が行いますか？",
-     "a": "人間の弁護士が判断を下します。"
+     "q": "日本語の音声対話にも対応していますか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 8,
-   "headline": "法律事務所Pillsbury、AIを活用して過去の法的知識の活用法を刷新",
-   "summary": "大手法律事務所PillsburyのチーフAIオフィサーであるOz Benamram氏が、事務所内における法的知識のアクセスの仕組みをAIでどのように再構築しているかを語った。最終的な法的判断は弁護士が担いつつ、AIが過去の業務実績を効率的に引き出す支援を行う。",
-   "whyItMatters": "専門性の高い法務分野において、人間の専門家とAIの役割分担を進める具体的な導入実例を示すため。",
-   "score": 5,
+   "headline": "AI「Claude」、Apple Watchでの音声対話に対応",
+   "summary": "Anthropicが提供するAIサービス「Claude」が、Apple Watchにおける音声対話機能に対応しました。この新機能は、無料プランを含むすべてのプランの利用者を対象に提供されています。手元のウェアラブル端末から直接音声を通じてAIとやり取りすることが可能になります。",
+   "whyItMatters": "スマートウォッチ上での音声対話対応により、スマートフォンを取り出さずにAIを利用できる環境が日常に浸透します。",
+   "score": 4.5,
    "sourceCount": 1,
-   "entities": [],
+   "entities": [
+    "anthropic",
+    "claude",
+    "apple"
+   ],
    "articles": [
     {
-     "title": "Pillsbury is rethinking access to its collective legal knowledge",
-     "link": "https://openai.com/business/customer-stories/pillsbury",
-     "feedName": "OpenAI",
-     "lang": "en",
-     "date": "2026-12-03T08:00:00.000Z"
+     "title": "ClaudeがApple Watchでの音声対話に対応 全プランで利用可",
+     "link": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-04T22:00:00.000Z"
     }
    ],
-   "articleKey": "https://openai.com/business/customer-stories/pillsbury",
+   "articleKey": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -587,54 +493,54 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "fe608eed8fcd16d8d97b49460e19110b9b99c8f410412a7cf6631873761c4838"
+    "scriptHash": "96219c7675b099696a508581226d4d2142ae8c5d48e63b2b7b02b7362a4d5c51"
    }
   },
   {
-   "id": "b29cd02dde08de0185ebe863",
+   "id": "01d91e532b58ddf318b4485a",
    "topics": [
-    "研究・論文",
-    "企業導入事例"
+    "規制・政策",
+    "研究・論文"
    ],
    "summaryStyles": {
-    "short": "OpenAIがフロンティア知能の需要を調査。\nビジネスでの推論モデルの利用拡大を分析。\n役割ごとの利用実態の違いを明らかにしている。",
-    "detail": "OpenAI経済研究部門は、最先端の推論モデルに対するビジネス分野からの需要動向に関する調査を実施した。企業におけるフロンティアモデルの利用がどのように成長しているか、また業務の役割や求められる能力に応じて、AIの利用実態や活用度合いがどのように変動しているかを分析している。",
-    "simple": "OpenAIの経済研究チームが、最先端のAIモデルがビジネスでどのように求められ使われているかを調査しました。業務の役割によってAIの利用方法や頻度がどう違うかを分析しています。"
+    "short": "OpenAIの外部評価者受入プログラムで苦情が表面化\nApollo Research幹部がアクセスの制限を指摘\n安全性の第三者評価の在り方に疑問",
+    "detail": null,
+    "simple": "OpenAIが自社のAIの安全性を外部の専門家に調べてもらう仕組みを作りましたが、その調査員に対して厳しい制限をかけているとして不満の声が上がっています。外部評価機関の幹部が苦情を訴えており、きちんと安全性が検証できるのか疑問視されています。"
    },
    "faq": [
     {
-     "q": "どの部門が調査を実施しましたか？",
-     "a": "OpenAI経済研究部門です。"
+     "q": "不満を訴えているのはどの組織ですか？",
+     "a": "Apollo Researchの幹部です。"
     },
     {
-     "q": "何についての調査ですか？",
-     "a": "フロンティア知能（最先端の推論モデル）に対するビジネス上の需要や利用状況です。"
+     "q": "何に対する苦情ですか？",
+     "a": "OpenAIのラボに独立した評価者を受け入れるパイロットプログラムにおいて、評価者への制限が行われていることに対する苦情です。"
     },
     {
-     "q": "調査ではどのような点が分析されていますか？",
-     "a": "役割や能力に応じた利用の成長や違いが分析されています。"
+     "q": "具体的にどのような制限が課されているのですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 9,
-   "headline": "OpenAI経済研究、フロンティア知能モデルに対するビジネス需要を調査",
-   "summary": "OpenAI経済研究部門は、最先端の推論モデルに対するビジネス分野での利用がどのように拡大しているかについての調査結果をまとめた。役割や能力に応じて、ビジネス現場でのAIの活用方法や利用頻度がどのように異なっているかを検証している。",
-   "whyItMatters": "高度な推論能力を持つAIモデルが実際のビジネス環境でどのように受容され、活用されているかの実態を把握できるため。",
-   "score": 5,
+   "headline": "OpenAI、外部評価者のアクセス制限で批判に直面",
+   "summary": "OpenAIが研究室内に外部の独立評価者を受け入れるパイロットプログラムにおいて、制約を課していることへの不満が浮上しています。AIの安全性評価を手掛けるApollo Researchの幹部がその制限について苦言を呈しており、第三者による安全性検証の実効性に懸念が生じています。",
+   "whyItMatters": "先端AIの安全性やリスクを客観的に評価する外部組織への制限は、透明性の確保や安全基準の信頼性に関わる問題です。",
+   "score": 4.5,
    "sourceCount": 1,
    "entities": [
     "openai"
    ],
    "articles": [
     {
-     "title": "The demand for frontier intelligence",
-     "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-     "feedName": "OpenAI",
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "feedName": "TechCrunch AI",
      "lang": "en",
-     "date": "2026-12-02T20:00:00.000Z"
+     "date": "2026-12-04T21:02:42.000Z"
     }
    ],
-   "articleKey": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "articleKey": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -642,52 +548,53 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "0978b7def2e096fe6cbf2086161d5b6217bafa10476fa82a01011c3271975728"
+    "scriptHash": "dcc1239f7a9d6af6bec53da13fd64acd4937c49c81117465e2379d3e62a89efd"
    }
   },
   {
-   "id": "cb268dfcb2ffdabc133d69ee",
+   "id": "d62c8719f3858e8cd1519689",
    "topics": [
-    "企業導入事例",
-    "エージェント"
+    "規制・政策"
    ],
    "summaryStyles": {
-    "short": "リバネスCIOがAIエージェント「dot」を活用。\n古いスライドの指摘やSlack対応で活躍。\n日常業務の効率化に貢献している。",
-    "detail": "リバネスのCIOであるGeorge Yoshida氏は、常時稼働型のAIエージェント「dot」の活用事例について語った。セミナー開催の前日、dotがプレゼン資料内の古いスライドを自発的に見つけて指摘してくれたほか、Slack上でのITリクエストへの対応などでも実務を強力にサポートしているという。",
-    "simple": "リバネスのCIOであるGeorge Yoshida氏が、AIエージェント「dot」の活用体験を明かしました。セミナー用の古いスライドをAIが事前に見つけて指摘してくれたり、チャットツールでのIT対応を手伝ってくれたりしています。"
+    "short": "NvidiaのフアンCEOが米議会で証言\nチップ密輸の疑惑報道の沈静化を目指す\n証言は逆効果となり事態がさらに混迷",
+    "detail": null,
+    "simple": "エヌビディアのジェンスン・フアン社長が、自社の高性能チップが海外へ不正に密輸されているという噂を打ち消すため、アメリカ議会で説明を行いました。しかし、その証言がかえって事態を悪化させ、問題をさらに大きくしてしまいました。"
    },
    "faq": [
     {
-     "q": "リバネスのCIOの名前は誰ですか？",
-     "a": "George Yoshida氏です。"
+     "q": "フアンCEOはなぜ議会で証言したのですか？",
+     "a": "半導体（チップ）の密輸疑惑に関する報道を沈静化させるためです。"
     },
     {
-     "q": "AIエージェントはどのようなミスを発見しましたか？",
-     "a": "セミナー前日に古いスライドを見つけて指摘しました。"
+     "q": "議会証言の結果はどうなりましたか？",
+     "a": "意図とは逆の効果を生み、同社の混乱をさらに大きくすることになりました。"
     },
     {
-     "q": "どのようなツールでの対応もサポートしていますか？",
-     "a": "Slack上のITリクエスト対応などをサポートしています。"
+     "q": "どのような半導体がどこに密輸されたと疑われているのですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 10,
-   "headline": "リバネスCIO、常時稼働AIエージェント「dot」による業務効率化を実感",
-   "summary": "リバネスのCIOであるGeorge Yoshida氏は、セミナー前日にAIエージェント「dot」が古いスライドを見つけて指摘してくれた事例を紹介した。Slack上でのIT関連のリクエスト対応など、日々の業務効率化においてdotがどのように役立っているかを語っている。",
-   "whyItMatters": "常時稼働型AIエージェントが実際の企業の日常業務やトラブル防止にどのように貢献しているかを示す事例となるため。",
-   "score": 5,
+   "headline": "エヌビディアCEOの米議会証言、密輸疑惑をめぐり逆効果に",
+   "summary": "Nvidiaのジェンスン・フアンCEOが、半導体の密輸疑惑に関する報道を沈静化させる目的で米連邦議会の公聴会で証言を行いましたが、結果として混乱を拡大させる逆効果となりました。疑惑の火消しを図ったものの、問題の沈静化には至っていません。",
+   "whyItMatters": "半導体の不正流通疑惑に関するトップの説明が不調に終わったことで、輸出規制や関連法規制への対応がより厳格化するリスクがあります。",
+   "score": 4.5,
    "sourceCount": 1,
-   "entities": [],
+   "entities": [
+    "nvidia"
+   ],
    "articles": [
     {
-     "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-     "link": "https://openai.com/business/customer-stories/leave-a-nest",
-     "feedName": "OpenAI",
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "feedName": "TechCrunch AI",
      "lang": "en",
-     "date": "2026-12-02T20:00:00.000Z"
+     "date": "2026-12-04T18:52:15.000Z"
     }
    ],
-   "articleKey": "https://openai.com/business/customer-stories/leave-a-nest",
+   "articleKey": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -695,1178 +602,866 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "2da584ab114f1936d54f438c878fc72ceccc34ebdfdf1f2c7701698240b0b443"
+    "scriptHash": "e3c778f5eec49ea5cb1c32c95e3057eb3b41a357460bce943f66a7877c210f53"
    }
   }
  ],
  "others": [
   {
-   "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
-   "link": "https://github.com/veniallc/cell-llm",
-   "feedName": "Hacker News",
-   "lang": "en",
-   "date": "2026-12-03T20:25:15.000Z",
-   "excerpt": "Article URL: https://github.com/veniallc/cell-llm Comments URL: https://news.ycombinator.com/item?id=50751895 Points: 6 # Comments: 1"
-  },
-  {
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T20:22:46.000Z",
-   "excerpt": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint, filed by international … Read the full story at The Verge."
-  },
-  {
-   "title": "インテルとAMD、推論向けでアーム陣営警戒 AIモデル最適化処理を共通化",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12177/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-03T20:00:00.000Z",
-   "excerpt": "半導体大手の米Intel（インテル）と米AMD（アドバンスト・マイクロ・デバイス）が人工知能（AI）分野で手を組む。両社のマイクロプロセッサー（MPU）で稼働するAIモデルの最適化処理ソフトウエアを共通化する。"
-  },
-  {
-   "title": "ローカルLLMを学習なしで魔改造、日本の首都を「大阪」と答えるように",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00682/120100222/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-03T20:00:00.000Z",
-   "excerpt": "対象の大規模言語モデル（LLM）をAIで解析し、パラメーター（重み）を直接変更することで、追加学習なしで挙動を変える技術が登場した。いわばAIによるAIの「魔改造」だ。実際に試し、日本の首都を「大阪」と答えるLLMの作成に成功した。"
-  },
-  {
-   "title": "「ファーウェイ、AIで風力発電の運用コスト2割減」など5本",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02928/113000125/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-03T20:00:00.000Z",
-   "excerpt": "2026年11月16～22日に移動通信関連企業・組織が発表したニュース5本をお届けします。今回は、より高度な機能を持つIoT機器を可能にする5G RedCap（Reduced Capability）、eRedCap（Enhanced RedCap）に関する話題を含めてお送りします。"
-  },
-  {
-   "title": "「日本をAIネーティブに」と掲げる米Motorola、新機種でAIの影が薄い理由",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00745/120200284/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-03T20:00:00.000Z",
-   "excerpt": "中国Lenovo Group（レノボ・グループ）傘下の米Motorola Mobility（モトローラ・モビリティ）は、スマートフォン新機種「motorola signature」の国内発売に合わせ、「日本をAIネーティブ国にする」とのビジョンを打ち出した。ところが、新製品ではAIをほとんどアピールしなかった。掲げたビジョンと製品戦略のずれは、なぜ生じたのか。"
-  },
-  {
-   "title": "事前学習によるLLMの性能改善が「再加速」、2027年には未知の領域へ",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00692/120300204/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-03T20:00:00.000Z",
-   "excerpt": "2026年はLLM（大規模言語モデル）の「事前学習」が、再び威力を発揮し始めた年だった。2024年から2025年までは、LLMの性能改善は「事後学習」や「テスト・タイム・スケーリング」が主導しており、事前学習は停滞していたが、2026年に入って状況が一変した。"
-  },
-  {
-   "title": "ロボ研究の権威・金出武雄氏が提言「日本のフィジカルAI、大学に希望あり」",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112700005/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-03T20:00:00.000Z",
-   "excerpt": "フィジカルAIで先行する海外勢に日本勢はどう追い付き、追い越せばいいのか。ロボット分野の著名な研究者である金出武雄氏は、大学の研究成果を早期に事業化する大胆な仕組みをもっと導入すべきと説く。"
-  },
-  {
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T19:59:55.000Z",
-   "excerpt": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-  },
-  {
-   "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-   "link": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T19:53:21.000Z",
-   "excerpt": "AI models increasingly recognize when they're being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the British AI Safety Institute says monitoring capabilities are developing too slowly relative to model progress. The article OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators appeared first on The Decoder."
-  },
-  {
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T19:52:11.000Z",
-   "excerpt": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
-  },
-  {
-   "title": "3.2万件のゲームテキストを3言語にしたら、一晩で1.5億トークン溶けた — 合格の基準を決めずに走らせていた",
-   "link": "https://qiita.com/1716964609/items/a7220ba879ccf55d5117",
+   "title": "【日本語訳】AWS re:Invent 2026 Technical Innovations Keynote 全文（Dr. Matt Wood ほか）",
+   "link": "https://qiita.com/kenken38/items/f3935ff2b1662b2f8db2",
    "feedName": "Qiita 生成AI",
    "lang": "ja",
-   "date": "2026-12-03T19:26:43.000Z",
-   "excerpt": "はじめに 個人で運用しているSRE模擬ゲームのサイト（sregame.sunlightjetrans.com）を、中国語・日本語・英語の3言語に対応させました。翻訳は Claude Code のサブエージェントに任せました。 1日目の夜は、約1億5,160万トークンを使っ..."
+   "date": "2026-12-05T02:32:43.000Z",
+   "excerpt": "この記事は AI で翻訳しています。 YouTube で公開された英語の字幕（手動の字幕）をもとに、AI（Claude）で日本語に訳し、要点をまとめました。字幕で迷った箇所は、動画の音声から書き起こし直して（faster-whisper）確かめています。それでも誤訳が残..."
   },
   {
-   "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-   "link": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
-   "feedName": "The Decoder",
+   "title": "Muse に頼んで「団体予約」の案内をホームページに載せる段取り",
+   "link": "https://qiita.com/kakusan2022/items/06596ab514502553b62a",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-12-05T01:56:57.000Z",
+   "excerpt": "私は開発者ではありません。個人でいろいろ調べるのが好きな者として、気になったサービスを整理して紹介しています。 Sakupa は、アカウント登録なしで、いつもの AI に静的サイトの公開と運用を頼める MCP サーバーです。30 日間の無料プレビューがあり、そのあと残すサイ..."
+  },
+  {
+   "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "feedName": "Hacker News",
    "lang": "en",
-   "date": "2026-12-03T19:21:05.000Z",
-   "excerpt": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both can run locally. The article Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers appeared first on The Decoder."
+   "date": "2026-12-05T01:56:13.000Z",
+   "excerpt": "Article URL: https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 31 # Comments: 2"
   },
   {
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "title": "Gemini API がクォータ階層の即時引き上げを提供など、12/5 の AI ニュース",
+   "link": "https://qiita.com/xdaily/items/4fd671d74ef73b64a58d",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-12-05T01:32:54.000Z",
+   "excerpt": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月5日更新。今日は 10 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Gemini API、クォータ階層の即時アップグレードを提供 ..."
+  },
+  {
+   "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+   "link": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-05T01:08:51.000Z",
+   "excerpt": "Article URL: https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 Comments URL: https://news.ycombinator.com/item?id=50769076 Points: 29 # Comments: 4"
+  },
+  {
+   "title": "【今月の自作PCレシピ】約31万円でここまでできる！ 総メモリー80GBのローカルLLM自作レシピ",
+   "link": "https://ascii.jp/elem/000/004/457/4457026/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-05T01:00:00.000Z",
+   "excerpt": "秋葉原の主要パーツショップ店員に聞いたオススメパーツ構成を紹介。コスト重視の激安から、最新ゲームをヌルヌル表示でプレイできるゲーミング構成まで、さまざまなPC構成をお届けしよう。"
+  },
+  {
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "link": "https://echo.ls/dots-cwc/",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-05T00:32:42.000Z",
+   "excerpt": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 164 # Comments: 61"
+  },
+  {
+   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
+   "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+   "feedName": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-05T00:29:59.000Z",
+   "excerpt": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。"
+  },
+  {
+   "title": "Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表",
+   "link": "https://codezine.jp/article/detail/30584",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-05T00:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "AIによる暗号解読の懸念、私たちはどこまで心配すべきか",
+   "link": "https://japan.cnet.com/article/35255873/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T22:40:00.000Z",
+   "excerpt": "メッセージを送るとき、ネットで買い物をするとき、ファイルを共有するとき。私たちは、暗号化によってデータが守られていることを当然のように考えている。暗号化は、情報をそのままでは読み取れない形に変え、ネット上の機密情報をサイバー犯罪から守る。ところが米政府は、AIモデルの性能向上によって、現在使われている暗号の一部にリスクが生じているとみている。"
+  },
+  {
+   "title": "LinkedInにあふれるAI生成投稿、運営側はどう見ているのか",
+   "link": "https://japan.cnet.com/article/35255875/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T22:20:00.000Z",
+   "excerpt": "ビジネス向けSNS「LinkedIn」のフィードを眺めていて、ボットが書いたような投稿がやけに多いと感じたことはないだろうか。AI生成の文章を見分けるソフトを手がけるGPTZeroは、調査対象となったLinkedInの投稿の42％をAI生成と判定した。同様の検出サービスを手がけるPangramの調査でも、LinkedInの長文投稿の4割超が、すべてAIによって書かれたものと判定された。"
+  },
+  {
+   "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-04T22:01:24.000Z",
+   "excerpt": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 72 # Comments: 12"
+  },
+  {
+   "title": "【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ - PC Watch",
+   "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html",
+   "feedName": "PC Watch",
+   "lang": "ja",
+   "date": "2026-12-04T21:06:00.000Z",
+   "excerpt": "近頃は高機能なネットワークカメラがリーズナブルに入手でき、AIで人やクルマなどを検知するような機能も標準的に備えている。購入して設置したら、それだけでもうAIカメラ監視システムの完成だ。"
+  },
+  {
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
    "feedName": "Ars Technica AI",
    "lang": "en",
-   "date": "2026-12-03T18:39:06.000Z",
-   "excerpt": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+   "date": "2026-12-04T20:37:49.000Z",
+   "excerpt": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”"
   },
   {
-   "title": "CloudWatch Omni の AI エージェント運用のための 3 つの機能",
-   "link": "https://qiita.com/leomarokun/items/531b16e84ab59932fc97",
-   "feedName": "Qiita 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T18:23:04.000Z",
-   "excerpt": "はじめに 2026 年 12 月 1 日、CloudWatch Omni に「エージェントの実験」「エージェントのコスト (プレビュー)」「SLO」 の 3 つが追加されました。 AWS re:Invent 2026 中でもあるので、概要はざっくり押さえつつ、実験を..."
-  },
-  {
-   "title": "Introducing mid-conversation instructions in the Gemini API",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-   "feedName": "Google AI Blog",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "feedName": "Ars Technica AI",
    "lang": "en",
-   "date": "2026-12-03T18:00:00.000Z",
-   "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache."
+   "date": "2026-12-04T19:48:39.000Z",
+   "excerpt": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
   },
   {
-   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T18:00:00.000Z",
-   "excerpt": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games. Here's what's available with Pillowfort today, per Google: Start with a plan, your own art, or both: Kick off with a few guided questions about your concept, mechanics, player, and visual style, or upload your own hand-drawn ske … Read the full story at The Verge."
-  },
-  {
-   "title": "My AI shopping agent failed me on Black Friday",
-   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T17:42:52.000Z",
-   "excerpt": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves the spending. This past Black Friday and Cyber Monday period marked the first shopping Super Bowl to flex the power of these AI agents - instead, they seem to have barely made a ripple. The New York Times reported that orders from agents using Link, a digital wallet developed by Stripe, spent j … Read the full story at The Verge."
-  },
-  {
-   "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T17:36:34.000Z",
-   "excerpt": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee."
-  },
-  {
-   "title": "LinkedIn still has a ton of AI posts",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T17:30:05.000Z",
-   "excerpt": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on its platform, which it defines as \"low-effort, AI-generated content that may sound polished on the surface but lacks any real unique perspective or substance.\" If you're not sure whether that includes the latest career advice you've seen on the platform, here's LinkedIn's description of AI-assisted vs. AI slop: LinkedI … Read the full story at The Verge."
-  },
-  {
-   "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
-   "link": "https://arktype.io/docs/blog/3.0",
+   "title": "C64 3D first person game written in assembly by an LLM",
+   "link": "https://github.com/needlestack/lest-c64",
    "feedName": "Hacker News",
    "lang": "en",
-   "date": "2026-12-03T17:15:40.000Z",
-   "excerpt": "ibrary author here! since our last major release, agentic dev has drastically shifted the trade offs between a purely dynamic library import and an extra build step that can optimize bundle size and startup time. arktype 3.0's headline feature is `@ark/aot`, which allows users to opt into a precompilation process that fully leverages the capabilities of our set-theoretic type system to output JS that is 15x faster to validate, 21x smaller and 63x quicker to start than Zod 4. in our internal tests, agents have generally been successful in one shotting a migration, so testing it out on a branch is cheap! would love to hear your thoughts and answer any questions. Comments URL: https://news.ycombinator.com/item?id=50749041 Points: 15 # Comments: 1"
+   "date": "2026-12-04T19:33:25.000Z",
+   "excerpt": "Article URL: https://github.com/needlestack/lest-c64 Comments URL: https://news.ycombinator.com/item?id=50765708 Points: 106 # Comments: 36"
   },
   {
-   "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-   "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T16:40:08.000Z",
-   "excerpt": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers."
-  },
-  {
-   "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-   "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T16:27:49.000Z",
-   "excerpt": "Aikido's revenue has grown 400% in 10 months to about $100 million."
-  },
-  {
-   "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-   "link": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T16:24:27.000Z",
-   "excerpt": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the US PIRG Education Fund reports that Amazon is \"far along in the process of removing\" most unapproved chatbot toys that are targeted at children from its website. The US PIRG Education Fund is a nonprofit consumer research organization that tested several AI-enabled toys last year that are designed to have conversations with children, with simila … Read the full story at The Verge."
-  },
-  {
-   "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "feedName": "NVIDIA Blog",
-   "lang": "en",
-   "date": "2026-12-03T16:00:33.000Z",
-   "excerpt": "At a time when the world is expected to face a shortage of 11 million healthcare workers by 2030, super intelligence can help deliver more care and more breakthroughs for every patient, NVIDIA’s Rory Kelleher said in a healthcare spotlight session Wednesday at NVIDIA GTC Washington, D.C. Kelleher, senior director and global head of business […]"
-  },
-  {
-   "title": "AIが完了の記帳で「完了条件」を書き直したら、台帳に断られた —— ゴールを後から動かさない仕組み",
-   "link": "https://zenn.dev/ai_shihan/articles/7d1b2f910281d9",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T15:57:51.000Z",
-   "excerpt": "X の投稿は、AI の席（広報部）に任せています。席は仕事を「継続台帳」の項目として登録し、項目ごとに「何ができたら終わりか」を完了条件の欄に書きます。 12月3日の朝、広報部は記事の告知を X に出しました。公開ページを読み返し、記録の表に書き、報告を積み、予約の記録も閉じた。残りは、台帳の項目を「完了」にすることだけでした。 その記帳が断られました。 Completion criterion changed without a new work input or criteriaRevisions reason 完了条件が変わっている、変えるなら新しい頼みか理由が要る、という内容です..."
-  },
-  {
-   "title": "【ざっくり理解】GitHub Copilot Fusionは何を解決したのか ― 「モデルを選ぶ」から「作業レベルを選ぶ」へ",
-   "link": "https://qiita.com/Tadataka_Takahashi/items/1e34b4af3f6f1258c845",
-   "feedName": "Qiita 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T15:57:02.000Z",
-   "excerpt": "はじめに GitHub Copilot Fusionは、2026年10月28日に一般提供（GA）が始まりました。2026年9月4日にはProject HydraFusionの名前で、Copilot CLIの実験的機能としてリサーチプレビューが公開されており、Fusionは..."
-  },
-  {
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "link": "https://huggingface.co/blog/allenai/molmo3",
-   "feedName": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-03T15:55:32.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "Introducing MiniMax M4",
-   "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
    "feedName": "Hacker News",
    "lang": "en",
-   "date": "2026-12-03T15:52:34.000Z",
-   "excerpt": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 309 # Comments: 102"
+   "date": "2026-12-04T19:32:35.000Z",
+   "excerpt": "Article URL: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier Comments URL: https://news.ycombinator.com/item?id=50765700 Points: 145 # Comments: 69"
   },
   {
-   "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-   "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T15:48:02.000Z",
-   "excerpt": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal."
-  },
-  {
-   "title": "Claude Codeにやらかされて学んだ、CLAUDE.mdに書いておくべき3つの禁止ルール",
-   "link": "https://qiita.com/ryuji_kokawa_otori-eng/items/371436534e5b11c339f8",
-   "feedName": "Qiita 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T15:33:54.000Z",
-   "excerpt": "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。 はじめまして。鳳エンジニアリングの粉川です。 普段は企業口コミサービス「TrustScope」や、スマレジ向けアプリ「スマリス」を開発・運営し..."
-  },
-  {
-   "title": "Claude Codeにやらかされて学んだ、CLAUDE.mdに書いておくべき3つの禁止ルール",
-   "link": "https://zenn.dev/ryuji_kokawa/articles/53da2f4ac8f8f9",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T15:31:24.000Z",
-   "excerpt": "本記事は、noteのマガジン「TrustScope開発ログ｜AI駆動開発とセキュリティ」で公開した記事のクロスポストです。 はじめまして。鳳エンジニアリングの粉川です。 普段は企業口コミサービス「TrustScope」や、スマレジ向けアプリ「スマリス」を開発・運営しています。 先日、Claude CodeにGit操作を任せてヒヤッとした話を記事にしました。 👉 Claude CodeにGitを触らせるな 実はこれ以外にも、日々の開発の中で「AIの良かれと思って」に振り回されることが何度かありました。 正直に言うと、私は最初からリポジトリに CLAUDE.md を用意していたわけではありま..."
-  },
-  {
-   "title": "Dew’s new web browser is an Arc alternative with AI agents",
-   "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T15:17:42.000Z",
-   "excerpt": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
-  },
-  {
-   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-   "link": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T15:16:24.000Z",
-   "excerpt": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks. On Thursday, Bitcoin prices fell to around $52,000, the lowest since September 2024, as reported earlier by Reuters and CoinDesk. The joint statement came just after the NSA called on agencies to speed up their transition to post-quantum cryptography, saying AI companies \"have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic sy … Read the full story at The Verge."
-  },
-  {
-   "title": "The head of Zocdoc is preparing for a world without websites",
-   "link": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T15:00:00.000Z",
-   "excerpt": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly with doctors and clinics. I’ve referenced that conversation a lot as agents start to do more things — Oliver’s attitude toward AI-powered competitors was basically “go ahead and try.” His point was that the database of doctors Zocdoc maintains is not only extremely hard to replicate, but also just the tip of the iceberg when it comes to replicating all the things a platform like Zocdoc really does. Oliver is actually so confident in the value of Zocdoc’s platform that he’s actually all in on agents — he literally published an open letter titled “Welcome Agents,” and he told me he’s been working to prepare his employees for this future whether it arrives tomorrow or five years from now. (Just today, Zocdoc announced an integration with Meta’s Muse, to allow direct appointment booking through the AI agent.) Oliver tells me that Zocdoc’s agent bookings have doubled roughly every 12 days since September, though it’s still a small pa"
-  },
-  {
-   "title": "AIに作らせてAIに判定させたら、8往復で75%から動かなくなった ── 壊れていたのは物差しだった",
-   "link": "https://zenn.dev/histonoby/articles/eee6cf8a908be3",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T14:38:36.000Z",
-   "excerpt": "昭和の扇風機を、Blender の Python コードだけで「写真」に見せる。作るのは Codex（GPT-6 Astra）、描画と現像は Claude Code、判定は別の AI。この「AI に作らせ、AI に判定させる」ループを8往復回しました。 結果から書きます。判定は「CG・確信度95%」から75%まで下がり、そこで4往復止まりました。 目標は70%以下で、届いていません。止まった原因を調べると、扇風機の出来より先に、判定のやり方（物差し）が直しの効果を測れていなかったことが分かりました。 この記事は、その失敗の記録と、次に何を直すかの設計です。3DCG の話に見えますが、中身..."
-  },
-  {
-   "title": "[Claude]ドパガキの私が、ショート動画で勉強した話",
-   "link": "https://zenn.dev/taku_271/articles/claude-study-short-video",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T14:36:25.000Z",
-   "excerpt": "この記事は「ちょっと毎日書いてみようかしら たくみ アドベントカレンダー」3日目の記事です。 こんにちは、たくみです。 最近はショート動画やリールが流行っていて、ドパガキにとっては抜け出せない環境が整ってしまっています。 とはいえ、勉強はしないといけません。 今回は、そんなドパガキが欲に従いながら勉強した話を書きます。 普段からClaudeを使っているものの、実はあまり解像度が高くないことに気付きました。 ちゃんと勉強すればもっと使いこなせるのでは！と思っていたときに見つけたのが、Claude 101です。 Claude 101は、Anthropicの学習サイト「Claude Acade..."
-  },
-  {
-   "title": "[AI エージェントシリーズ] AIエージェントは仲介の権力をどこへ移すのか――発見・選択・承認・実行を読み解く（第0回）",
-   "link": "https://zenn.dev/mstmt/articles/2026-12-01-ai-agent-series-0",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T14:24:55.000Z",
-   "excerpt": "本稿は LinkedIn に掲載していた記事の内容の転載である。 元記事は こちら 生成AIに携わるソフトウェアエンジニアとして私が気にしているのは、AIエージェントが人間の仕事を何時間分代行するかだけではない。人間の意図を、選択肢の探索、比較、交渉、承認、取引や業務の実行へ変換してきた仲介者の位置が、どこへ移るかである。 このシリーズの中心仮説は、AIエージェントの社会的インパクトを「人間の作業の自動化」だけで説明することはできず、「発見・選択・承認・実行の接点を誰が握るか」という問いで読む必要がある、というものだ。AIが文章を要約するだけなら、既存の業務プロセスに新しい道具が加わった..."
-  },
-  {
-   "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning",
-   "link": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+   "title": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
    "feedName": "The Decoder",
    "lang": "en",
-   "date": "2026-12-03T14:21:39.000Z",
-   "excerpt": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany's federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew Prince offered a cryptic warning: \"Yes, we were briefed on something. Yes, it's a big deal\" and \"this is no longer a drill.\" The crypto market lost roughly $100 billion within 24 hours. The article Cloudflare accelerates its quantum-safe rollout to 2027 as Germany's cyber agency joins a transatlantic AI warning appeared first on The Decoder."
+   "date": "2026-12-04T19:11:44.000Z",
+   "excerpt": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder."
   },
   {
-   "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-03T14:20:33.000Z",
-   "excerpt": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic."
-  },
-  {
-   "title": "Leading AI models are becoming increasingly difficult to monitor",
-   "link": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T14:15:24.000Z",
-   "excerpt": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI's GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic's Claude Mythos 5.2 suspects it's being tested 96 percent of the time. The safety net AI monitors provide is full of holes, and UK AISI sees no signs of that changing. The article Leading AI models are becoming increasingly difficult to monitor appeared first on The Decoder."
-  },
-  {
-   "title": "出かける前に水やり、いる？ はつか大根の世話をOpenClawに相談してみた（後編）",
-   "link": "https://zenn.dev/spreadknowledge/articles/bbe3d40a901a10",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T14:11:21.000Z",
-   "excerpt": "こんにちは、植物関連 Advent Calendar 2026 の4日目を担当するもりともです。 前編では自宅のミニPCにOpenClawを入れ、ベランダで育てているはつか大根の様子をスマホから聞けるようにしました。チャットアプリのDiscordで話しかけると、AIエージェントの「クローラ」がセンサーの測定記録や鉢の写真を開いて答えてくれます。 実際の栽培でどこまで頼れるでしょうか？ 数日家を空ける前には水やりを相談し、間引きをした日には栽培日誌をつけてもらいました。後編ではこうしたやり取りをたどりながら、クローラが見積もった収穫時期と実際に採れた日も見比べます。 この春に使ったのはOp..."
-  },
-  {
-   "title": "Mistral AI applies language model architecture to vehicle crash physics",
-   "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T14:00:08.000Z",
-   "excerpt": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language model architecture to vehicle crash physics appeared first on The Decoder."
-  },
-  {
-   "title": "3 Gemini holiday trends — and prompts to try",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-   "feedName": "Google AI Blog",
-   "lang": "en",
-   "date": "2026-12-03T14:00:00.000Z",
-   "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
-  },
-  {
-   "title": "Rethinking governance for AI at scale",
-   "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-   "feedName": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-03T14:00:00.000Z",
-   "excerpt": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…"
-  },
-  {
-   "title": "Building for two complementary modes of AI work",
-   "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-   "feedName": "MIT Tech Review",
-   "lang": "en",
-   "date": "2026-12-03T14:00:00.000Z",
-   "excerpt": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…"
-  },
-  {
-   "title": "AIに仕事を任せるほど、人間の責任は重くなる。 そして仕事は楽にならない・・",
-   "link": "https://zenn.dev/syoshida07/articles/f3d0bf51aa10d3",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T13:24:16.000Z",
-   "excerpt": "先日 Microsoft AI Economy Institute（AIEI）は「Beyond adoption: How organizations shape AI's effects on work」レポートを公開した。 9カ国15の大学・研究機関に所属する研究者とMicrosoftが、AI、雇用、そして企業というテーマで議論した内容をまとめた物である。 生成AIに関するレポートや調査は数多く存在するが、今回興味深いのは、AIモデルの性能競争や製品機能の比較ではなく、企業はAI時代にどのような組織へ変わるべきなのかという経営および組織設計の視点を中心に据えている点。 企業がどのよう..."
-  },
-  {
-   "title": "Transferring Human Thoughts into Qwen",
-   "link": "https://ruxytrace.com/research/thought-transfer/",
-   "feedName": "Hacker News",
-   "lang": "en",
-   "date": "2026-12-03T13:20:42.000Z",
-   "excerpt": "Article URL: https://ruxytrace.com/research/thought-transfer/ Comments URL: https://news.ycombinator.com/item?id=50745210 Points: 173 # Comments: 92"
-  },
-  {
-   "title": "12月の済み表は第1週の入口を1行で開ける — 月頭に写した初期値から週を動かす形",
-   "link": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-1shu-iriguchi-1gyou",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T12:52:54.000Z",
-   "excerpt": "1枚の月次は、上段3行と下段3行の6行を1枚の月次の回し方で閉じます。12月に入るときは、閉じた月次の下段の繰越しの数を済み表の初期値の欄へ1行で写して置きます。月頭の3手順は、この初期値が写り終わった直後から始められます。今日は、写した初期値の欄から第1週をどう開けるか — 済み表の入口に1行だけ出す形を定めます。 済み表（12月）は、初期値の欄のすぐ下から第1週を始めます。月頭に出すのは入口の1行だけです。 決まりは1つにします。 第1週で開くのは入口の1行だけです。初期値の欄も第2週以降の行も、入口の隣では開きません 入口の行の上は初期値、その元は閉じた月次の下段の1行です。12月..."
-  },
-  {
-   "title": "AIエージェントの利用コストを最大約92％削減できた4つの方法についてOpenRouterが実測データを公開",
-   "link": "https://gigazine.net/news/20261203-how-to-reduce-token-usage/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T12:40:00.000Z",
-   "excerpt": "複数のAIモデルを共通のAPIで利用できるサービス「OpenRouter」が、AIエージェントのトークン使用量を実際に測定し、コストを削減するために有効な4つの方法を公開しました。 続きを読む..."
-  },
-  {
-   "title": "Claude Code で DeepSeek V4.1 Flash を55%オフで使う設定",
-   "link": "https://zenn.dev/sunsiyuan/articles/deepseek-claude-code-env",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T12:37:29.000Z",
-   "excerpt": "この記事で使っている HaryAI は筆者が運営しているサービスです。 設定は Anthropic の API 形式に合わせてあるので、DeepSeek の公式キーを持っているなら ANTHROPIC_BASE_URL を https://api.deepseek.com/anthropic に、キーを公式のものに差し替えるだけで同じように動きます。 Claude Code は Anthropic の API 形式に対応したサービスなら接続先を変えられます。DeepSeek もこの形式に対応しているので、接続先を HaryAI に向ければリクエストはすべて DeepSeek が処理します..."
-  },
-  {
-   "title": "Introducing Mistral Crash Dynamics.",
-   "link": "https://mistral.ai/news/mistral-crash-dynamics/",
-   "feedName": "Mistral AI",
-   "lang": "en",
-   "date": "2026-12-03T12:00:09.000Z",
-   "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy."
-  },
-  {
-   "title": "介護の年末の年賀状と挨拶文、AIはどこまで任せられますか？ — 宛名の1枚で決める",
-   "link": "https://zenn.dev/satoshimizuhara/articles/ai-agent-care-newyear-nenga-address",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T11:50:13.000Z",
-   "excerpt": "昨日は、12月の正月休みの休業日とオンコールの体制の仕事で、介護の現場に寄せて読む41回目を書いた。本稿はその42回目で、昨日予告した通り、同じ介護の現場に12月の年末の年賀状と挨拶文の下ごしらえの仕事を置く。正月休みの休業日とオンコールの体制の仕事は41回目に置いた。本稿で置くのは、当直詰所の電話台の席から1階の事務室の宛名台帳と郵便の受け台に移る、12月の中旬に投函が詰む仕事だ。住所録の最新版の整理、宛名ラベルの印刷の下書き（様・様方・ご家族の3つの版）、差出人の署名の原稿、お礼の挨拶文の下書き（入所とショートステイと通いの3つの版）、切手の必要枚数の集計、投函日の予定表、ご不幸の宛..."
-  },
-  {
-   "title": "RAGで「答えない」を実装する — 閾値・プロンプト・固定文の3層設計",
-   "link": "https://zenn.dev/huab/articles/bf323709560b3c",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T11:38:11.000Z",
-   "excerpt": "社内文書を検索する RAG を作ると、最初に気にするのは「どれだけ正確に答えられるか」です。 ただ、実際に運用して最初に困るのは逆でした。根拠がないのに、それらしく答えてくる。 この記事は、答えさせる設計ではなく、答えない設計の実装メモです。架空のサポートマニュアル（5章・各2〜4条）で検証した内容を、そのまま使える形で書きます。 検証に使った文書は架空のカスタマーサポート業務マニュアルです。実在の企業・規程ではありません。 RAG の品質は、3つの層で決まります。効く順番もこの順です。 検索の閾値（モデルに渡す前に落とす） プロンプトの制約（推測を禁じる） 固定文（落ちたときの文言） ..."
-  },
-  {
-   "title": "ログ探索基盤を使って最初の記事を作る",
-   "link": "https://zenn.dev/seconddeep/articles/6d68fdec45cd1f",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T11:17:30.000Z",
-   "excerpt": "Human–AI Dialogue × ログ探索 第4回 連載全体の構成と、各記事が一次資料に基づいて成立するかどうかの検証が完了しました。次は、この構成を使って実際に記事を作成します。 英語圏向けの連載ですが、まず日本語で記事を作成し、その内容を英語の記事として書き直す方針です。 個々の記事については、最初に必要な情報を対話ログから収集し、記事専用の資料として整理します。この資料をソースパックと呼ぶことにします。ソースパックをもとに日本語稿を作成し、日本語稿が完成したら英語稿を作成するという流れです。 最初の記事のタイトルは、 What Remains When You Strip a..."
-  },
-  {
-   "title": "Excelの有休の台帳でAIに任せるのは残数の式まで — 消化の声掛けは人間が回す",
-   "link": "https://zenn.dev/yoshitokinosita/articles/0063-excel-ai-yukyu-daicho-tenken",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T11:00:06.000Z",
-   "excerpt": "前回の締め数字の根拠の段では、科目の行ごとに由来の1行を据える台帳の段を扱い、根拠の言葉の記入と特別な行の決めを人間の段に残して閉じました。今回は席を人事の側の台帳に替えます。12月は年の閉じの月で、年末年始の休みの前後に休暇の取得が動き、翌年の付与の基準日を迎える現場の台帳の整えが月末に押し込まれる月です。取得と消化の記帳は日々動くのに、残数と期限を1行で返す台帳が置かれないまま、残りの少ない人から声を掛ける段になって慌てる現場がこの時期に増えます。数字そのものより、残りの少ない行に先に手を回す段の下ごしらえとして、有休の台帳の側に残数と期限を拾い出す式を置きます。この回が届くのは年の..."
-  },
-  {
-   "title": "14型有機EL搭載なのにわずか975g！ レノボの薄型軽量AIノートPC、これは毎日持ち歩きたい",
-   "link": "https://ascii.jp/elem/000/004/457/4457811/?rss",
-   "feedName": "ASCII.jp",
-   "lang": "ja",
-   "date": "2026-12-03T11:00:00.000Z",
-   "excerpt": "レノボの「Yoga Slim 7i Ultra Gen 11 Aura Edition」は、約975gの軽量ボディーに14型2.8K有機ELディスプレーを搭載。Core Ultra 5を採用した、性能も携帯性も妥協したくない人にオススメのノートPCです。"
-  },
-  {
-   "title": "動画編集も生成AIもガッツリやりたい！ RTX 5070搭載のマウス製クリエイターPCが8万5000円引き（！）",
-   "link": "https://ascii.jp/elem/000/004/457/4457808/?rss",
-   "feedName": "ASCII.jp",
-   "lang": "ja",
-   "date": "2026-12-03T11:00:00.000Z",
-   "excerpt": "マウスコンピューターのクリエイター向けデスクトップPC「DAIV KM-I7G70」がセール中。Core i7-14700F、GeForce RTX 5070、32GBメモリー、2TB SSDを搭載し、通常価格から8万5000円引きで購入できます。"
-  },
-  {
-   "title": "ブラックフライデーはスマートグラスが安い Ray-Ban Metaは25%OFF",
-   "link": "https://www.watch.impress.co.jp/docs/news/2161751.html",
-   "feedName": "Impress Watch",
-   "lang": "ja",
-   "date": "2026-12-03T10:30:00.000Z",
-   "excerpt": "12月7日まで開催されているアマゾン年末のビッグセール「Amazon ブラックフライデー」。今回のセールでは、AIグラスやXRグラスなど、さまざまなスマートグラスがセール対象となっています。本稿では、注目のスマートグラス製品をまとめて紹介します。"
-  },
-  {
-   "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-03T10:28:30.000Z",
-   "excerpt": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle - follows a warning from the US National Security Agency (NSA) regarding unspecified \"recent discoveries\" that pose a \"significant threat to cryptographic systems\" that currently protect sensitive data and infrastructure. Here's the full statement shared by the coalition of tech companies: \"We strongly … Read the full story at The Verge."
-  },
-  {
-   "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
-   "link": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-03T10:02:11.000Z",
-   "excerpt": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that adversaries are already harvesting encrypted data for later decryption. The article NSA, CISA, and ONCD warn of AI risks to current encryption systems appeared first on The Decoder."
-  },
-  {
-   "title": "カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003704/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-03T10:00:06.000Z",
-   "excerpt": "動画生成AI「Kling 4.0」は、プロンプトで指示するだけでなく、AIアシスタントと“壁打ち”しながら映像を詰めていけるようになった。カット割りやアングルの指定、日本語のリップシンクはどこまで通用するのか。筆者自身の声を登録して、トーク動画の生成にも挑んでみた。一発生成の完成度の先に見えてきたのは、映像制作の“やり方”そのものへの問いだった。"
-  },
-  {
-   "title": "パナソニックHD、3D動作・空間同時推定と動的量子化技術を開発",
-   "link": "https://japan.zdnet.com/article/35255795/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T09:13:00.000Z",
-   "excerpt": "パナソニック ホールディングスは、一人称視点映像から人の動きと周囲の環境を同時に3次元推定する技術「EgoMo3R」と、入力に応じて計算精度を動的に切り替えるAI軽量化技術「MoBiQuant」の2件がAI・機械学習分野のトップカンファレンス「NeurIPS 2026」に2件の論文が採択されたと発表した。"
-  },
-  {
-   "title": "Metaの「Muse Charm」は日本で出るか？ 米国ではAIに頼んで注文する",
-   "link": "https://ascii.jp/elem/000/004/457/4457807/?rss",
-   "feedName": "ASCII.jp",
-   "lang": "ja",
-   "date": "2026-12-03T09:00:00.000Z",
-   "excerpt": "Metaは12月1日、AIエージェント「Muse」と話せる小型端末「Muse Charm」を米国で発売した。価格は299ドルで、5G通信にも対応。製品の特徴や日本市場への投入の可能性を解説する。"
-  },
-  {
-   "title": "ゴムマリの専門業務AI-BPO、『マスタデータ管理』を提供開始",
-   "link": "https://ascii.jp/elem/000/004/457/4457798/?rss",
-   "feedName": "ASCII.jp",
-   "lang": "ja",
-   "date": "2026-12-03T09:00:00.000Z",
-   "excerpt": "ゴムマリの専門業務AI-BPO、『マスタデータ管理』を提供開始"
-  },
-  {
-   "title": "ラクスル、会員情報が延べ約511万件漏えいか 「Notion AI」のチャット記録も流出",
-   "link": "https://japan.cnet.com/article/35255788/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T08:57:00.000Z",
-   "excerpt": "ラクスルは12月2日、印刷通販「ラクスル」など3サービスの会員情報が延べ約511万件漏えいした可能性があると発表した。同社が顧客データの管理に使う外部サービス「KARTE」が不正アクセスを受けた。"
-  },
-  {
-   "title": "音声版Jev型“判断だけAI”「Qwen-Audio-Jev」、オープンウェイト公開",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2161627.html",
-   "feedName": "PC Watch",
-   "lang": "ja",
-   "date": "2026-12-03T08:51:17.000Z",
-   "excerpt": "“判断だけAI”のJevにならった仕組みを、音声で使えるようにしたモデルが登場した。QwenAudioは11月30日、音声を入力に、文章を生成せず確率やスコアだけを返す音声意思決定モデル「Qwen-Audio-Jev」を、オープンウェイト(モデルの重み)として公開した。重みはHugging FaceとModelScopeから、推論コードはGitHubから入手できる。ライセンスはモデルの重みがCC BY-NC-SA 4.0、推論コードがMITライセンスで、重みの利用は非営利目的に限られる。"
-  },
-  {
-   "title": "ウェブサイトを人間のように見て操作するオープンなAIエージェント「MolmoWeb 2」が登場、複雑なブラウザ操作でClaude Opus 4.6を上回る",
-   "link": "https://gigazine.net/news/20261203-ai2-molmoweb-2/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T08:40:00.000Z",
-   "excerpt": "アメリカのアレン人工知能研究所(Ai2)が、ウェブサイトの画面を読み取って人間と同じようにブラウザを操作するAIエージェント「MolmoWeb 2」を発表しました。実際のウェブサイトを操作しながら学習することで従来よりも複雑なタスクをこなせるようになったほか、モデルの重みや学習データ、学習用のコードなども公開されています。 続きを読む..."
-  },
-  {
-   "title": "AMD、エージェント型AI時代を制する「AI Everywhere」--フルスタック戦略と日本市場での手応え",
-   "link": "https://japan.zdnet.com/article/35255784/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T08:36:00.000Z",
-   "excerpt": "日本AMDは、法人向けイベント「ADVANCING AI JAPAN 2026」を開催した。グローバルおよび日本のリーダー陣が登壇し、同社が長年掲げてきたミッション「AI Everywhere」を体現する「ローカルAI」「フィジカルAI」「エンタープライズAI」「ラックスケールAI」の4領域における最新技術とビジネス戦略を明かした。"
-  },
-  {
-   "title": "「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-03T08:34:37.000Z",
-   "excerpt": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracleの8社は、耐量子暗号（PQC）への移行を急ぐよう求める米政府の勧告を「強く支持する」との共同声明を発表した。"
-  },
-  {
-   "title": "AnthropicがAIユーザーの幸福度を調査した結果を公開、自分からAI使用に至ったユーザーは幸福度が高い",
-   "link": "https://gigazine.net/news/20261203-anthropic-ai-wellbeing/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T08:30:00.000Z",
-   "excerpt": "Anthropicが2000人のClaudeユーザーを対象にした幸福度調査の結果を2026年12月2日に公開しました。AIと幸福度の関連を調査する長期的な研究の第一歩として位置付けられています。 続きを読む..."
-  },
-  {
-   "title": "テイラー・スウィフトさん、生成AIから音楽を守るため「必要なことは何でもする」",
-   "link": "https://japan.cnet.com/article/35255791/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T08:17:00.000Z",
-   "excerpt": "テイラー・スウィフトさんは、肖像や楽曲をAIコンテンツの作成に頻繁に悪用されてきた。この問題について感じていることを率直に語っている。"
-  },
-  {
-   "title": "生成AIの曲から動画へ進むとき、ストーリーボードを検証点にする",
-   "link": "https://zenn.dev/ainewscenter/articles/6ac915265c9c60",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T08:02:16.000Z",
-   "excerpt": "執筆：Carol Luo · 著者について · 公開ページ確認日：2026年12月3日 曲と映像を一度に作ろうとすると、何が意図と違ったのか判断しづらくなります。MidiMusicの公開ワークフローでは、曲の解析後にシーン案を確認し、画像や動画クリップを作る前にストーリーボードを編集できます。この段階を「映像生成前の検証点」として使うと、音の区間、物語、画面比率をそれぞれ確認しやすくなります。 この記事は、MidiMusicの曲生成、動画生成、利用規約のページを2026年12月3日に確認し..."
-  },
-  {
-   "title": "AMDがAI戦略を説明、最大300Bのモデルをローカルで動かすRyzen AI PRO Maxや、AIエージェントによるROCm最適化を紹介",
-   "link": "https://codezine.jp/article/detail/30570",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-03T08:00:00.000Z",
-   "excerpt": "日本AMDは12月1日、「ADVANCING AI WORLD TOUR JAPAN 2026」の会場でメディア向けのラウンドテーブルを開き、ローカルAI、フィジカルAI、エンタープライズAI、ラックスケールAIの取り組みを説明した。ソフトウェア開発者に関わる点として、ローカルで動かせるモデルの規模、AIエージェントによるROCmの最適化、ロボティクス向けのオープンなソフトウェアを取り上げる。"
-  },
-  {
-   "title": "LINEカレンダー、スマホ内の写真からAIが予定を自動検出",
-   "link": "https://www.watch.impress.co.jp/docs/news/2161681.html",
-   "feedName": "Impress Watch",
-   "lang": "ja",
-   "date": "2026-12-03T07:43:16.000Z",
-   "excerpt": "LINEヤフーは、「LINEカレンダー」アプリに、スマートフォン内の写真やスクリーンショットからAIが予定候補を自動で抽出する新機能「Calendar AI」を12月中旬から順次提供する。予定の登録忘れや入力の手間を減らす。"
-  },
-  {
-   "title": "LLMにRISC-Vコンピューターを組み込みLinuxを起動する「QwenLinux」",
-   "link": "https://gihyo.jp/article/2026/12/qwenlinux?utm_source=feed",
-   "feedName": "gihyo.jp",
-   "lang": "ja",
-   "date": "2026-12-03T07:05:00.000Z",
-   "excerpt": "Fermion Researchの研究チームは2026年12月2日、大規模言語モデルQwen3.5-0.8Bに32ビットのRISC-Vコンピューターを組み込み、その内部でLinuxを起動する実験「QwenLinux」を発表した。"
-  },
-  {
-   "title": "GitHub、Copilotの組織向けモデルルールのプレビューを2027年1月に終了",
-   "link": "https://codezine.jp/article/detail/30560",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-03T07:00:00.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "「5人の王」とは何か？ ── シリコンバレーの内側で語られる、AIをめぐる権力の寡占という未来",
-   "link": "https://zenn.dev/leading_ai/articles/five-kings-ai-power",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T06:49:52.000Z",
-   "excerpt": "今、「AIラボの中にいる友人たちは、『5人の王』の話をしている」。 こう語ったのは、ギャリー・タン氏である。 タン氏は、スタートアップを育てる米国の投資会社Y Combinator（ワイ・コンビネーター）のCEOだ。2026年11月3日に公開されたポッドキャスト「The Builders」で、スティーブ・ジョブズやイーロン・マスクの伝記で知られるウォルター・アイザックソン氏の質問に答えた👇 インタビュアーのアイザックソン氏は、Anthropic、OpenAI、Geminiの名前を挙げ「AIは結局2〜3社に集約されるのか？」「AIが2〜3社に集まるのはひどいことではないか？」と尋ねた。 タ..."
-  },
-  {
-   "title": "NEC、被災状況の変化にあわせて必要な情報を自律的に取得するAI技術を開発",
-   "link": "https://japan.zdnet.com/article/35255785/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T06:45:00.000Z",
-   "excerpt": "NECは衛星やドローンなどから得られる多様なデータを統合、分析し、救援や復旧などの災害対応の判断に必要な情報を、被災状況の変化にあわせて自律的に取得するAI技術を開発した。"
-  },
-  {
-   "title": "質問の前に、判断できることを詰める — AIの案を鵜呑みにしないための確認",
-   "link": "https://zenn.dev/mukuil_blog/articles/confirm-tech-vs-business-judgment",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T06:26:24.000Z",
-   "excerpt": "こんにちは！株式会社ムクイルのiguchiです。 業務システムを作っていると、業務側の人（発注元の担当者さんや、社内なら業務部門・PM）に確認したいことが毎日のように出てきます。 先に言っておくと、確認するのは全然悪いことじゃないと思っています。認識がずれたまま進むと、後になるほど直すのが大変になります。聞くべきことは聞いたほうがいい。これは今も変わりません。 ただ最近は、「何を聞くか」よりも「どこまで自分で詰めてから聞くか」のほうが大事だなと感じています。今回は、質問を出す前に自分が気をつけていることを書いてみます。 関わっている案件は、もともと2つの業務システムを1つにまとめる統合と..."
-  },
-  {
-   "title": "AI活用の実態調査が示唆する、「稼ぎ方変革」につなげるヒント",
-   "link": "https://japan.zdnet.com/article/35255783/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T06:19:00.000Z",
-   "excerpt": "DX支援企業のメンバーズが企業の幹部約1000人を対象に実施した調査では、AI活用の効果が業務削減などに集中したが、収益向上につなげるヒントも得られたという。"
-  },
-  {
-   "title": "中国銀行、2年間で16のAIアプリやモダンアプリを内製開発--期間を半減",
-   "link": "https://japan.zdnet.com/article/35255782/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T06:15:00.000Z",
-   "excerpt": "地方銀行の中国銀行は、行内向けAIアプリやモダンアプリを内製化。導入から2年で16のAIアプリやモダンアプリを開発し、開発期間を50％削減したという。"
-  },
-  {
-   "title": "「Claude」が自社データセンターで動くように Anthropicが初のオンプレミス提供 AWSとタッグ",
-   "link": "https://japan.cnet.com/article/35255772/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T06:07:00.000Z",
-   "excerpt": "Amazon Web Services（AWS）とAnthropicは12月2日、企業などが自社のデータセンターで生成AI「Claude」を初めて動かせるようになったと発表した。機密データの取り扱いや規制上の理由で、AIの処理を施設内にとどめる必要がある組織を想定する。"
-  },
-  {
-   "title": "ASUS、4枚刺し対応のArc Pro B70搭載AIアクセラレータ。ECCメモリ採用",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2161595.html",
-   "feedName": "PC Watch",
-   "lang": "ja",
-   "date": "2026-12-03T05:51:53.000Z",
-   "excerpt": "ASUSは、Arc Pro B70と32GB GDDR6 ECCメモリを搭載したワークステーション向けAIアクセラレータ「ASUS UGen Intel Arc Pro B70 32GB GDDR6」を12月4日に発売する。価格はオープンプライスで、実売予想価格は35万4,800円前後の見込み。"
-  },
-  {
-   "title": "AI生成のリアルな画像をInstagramが規制対象に、「AIラベル付けがないリアルなAIコンテンツ」はおすすめに表示されなくなる",
-   "link": "https://gigazine.net/news/20261203-instagram-labeling-ai-generated-content/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T05:36:00.000Z",
-   "excerpt": "現地時間の2026年12月2日、Instagramがプラットフォームに投稿されるAI生成コンテンツへのラベル付け方法をアップデートすると発表しました。InstagramはAIであることをラベル付けしていないリアルなAIコンテンツや、そのようなコンテンツを投稿するプロフィールを「おすすめ」に表示しないようにすると発表しています。 続きを読む..."
-  },
-  {
-   "title": "わずか40億パラメーターで100倍規模の大型AIモデルに匹敵する調査能力を備えた「DR Tulu 2」が登場",
-   "link": "https://gigazine.net/news/20261203-ai2-dr-tulu-2/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T05:30:00.000Z",
-   "excerpt": "アメリカの非営利AI研究機関であるアレン人工知能研究所(Ai2)が2026年12月1日にディープリサーチ向けのオープンなAIモデル「DR Tulu 2」を発表しました。わずか40億パラメーターながら約100倍のパラメーターを備えた大型AIモデルに匹敵する調査能力を有しており、学習時の検索コストも大幅に削減されています。 続きを読む..."
-  },
-  {
-   "title": "Datadog、AIエージェント「Bits AI」の新機能と「AI Control Plane」を発表",
-   "link": "https://codezine.jp/article/detail/30571",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-03T05:30:00.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "AIが暗号の安全性を揺るがす発見、米政府が認める 耐量子暗号への移行急ぐ テック8社も支持",
-   "link": "https://japan.cnet.com/article/35255768/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T05:27:00.000Z",
-   "excerpt": "米政府の3機関は米国時間12月2日、先端AIの最近の進歩について、現在使われている一部の暗号に「差し迫った広範な脅威」をもたらしていないとする共同声明を発表した。米政府は産業界と連携し、将来の量子コンピューターによる攻撃に備えた「耐量子暗号」への移行を急ぐ。"
-  },
-  {
-   "title": "「AIヌード化アプリ」に対するEUの新禁止措置が発効される",
-   "link": "https://gigazine.net/news/20261203-ai-nudification-app-ban-eu/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T05:16:00.000Z",
-   "excerpt": "本人の同意なく服を脱がせたり児童ポルノを生成したりするAIツールを禁止する法案が、2026年12月2日よりEUで発効されました。ヌード化に特化したツールでなくとも「ヌード化が技術的に可能」というだけで規制の対象になります。 続きを読む..."
-  },
-  {
-   "title": "Quoting Matthew Prince",
-   "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "title": "November sponsors-only newsletter",
+   "link": "https://simonwillison.net/2026/Dec/4/november/",
    "feedName": "Simon Willison",
    "lang": "en",
-   "date": "2026-12-03T05:06:41.000Z",
-   "excerpt": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. &mdash; Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , microsoft , security , google , ai-security-research , amazon , cloudflare"
+   "date": "2026-12-04T18:48:52.000Z",
+   "excerpt": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy! Tags: newsletter"
   },
   {
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "link": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "feedName": "Hugging Face",
-   "lang": "en",
-   "date": "2026-12-03T05:01:31.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-03T05:00:00.000Z",
-   "excerpt": "安川電機は、両手を使った複雑な作業に対応する人協働型の双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備え、これまで人に依存してきた複雑作業の自動化を支援する。"
-  },
-  {
-   "title": "AIによる定型業務の代替で6割超の職種が「人の判断力」重視へ--アクセンチュア調査",
-   "link": "https://japan.zdnet.com/article/35255767/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T04:45:00.000Z",
-   "excerpt": "アクセンチュアは、AI時代の働き方に関する最新調査「Future of Work Trends 2026」の結果を発表した。"
-  },
-  {
-   "title": "回答者限定で集計結果を共有、日本CPO協会が「AI時代におけるプロダクト開発の実態調査 2026」を実施",
-   "link": "https://codezine.jp/article/detail/30568",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-03T04:45:00.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "「AIは国家非常事態である」とバーニー・サンダース上院議員が宣言し高度なAIの一時停止と超知能の禁止を要求",
-   "link": "https://gigazine.net/news/20261203-ai-is-a-national-emergency/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T04:39:00.000Z",
-   "excerpt": "無所属でありながら強い影響力を持つアメリカのバーニー・サンダース上院議員が「AIは国家非常事態である(AI IS A NATIONAL EMERGENCY)」と宣言し、急速に発展するAIを足止めする必要があると論じました。 続きを読む..."
-  },
-  {
-   "title": "Netflixが低品質な映像を映画制作レベルの4K・16bit HDR映像に変換するAI「GlowNet」を開発",
-   "link": "https://gigazine.net/news/20261203-netflix-glownet/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T04:38:00.000Z",
-   "excerpt": "Netflixが、低品質な画像や映像を映画制作に利用できる高品質なHDR素材に変換するAIモデル「GlowNet」を開発しました。GlowNetは圧縮によって生じたノイズの除去や4Kへのアップスケーリング、8bitから16bitへの変換、ダイナミックレンジと色域の拡張を一括で実行できるもので、すでに一部の映像制作現場で試験導入が進められています。 続きを読む..."
-  },
-  {
-   "title": "Workspace StudioとGeminiで書類チェックを自動化し、通知だけGASに任せた話",
-   "link": "https://zenn.dev/soisource/articles/9f18e8986584cb",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T04:31:41.000Z",
-   "excerpt": "社内で、決まった書式のWord文書をチェックする仕事があります。表記ゆれや社内ルールに合わない言い回しがないかを、人が目で見て確認していました。これを自動化できないかと思い、Google Workspace StudioとGeminiに任せて、結果をGoogle Chatに出してみました。 最初はStudioだけで完結させるつもりでしたが、途中でGASを挟む形に落ち着きました。その理由と、最近GemからSkillに移したときに気づいたことを書きます。 できあがった形はこうです。 担当者がWordファイルを共有ドライブの決まったフォルダに入れる Workspace Studioのフローがフ..."
-  },
-  {
-   "title": "韓国で広がる「AI眼鏡」不正受験 レンタル業者の正体は高校生 1カ月で26万円の収入 ソウルからヨボセヨ",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003680/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-03T04:20:00.000Z",
-   "excerpt": "韓国大学入試の2日前。人工知能（AI）を活用した不正受験の懸念が広がる問題を取材するにあたり、スマートグラス（AI眼鏡）を体験してみようとレンタル業者に連絡を取った。事業主は、自身も受験生という高校3年の男子生徒だったのだ。"
-  },
-  {
-   "title": "Gemini 4 Argon、早くも「サポート終了」 12月15日以降「Carbon」にリダイレクト",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-03T04:01:53.000Z",
-   "excerpt": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。"
-  },
-  {
-   "title": "リーマン予想を解いた者に100万ドルを約束していたクレイ数学研究所はAnthropicのアルポゲ氏に賞金を授与するかどうか検討中",
-   "link": "https://gigazine.net/news/20261203-riemann-hypothesis-prize/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T03:50:00.000Z",
-   "excerpt": "AI開発企業Anthropicの研究者であるレベント・アルポゲ氏は、AnthropicのAIモデルであるClaudeとともに数学の未解決問題であるリーマン予想を証明したと2026年11月20日に発表しました。「リーマン予想を証明したら100万ドル(約1億6000万円)」の賞金を約束していたクレイ数学研究所は、アルポゲ氏に賞金を授与するかどうかを決定しかねていると話しています。 続きを読む..."
-  },
-  {
-   "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点 その狙いは",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-03T03:35:56.000Z",
-   "excerpt": "米Qualcommの日本法人クアルコムジャパンは12月1日、ロボット開発拠点「Qualcomm Japan Robotics Center」の開所イベントを東京都内で開いた。登壇した米本社の幹部は、日本の産業界をフィジカルAIの「最良のパートナー」と位置付けた。"
-  },
-  {
-   "title": "AWSがAnthropicやOpenAIのAIモデルをオンプレミスで提供開始、自社のデータセンター内で最先端AIを実行可能に",
-   "link": "https://gigazine.net/news/20261203-anthropic-openai-aws-ai-factories/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-03T03:31:00.000Z",
-   "excerpt": "Amazon Web Services(AWS)が2026年12月2日、AnthropicとOpenAIのAIモデルを顧客自身のデータセンター内で実行できるようになったと発表しました。AWSがAI向けの専用インフラを構築・運用するサービス「AWS AI Factories」を通じて提供されるもので、厳しい法規制やセキュリティ要件を抱える企業や政府機関でも、機密情報を外部に送信することなく最先端のAIモデルを活用できます。 続きを読む..."
-  },
-  {
-   "title": "強誘電体で軽量/低電力な次世代HDD実現へ。WDと東京科学大学が研究拠点設立",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2161540.html",
-   "feedName": "PC Watch",
-   "lang": "ja",
-   "date": "2026-12-03T03:23:30.000Z",
-   "excerpt": "WDと東京科学大学は12月3日、より軽量で低消費電力な次世代HDDの実現に向けた「WD次世代ストレージ協働研究拠点」を設立したと発表した。AIの普及にともない、高効率なストレージインフラへの需要が高まっている現状を受けた取り組みとなる。WDのHDDエンジニアリングに関する専門知識と、東京科学大学の先端材料科学研究を組み合わせることで、大容量ストレージを支える長期的な技術ロードマップの強化を目指す。"
-  },
-  {
-   "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-03T03:00:00.000Z",
-   "excerpt": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮いた時間が結局どうなっているのかを調べた研究報告だ。"
-  },
-  {
-   "title": "米アマゾン、未承認のAIおもちゃの出品削除に着手 子どもの安全に懸念",
-   "link": "https://japan.cnet.com/article/35255757/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T02:32:00.000Z",
-   "excerpt": "米アマゾンは、所定の事前承認を受けていないAIチャットボット搭載のおもちゃについて、出品の削除を進めていることを明らかにした。"
-  },
-  {
-   "title": "「Creo」と「Onshape」はどう進化する？ PTCが設計支援AI機能を拡充",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news012.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-03T01:00:00.000Z",
-   "excerpt": "PTCは、CADソリューション「Creo」と「Onshape」の新たなAI機能を発表した。技術文書の活用や予測型のモデリング支援、設計者と協働するAIエージェントの導入などを通じて、設計開発におけるAIの活用範囲を広げる。"
-  },
-  {
-   "title": "AIエージェント活用に向けて知っておきたい3つのワードを紐解く",
-   "link": "https://japan.zdnet.com/article/35255728/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T01:00:00.000Z",
-   "excerpt": "「これはもっと理解を深めておかないといけない」と思うワードが幾つかある。「コンテキスト」「オントロジー」「セマンティクス」を取り上げ、それぞれの意味やAIとの関係などを紐解いてみたい。"
-  },
-  {
-   "title": "米国家安全保障局（NSA）、耐量子暗号への移行を急ぐよう勧告 AIによる暗号研究の進展受け",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003670/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-03T00:51:45.000Z",
-   "excerpt": "米国家安全保障局（NSA）は、最先端AIによる暗号研究の進展を受け、国家安全保障システムの耐量子暗号（PQC）への移行を直ちに加速するよう勧告した。現在の暗号に直ちに広範な脅威をもたらすものではないと評価しつつ、計画的な移行を促している。"
-  },
-  {
-   "title": "HPE、ソブリン対応の「エージェント型企業の設計図」を示す--NVIDIAとAMDの二刀流",
-   "link": "https://japan.zdnet.com/article/35255749/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-03T00:26:00.000Z",
-   "excerpt": "HPEはスペインで開催した「Discover」イベントで、ソブリン（主権）にフォーカスする企業のためのAIプラットフォームの新たな展開を多数発表した。"
-  },
-  {
-   "title": "AI 臭さは悪なのか",
-   "link": "https://zenn.dev/readyfor_blog/articles/d1071679065183",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-03T00:00:05.000Z",
-   "excerpt": "本記事は READYFOR 株式会社の READYFOR Advent Calendar 2026 の 3 日目の記事です。 READYFOR 株式会社でプリンシパルエンジニア、テックリード、エンジニアリングマネージャーをしている @yuji_developer です。 文章を読んでいて「AI っぽいな」と思うことがあります。コードをレビューしているときにもありますし、画像やイベントのポスターを見てそう思うこともあります。 AI 臭さが悪いかどうかは、何のために作ったものなのか次第じゃないかと思っています。誰にどう使ってもらいたいかによって、同じ AI っぽさが気になることもあれば、むし..."
-  },
-  {
-   "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」 日本のロボットベンチャーがわざわざ独自チップを作った理由",
-   "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-02T23:30:00.000Z",
-   "excerpt": "ドーナッツロボティクスが、ロボットをオフラインで自律稼働させる独自AIチップの試作品を発表した。高速化・省電力化に加え、セキュリティ耐性を高め、米中が先行するフィジカルAI市場での普及を目指す。"
-  },
-  {
-   "title": "PFU、小型スキャナー「ScanSnap iX110」に「ScanSnap Cloud+」Sプランの1年ライセンスを同梱",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2161138.html",
-   "feedName": "INTERNET Watch",
-   "lang": "ja",
-   "date": "2026-12-02T23:30:00.000Z",
-   "excerpt": "株式会社PFUは12月1日、小型スキャナー「ScanSnap iX110」に、12月1日出荷分よりAI機能を備えたクラウドサービス「ScanSnap Cloud+」Sプランの1年ライセンスを同梱すると発表した。直販サイト「PFUダイレクト」におけるScanSnap iX110の販売価格は2万7500円。"
-  },
-  {
-   "title": "AIに「この商標は登録できます」と答えさせていいのか 弁理士法の制限 国にルール明確化を要望",
-   "link": "https://japan.cnet.com/article/35255744/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T23:15:00.000Z",
-   "excerpt": "オンラインで商標登録を支援するcotoboxは12月2日、AIサービスが商品名を「商標登録できる」と判断して利用者に伝えてよいのか、国に指針を示すよう求めた。政府の規制改革推進会議の作業部会（議事次第）で、AIが出願書類を下書きする際に弁理士がどう関与すべきかも、具体例で示すよう要望した。"
-  },
-  {
-   "title": "6割超の本番AI、KPIを達成できていなかった IDC調査",
-   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T23:00:00.000Z",
-   "excerpt": "IDCによると、アジア太平洋地域で2025年に本番稼働したAIのうち、KPIの目標を達成したのは37％にとどまった。それでも組織の68％が導入または計画を進める領域がある。選ぶ方針次第で使えるベンダーもクラウドも決まり、後から変えにくいという領域とは。"
-  },
-  {
-   "title": "「最大の敵はスプレッドシート」、Wrikeが示す自律AIとSPMによる製造現場の刷新",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news039.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T23:00:00.000Z",
-   "excerpt": "WrikeとWrike Japanは記者発表会で、戦略的ポートフォリオ管理や自律AI「Workmates」などの新製品について説明。さらに、SkyDriveの活用事例や2027年からの業界特化パートナー提携方針についても明かした。"
-  },
-  {
-   "title": "Google、Anthropic、OpenAIのモデルで最も「ズルをする」のは？ 第三者機関が評価を公開",
-   "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003653/",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T23:00:00.000Z",
-   "excerpt": "Gray Swan Securityは、主要なAIモデルの安全性を評価したレポート「Frontier Hazard Tracker」を公開した。"
-  },
-  {
-   "title": "「Akamai Agent Security」発表。プラットフォーム横断で社内のAIエージェントを検出し、保護・管理",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2161345.html",
-   "feedName": "INTERNET Watch",
-   "lang": "ja",
-   "date": "2026-12-02T23:00:00.000Z",
-   "excerpt": "アカマイ・テクノロジーズ合同会社（Akamai）は12月2日、企業が構築・運用しているAIエージェントの探索・管理・保護を支援するサービス「Akamai Agent Security」を発表した。"
-  },
-  {
-   "title": "2026年を「構築」元年に ──みのるん氏が語る、AIエージェントを業務に根づかせるためにエンジニアができることとは？",
-   "link": "https://codezine.jp/article/detail/30305",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-02T23:00:00.000Z",
-   "excerpt": "2025年は「AIエージェント元年」と呼ばれたが、実際には「利用元年」にとどまったのではないか──。2026年9月11日に開催された「Developers Summit 2026 FUKUOKA」で、KDDIアジャイル開発センターの御田稔（みのるん）氏は、AIエージェント構築の最新動向を紹介しつつ、技術が整った今こそ問われるユースケースの発掘と、エンジニアが果たすべき役割を語った。"
-  },
-  {
-   "title": "半導体開発サイクルを半減へ アプライドマテリアルズが「EPIC」で挑む革新",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news046.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T22:30:00.000Z",
-   "excerpt": "アプライド マテリアルズ ジャパンはメディア向けのラウンドテーブルを開き、AI需要の急激な拡大に伴う電力消費の増大や製造プロセスの複雑化に対応する同社の新たなイノベーションアプローチについて説明した。"
-  },
-  {
-   "title": "マウスコンピューター、建設DX展で堅牢性モバイルノートPCやローカルLLM向けモデル「DAIV CX」を展示",
-   "link": "https://internet.watch.impress.co.jp/docs/news/2161334.html",
-   "feedName": "INTERNET Watch",
-   "lang": "ja",
-   "date": "2026-12-02T22:30:00.000Z",
-   "excerpt": "マウスコンピューターは、12月2日～4日の日程で東京ビッグサイトで開催されている「建設DX展」に出展し、クリエイター向けPC「DAIV」シリーズや、ローカルLLM向けPC「DAIV CX」シリーズ、MILスペック準拠の優れた堅牢性を備えるビジネス向けノートPC「MousePro」シリーズなどを展示した。"
-  },
-  {
-   "title": "AIデータセンターは「電力に余裕のある地域」へ--高市首相が立地誘導を指示",
-   "link": "https://japan.cnet.com/article/35255734/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T22:10:00.000Z",
-   "excerpt": "高市早苗首相は12月2日、AIデータセンターなどを電力供給に余裕のある地域へ誘導する「優先誘導エリア」の具体化を指示した。首相官邸の発言録によると、赤澤亮正経済産業相に対し、今後どれだけ電力需要が増えるかを明らかにした上で、立地誘導や電力網の利用ルールの見直しを数値も含めて具体化し、年末に策定する日本成長戦略実行計画に盛り込むよう求めた。"
-  },
-  {
-   "title": "ソニーは「プロ文系」、NECは「異動できる人」を重宝 AI時代に必須な“小さな学び直し”",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/03/news017.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "研修を受けても仕事が変わらない“リスキリング疲れ”が多くの企業で広がっている。筆者がパーソル総合研究所らと共同でソニーとNECグループの人材・経営戦略担当者に取材したところ、両社とも「全社員のAI専門家化」は目指していなかった。高度な事業構想人材を育てる「大きなリスキリング」以上に、既存社員の持ち味を生かして新業務へ移す「小さなリスキリング」こそが企業変革の成否を握る。その実態を取材した。"
-  },
-  {
-   "title": "データセンターで“爆もうけ” 住友電工・古河電工・フジクラが上期「過去最高益」 決算比較で分かった“稼ぎ方”",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/03/news008.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "“電線御三家”と呼ばれる住友電工、古河電工、フジクラの2026年上期はそろって過去最高益だった。数年前まで「赤字」だった事業で、AI需要をどう取り込んだのか。"
-  },
-  {
-   "title": "便利で危険なAIエージェント 対策の第一歩は振る舞いの把握",
-   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020900021/112500231/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "AIエージェントはもろ刃の剣であり、利用に際し、リスクがつきまとう。「どこ」で「どう」動かすのか、解像度を高めて確認する必要がある。そのための指針を実務家が集まる研究会がまとめたので紹介する。"
-  },
-  {
-   "title": "要約まで作成、AI時代に進化した録音を試した",
-   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/091900173/111700039/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "取材には録音がつきものである。もっとも、筆者が記者になったばかりの頃は、今のように誰しも録音デバイスを用意しているわけではなかった。当時の録音デバイスといえばカセットテープレコーダー（テレコ）である。"
-  },
-  {
-   "title": "AIシステムのテスト手順と手法 稼働後も評価を継続しよう",
-   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/100500575/113000003/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "AI（人工知能）を組み込んだシステムをテストする際には、その特徴を踏まえる必要がある。今回はAIシステムのテスト手順と手法を解説する。これらの手順や手法を踏まえたうえで、関連知識なども必要になる。"
-  },
-  {
-   "title": "AIが企業にもたらす「未来の衝撃」--今すぐ適応するための5つの方法",
-   "link": "https://japan.zdnet.com/article/35255601/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "AIの急速な進歩は職歴や事業、戦略計画に大きな変革をもたらしている。本記事ではAIの急速な進歩に適応する5つの方法を紹介する。"
-  },
-  {
-   "title": "L・トーバルズ氏、締め切り間際のプルリクエストに激怒--最終的に承諾",
-   "link": "https://japan.zdnet.com/article/35255699/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": "「何かを修正するとき、自分自身やAIがバグを混入させることは決してないと考えるのをやめろ」と「Linux」の生みの親であるLinus Torvalds氏が怒りを爆発させた。"
-  },
-  {
-   "title": "Wix、AIネイティブのエディタ「Wix Studio Two」発表 Reactでの書き出しに対応",
-   "link": "https://codezine.jp/article/detail/30563",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "Cloudera、データのある環境でAIエージェントを連携させる「Cloudera Maui」を発表",
-   "link": "https://codezine.jp/article/detail/30564",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-02T22:00:00.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "NVIDIAのフアンCEO、AI半導体の中国流出を否定せず 米下院が非公開聴取",
-   "link": "https://japan.cnet.com/article/35255737/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T21:50:00.000Z",
-   "excerpt": "米NVIDIAのジェンスン・フアン最高経営責任者（CEO）は米国時間12月1日、AI半導体の中国への流出を巡る米下院の非公開聴取で、半導体の密輸を伝える報道を見たと述べ、密輸を否定しなかった。下院外交委員会の共和党側が同日の発表で明らかにした。"
-  },
-  {
-   "title": "GoogleのAI検索からどれだけ流入？ Search Consoleで確認可能に",
-   "link": "https://japan.cnet.com/article/35255740/",
-   "feedName": "CNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T21:40:00.000Z",
-   "excerpt": "Googleは12月1日、サイト運営者がGoogleのAI検索から自サイトへのリンクが何回クリックされたかを「Search Console」で確認できるようになったと発表した。検索結果の「AIによる概要」や「AIモード」に加え、おすすめのコンテンツを表示する「Discover」の生成AI機能も対象となる。"
-  },
-  {
-   "title": "ほぼすべてのDAIVが集結。マウスが建設DX展で、ローカルAIミニPCなど展示",
-   "link": "https://pc.watch.impress.co.jp/docs/news/2161377.html",
-   "feedName": "PC Watch",
-   "lang": "ja",
-   "date": "2026-12-02T21:38:00.000Z",
-   "excerpt": "マウスコンピューターは、12月2日から4日まで東京ビッグサイトで開催されている「第6回 建設DX展」に出展している。会場は南展示棟1Fでブース番号は41-21。"
-  },
-  {
-   "title": "フロンティアAI時代に向けたセキュリティ対策を進めるセールスフォース",
-   "link": "https://japan.zdnet.com/article/35255455/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T21:30:00.000Z",
-   "excerpt": "セールスフォースの副CISOを務めるテイラー・レーマン氏は、フロンティアモデルがセキュリティの構図を大きく変えたと話す。同社は新たな対策を進めている。"
-  },
-  {
-   "title": "【やじうまミニレビュー】Alexa+の実力をEcho Timeで検証。強力なAmazon連携、AIは成長に期待",
-   "link": "https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2161387.html",
-   "feedName": "PC Watch",
-   "lang": "ja",
-   "date": "2026-12-02T21:13:00.000Z",
-   "excerpt": ""
-  },
-  {
-   "title": "「Windows 11」から「Copilot AI」を完全削除する6段階の方法",
-   "link": "https://japan.zdnet.com/article/35255424/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-02T21:00:00.000Z",
-   "excerpt": "Windows 11で Copilotを使い続ける必要はない。ここでは、これを完全削除する方法を紹介する。"
-  },
-  {
-   "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-   "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-02T20:46:53.000Z",
-   "excerpt": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-  },
-  {
-   "title": "Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake",
-   "link": "https://the-decoder.com/famed-hacker-george-hotz-admits-ai-is-now-smarter-than-he-is-six-months-after-calling-coding-agents-a-costly-mistake/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-02T20:37:49.000Z",
-   "excerpt": "In a blog post, famed US hacker George Hotz admits that current AI models such as Astra 6.2, Gemini Neon, and Fable 5.2 write better code than he does. \"AI is smarter than me and it isn’t going to stop soon. [...] what’s awesome about the AIs is how easy they are to hire.\" The article Famed hacker George Hotz admits AI is now smarter than he is, six months after calling coding agents a costly mistake appeared first on The Decoder."
-  },
-  {
-   "title": "「外部AIにデータが漏れない」 オンデバイスAIをiPhoneアプリに実装する数行のコード",
-   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/03/news005.html",
-   "feedName": "ITmedia AI+",
-   "lang": "ja",
-   "date": "2026-12-02T20:00:00.000Z",
-   "excerpt": "「Swift」から「Apple Intelligence」の機能を利用する方法を、サンプルを作成しながら説明する連載。初回は、改めてApple Intelligenceとは何か、オンデバイスAIアプリとは何かを解説し、数行のコードでiPhoneやiPad、Macなどのアプリに実装する方法を紹介する。"
-  },
-  {
-   "title": "韓国・現代建設、作業員の退勤後にロボットが資材運搬…ソウルの現場で実証",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/02407/120200108/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T20:00:00.000Z",
-   "excerpt": "韓国の現代建設が、ソウルの工事現場で作業員の退勤後にロボットによる資材の無人運搬を実証した。品質管理では、手書きの記録を人工知能（AI）で読み取ってデータ化し、作業効率と安全性の向上を図る。"
-  },
-  {
-   "title": "AWSがAIエージェント向け新機能、コンテキスト共有・コスト抑制・ID管理",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120200003/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T20:00:00.000Z",
-   "excerpt": "米Amazon Web Services（アマゾン・ウェブ・サービス、AWS）は2026年12月1日（米国時間）、年次イベント「AWS re:Invent 2026」において、AI（人工知能）エージェント向けのサービスを複数発表した。"
-  },
-  {
-   "title": "KDDI、フィジカルAIはローソンで鍛える ロボ1000台投入の勝算",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03793/112700003/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T20:00:00.000Z",
-   "excerpt": "2030年度までに小売りや物流などの現場にロボットを1000台以上導入する。日本企業の中では珍しく、そんな大きな目標を立てて活動するのがKDDIグループだ。"
-  },
-  {
-   "title": "NTTデータ、AIでCOBOLをJavaにリビルド 「可変状態」の保持が重要",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12205/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T20:00:00.000Z",
-   "excerpt": "NTTデータは、COBOLで構築されたレガシーシステムを生成AI（人工知能）を使ってモダナイズするサービス「クリーンモダナイゼーション」を提供開始した。AIで既存システムの業務仕様を復元し、保守しやすい構造へ再設計したうえでJavaアプリケーションを生成する。2026年11月17日に発表した。"
-  },
-  {
-   "title": "国家試験でAI不正利用が発覚、政府主導で大学受験に厳格なチェック体制を導入",
-   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01231/00168/",
-   "feedName": "日経クロステック",
-   "lang": "ja",
-   "date": "2026-12-02T20:00:00.000Z",
-   "excerpt": "AI（人工知能）を使った試験の不正行為対策が喫緊の課題となっていた韓国政府は、2027年度の国家資格試験からは電源がオフの電子デバイスも探知できる「非線形接合探知器（Non-Linear Junction Detector）」を導入する。"
-  },
-  {
-   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-   "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-   "feedName": "TechCrunch AI",
-   "lang": "en",
-   "date": "2026-12-02T19:29:16.000Z",
-   "excerpt": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
-  },
-  {
-   "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-   "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
    "feedName": "The Verge AI",
    "lang": "en",
-   "date": "2026-12-02T19:01:43.000Z",
-   "excerpt": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen and alert users when something changes. Google says Aira, a service that connects blind or low-vision users with people who can remotely interpret visual information, is already testing Gemini 4 Live's proactive video feature to describe a user's surroundings and identify objects as they enter the frame. The feature is currently av … Read the full story at The Verge."
+   "date": "2026-12-04T18:45:03.000Z",
+   "excerpt": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \"Whatever the truth may be, I want that to come out.\" But Trump isn't writing Huang off yet. Somehow, Trump … Read the full story at The Verge."
+  },
+  {
+   "title": "AIエージェント開発・活用の現在地：モデルの「賢さ」の定義が変わった",
+   "link": "https://zenn.dev/infra_ojisan/articles/llm-model-and-hernes-at-haifyear",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T18:42:07.000Z",
+   "excerpt": "AI・開発ツールの進化スピードは凄まじく、ほんの半年ほど前（今年（2026年）の春頃）の感覚でモデルを評価していると、現在のトレンドを見誤る原因になります。 先日（2026年12月4日）公開されたばかりの最新オープンウェイトモデル 「Qwen4-35B-A3B」と、今年の夏に登場した「Qwen3.8-Flash (-Next)」、そして従来型のDenseモデル「Qwen3.8-27B」の仕様を比較しながら、「いま、AIモデルとエージェントに何が求められているのか」の構造変化について考えてみます。 まず、主要な3モデルの基本仕様を並べてみます。 ここでのポイントは、「Qwen3.8-Fla..."
+  },
+  {
+   "title": "Claude still falls for old jailbreak exploits",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-04T18:03:19.000Z",
+   "excerpt": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 312 # Comments: 176"
+  },
+  {
+   "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+   "link": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T17:56:52.000Z",
+   "excerpt": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder."
+  },
+  {
+   "title": "子ども写真の「大人になった姿」を AI で作るときに押さえること",
+   "link": "https://zenn.dev/growupai/articles/15cb2557e18c8b",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T17:53:11.000Z",
+   "excerpt": "子どもの写真から「大人になった顔」を作る AI は、家族の記念や創作の場面で使われることがあります。ただし、一枚の幼少期の写真には、成人後の顔立ちや体の変化を決める情報が足りません。出力は、選んだ年齢を想像した画像であり、将来の容貌の予測ではありません。証拠にもなりません。 この記事は、その写真を処理する権利がある人に向けて、できることとできないこと、同意とプライバシー、かかる費用を整理します。この文章を読むこと自体は無料です。公開されている作例を見ることも、ログイン不要で無料です。自分の写真から生成する場合、無料の登録枠や毎日の無料枠はありません。標準の 1K 画像は、購入した 3 ク..."
+  },
+  {
+   "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T17:12:56.000Z",
+   "excerpt": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder."
+  },
+  {
+   "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+   "link": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T17:01:32.000Z",
+   "excerpt": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder."
+  },
+  {
+   "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+   "link": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/",
+   "feedName": "AWS AI Blog",
+   "lang": "en",
+   "date": "2026-12-04T15:47:36.000Z",
+   "excerpt": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data."
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "feedName": "Hugging Face",
+   "lang": "en",
+   "date": "2026-12-04T15:30:06.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+   "link": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T15:18:53.000Z",
+   "excerpt": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them appeared first on The Decoder."
+  },
+  {
+   "title": "Judgeモデル未定のまま生成AI品質劣化検知システムを設計してみた",
+   "link": "https://zenn.dev/litalico/articles/61e6db489e722e",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T15:14:42.000Z",
+   "excerpt": "27新卒エンジニアとして入社予定で、現在は内定者インターン生としてLITALICOで開発に携わっている @Kotan442（こーたん）です。 先日公開した「Judgeモデル未定の生成AI品質劣化検知の設計」を選んだインターン生の葛藤 では、1本の数式にすべてを詰め込んで失敗した経緯や、「Judgeモデルは意味を解釈して評価ラベルを貼り、機械が決定論的にスコア計算する」という役割の境界線に気づくまでのプロセスを振り返りました。 本記事では、Judgeモデル未定のままでも設計できた生成AI品質劣化検知システム（以降、本システムという）について書いていきます。 具体的には、全体アーキテクチャ、..."
+  },
+  {
+   "title": "GASとGemini APIで問い合わせを仕分けたら、種類7/8・急ぎ6/8だった。下書きは人が確認する仕組みにした話",
+   "link": "https://zenn.dev/hitoridougubako/articles/gas-gemini-inquiry-sort-accuracy",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T14:59:02.000Z",
+   "excerpt": "Google Apps Script（GAS）と Gemini API で、ネットショップの問い合わせを仕分けて返信の下書きを作るスクリプトを書きました。ダミーの問い合わせ8件で試したところ、種類は8件中7件、急ぎかどうかは8件中6件が正解でした。返信の下書きには、確かめていない事実を言い切った文が2件ありました。この記事は、その記録です。 この記事のコードと文章は、AI（Claude Code）で作成し、検証用のアカウントで動かして確かめています。Googleへのログイン、権限の許可、APIキーの作成は筆者（人）が行いました。 スプレッドシートの「問い合わせ」シートに本文が入っています..."
+  },
+  {
+   "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+   "link": "https://gigazine.net/news/20261204-winhance/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T14:00:00.000Z",
+   "excerpt": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。 続きを読む..."
+  },
+  {
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "feedName": "The Verge AI",
+   "lang": "en",
+   "date": "2026-12-04T13:57:34.000Z",
+   "excerpt": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding … Read the full story at The Verge."
+  },
+  {
+   "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた",
+   "link": "https://gigazine.net/news/20261204-open-webui-security-authentication/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T13:30:00.000Z",
+   "excerpt": "これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open WebUI上でローカルAIにウェブ検索を行わせるための設定も試してみます。 続きを読む..."
+  },
+  {
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "feedName": "TechCrunch AI",
+   "lang": "en",
+   "date": "2026-12-04T13:00:00.000Z",
+   "excerpt": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
+  },
+  {
+   "title": "12月の済み表は第1週の出口を1行で閉じる — 週末に割り振った箱を済みの数へ写す形",
+   "link": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-1shu-deguchi-1gyou",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T12:53:59.000Z",
+   "excerpt": "済み表（12月）は、月頭に受け取った初期値の下に入口の1行を出して第1週に入ります。入口に書いたのは「初期値◯箱のうち◯箱を割り振ります」という割り振りの数だけで、済み表は中身を開かせないまま数だけを受け取る形です。今日は、その割り振った箱を週の終わりに済み表へ閉じる形 — 第1週の出口の1行を定めます。 第1週の出口は、入口の1行の下から始めます。週末に出すのは出口の1行だけです。 決まりは1つにします。 週末に閉じるのは出口の1行だけです。入口の行も初期値の欄も、出口の隣で開き返しません 出口の行の上は入口の1行、その元は月頭に月次の下段から写した初期値です。済みの数が割り振りの数よ..."
+  },
+  {
+   "title": "コードが書けない隊長が、AIとボーイスカウト隊のアプリを作った記録（1）— 構成と進め方",
+   "link": "https://zenn.dev/tashiro_ai/articles/fdda2dd7f9f793",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T12:48:09.000Z",
+   "excerpt": "私はふだん、地域の青少年団体の隊長（ボランティアリーダー）をしています。職業はエンジニアではありませんし、プログラミングも書けませんでした。 それでも今、自分の団体専用のWebアプリが本番運用されています。出欠管理、進歩記録（課題の達成管理）、保護者と指導者の承認フロー、連絡・お知らせ、アンケートまでをカバーする、そこそこ本格的なものです。開発の相棒はAI（LLMエージェント）です。 このシリーズでは、非エンジニアがAIと一緒に実運用アプリを作った過程を、技術的な記録として残していきます。第1回は「何を、どんな構成で、どういう進め方で作ったか」です。 団体の現場で困っていたのは、次のよう..."
+  },
+  {
+   "title": "Claude Desktop で DeepSeek を55%オフで使う設定",
+   "link": "https://zenn.dev/sunsiyuan/articles/deepseek-claude-desktop",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T12:40:38.000Z",
+   "excerpt": "この記事で使っている HaryAI は筆者が運営しているサービスです。 DeepSeek の公式 API も Anthropic の Messages API 互換なので、自分の DeepSeek キーがあれば、ここで使う CC Switch のプロバイダー設定を公式のエンドポイントとキーに差し替えるだけで同じ仕組みで動きます。 Claude Desktop は Claude 専用のアプリに見えますが、接続先を差し替えるだけで別のモデルに答えさせられます。この記事では CC Switch を使って、Claude Desktop の Cowork と Code を DeepSeek V4...."
+  },
+  {
+   "title": "ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」",
+   "link": "https://gigazine.net/news/20261204-artexpot-honeypots/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T12:32:00.000Z",
+   "excerpt": "サイバーセキュリティ企業のNebuSecが、自律的にハッキングを行うAIエージェントを逆にハッキングするハニーポット「ArtexPot」を2026年11月28日に公開しました。NebuSecが実施した初期実験では、約92％のケースでAIエージェントの実行環境を乗っ取ることに成功しています。 続きを読む..."
+  },
+  {
+   "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+   "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T12:21:26.000Z",
+   "excerpt": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning. Google says the change will speed up the shift to post-quantum cryptography. The NSA, CISA, and Germany’s BSI have warned that AI could put current encryption systems at risk, and tech companies including Anthropic, OpenAI, and Microsoft support the transition. The article Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings appeared first on The Decoder."
+  },
+  {
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "feedName": "The Verge AI",
+   "lang": "en",
+   "date": "2026-12-04T12:00:00.000Z",
+   "excerpt": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera. For better and for worse, these videos feel a lot more real than something … Read the full story at The Verge."
+  },
+  {
+   "title": "介護の年末の大掃除と共用部の窓、AIはどこまで任せられますか？ — 窓の1枚で決める",
+   "link": "https://zenn.dev/satoshimizuhara/articles/ai-agent-care-newyear-osoji-window",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T11:50:21.000Z",
+   "excerpt": "昨日は、12月の年末の年賀状と挨拶文の下ごしらえの仕事で、介護の現場に寄せて読む42回目を書いた。本稿はその43回目で、昨日予告した通り、同じ介護の現場に12月の年末の大掃除と共用部の窓の下ごしらえの仕事を置く。1階の事務室の宛名台帳の上の宛名の1枚の仕事は42回目に置いた。本稿で置くのは、その奥の、廊下と階段と浴室の前の12月の共用部を、休業日の閉めに合わせて仕上げる年末の大掃除の段取りの仕事、当日の天気と拭き手で順と分け先を決める共用部の窓の仕事だ。12月の後半の大掃除の日程表の下書き、共用部の面ごとの担当の割り振り、窓の1面ごとの拭き手の段取り表、外部清掃業者の年次の窓清掃との読み..."
+  },
+  {
+   "title": "Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform",
+   "link": "https://the-decoder.com/meta-blocks-unlabeled-ai-content-from-instagram-recommendations-as-synthetic-influencers-flood-the-platform/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T11:38:39.000Z",
+   "excerpt": "Meta will block unlabeled, photorealistic AI content on Instagram from recommendations and is expanding its labeling requirement to AI-generated images. Repeat offenders will have their entire profile removed from recommendations. Meta acknowledges, however, that its own detection technology is error-prone. The article Meta blocks unlabeled AI content from Instagram recommendations as synthetic influencers flood the platform appeared first on The Decoder."
+  },
+  {
+   "title": "テーマ別資料から原対話ログの探索へ #05",
+   "link": "https://zenn.dev/seconddeep/articles/c0497b49980a8b",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T11:32:04.000Z",
+   "excerpt": "Human–AI Dialogue × ログ探索 第5回 ログ探索基盤を使って、最初の記事を完成させることができました。次は、同じ制作フローで2記事目の制作を進めます。 2記事目のタイトルは、 Do We Really Need Movement? です。Heitanの開発において、なぜ移動というメカニクスを取り除いたのか、そして移動をなくしても、なぜ空間的な意思決定が残ったのかを扱います。 Issue #23では、前回と同様に、topicsを使って記事に必要な情報を収集し、ソースパックを作成することにしました。 しかし、作成されたソースパックを確認すると、移動をなくすまでの設計過程が十..."
+  },
+  {
+   "title": "Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography",
+   "link": "https://the-decoder.com/confidential-anthropic-and-openai-research-prompted-the-call-to-move-to-post-quantum-cryptography/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T11:27:36.000Z",
+   "excerpt": "Unpublished research from OpenAI and Anthropic triggered the latest encryption warnings from US agencies, according to the Financial Times. AI could threaten existing cryptography standards sooner than expected. Widely used RSA-2048 hasn't been affected so far, the paper says, but the NSA asked both companies to pause their research and limit future work to small teams. The article Confidential Anthropic and OpenAI research prompted the call to move to post-quantum cryptography appeared first on The Decoder."
+  },
+  {
+   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+   "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T11:23:35.000Z",
+   "excerpt": "OpenAI is missing its internal revenue forecast by nearly 20 percent. Its annualized revenue has stalled at $50 billion, mainly because of GPT-6.2's weak launch. Meanwhile, rival Anthropic raised $81 billion in its IPO. The article OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says appeared first on The Decoder."
+  },
+  {
+   "title": "Excelの入金の消込でAIに任せるのは突合の式まで — 差の行は人間が追う",
+   "link": "https://zenn.dev/yoshitokinosita/articles/0064-excel-ai-nyukin-shoukomi-tenken",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T11:00:41.000Z",
+   "excerpt": "前回の有休の台帳の段では、人事の側の行の残数と期限の式を扱い、声掛けの順番と規程の読みを人間の段に残して閉じました。今回は席を経理の側の支払いの締めの帳に戻します。12月は暦の閉じと勘定の閉じが同じ月末に重なる月で、休業の前に締めを前倒しする現場と翌月の受け渡しを避ける形で請求を回す現場が混ざるため、入金の行の形がいつもと替わりやすい月です。振込の名の表記が替わる行や部分の入金が増える行が出て、消したつもりの行が消込の台に残る状態がこの時期に目立ちます。消込の作業量そのものより、差の行が締めまで残ることで翌月の読みを重くする位置を、この連載の後ろの列が担っています。この回では、請求の行に..."
+  },
+  {
+   "title": "動画編集もAI画像生成も妥協したくない！ RTX 5070＆32GBメモリー搭載のマウス製PCが8万5000円引き",
+   "link": "https://ascii.jp/elem/000/004/458/4458166/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-04T11:00:00.000Z",
+   "excerpt": "マウスコンピューターのクリエイター向けPC「DAIV KM-I7G70」がブラックフライデーセールで8万5000円引き。Core i7、GeForce RTX 5070、32GBメモリーを搭載する実力派です。"
+  },
+  {
+   "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+   "link": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T10:30:00.000Z",
+   "excerpt": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリーズ」を指しており、「GPT-5.5-Instant」「Lunaシリーズ」などは含まれません。 続きを読む..."
+  },
+  {
+   "title": "生成AIが前の話を忘れるのはなぜ？仕組みと上手な付き合い方",
+   "link": "https://zenn.dev/kwaka1208/articles/why-ai-forgets-long-conversations",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T10:22:57.000Z",
+   "excerpt": "ChatGPT、Claude、Gemini などの生成AIとやりとりを続けていると、こんな経験はありませんか。 最初に「です・ます調で書いて」と頼んだのに、途中から言葉づかいが変わってしまった 前に決めた条件を無視した答えが返ってくる 少し前に渡した資料の内容を「そんな話はしていません」とでも言うように扱われる 同じ説明を何度もくり返さないといけない これは使い方が悪いわけでも、AIが壊れたわけでもありません。こうした現象にはいくつかの原因がありますが、よくある原因のひとつが 会話が長くなりすぎたこと です。もちろん、指示があいまいだった、指示どうしが矛盾していたなど、会話の長さとは別の..."
+  },
+  {
+   "title": "Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor",
+   "link": "https://the-decoder.com/alibabas-new-open-qwen-model-runs-tasks-for-0-55-roughly-6x-cheaper-than-its-predecessor/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-04T10:17:36.000Z",
+   "excerpt": "Qwen has released Qwen4-35B-A3B, an open language model with image processing that uses the flagship Qwen4-Max architecture with only 3 billion of its 35 billion parameters active. According to Artificial Analysis, it's the smartest model under 150 billion parameters and costs $0.55 per task, about 6 times less than Qwen3.8-27B. The weights run locally on Ollama, vLLM, and SGLang. The article Alibaba's new open Qwen model runs tasks for $0.55, roughly 6x cheaper than its predecessor appeared first on The Decoder."
+  },
+  {
+   "title": "MAGI-2のクレジット課金とプラン設計を徹底解説：事前見積もり・失敗時自動返還・約7分の1コスト構造の仕組み",
+   "link": "https://zenn.dev/yoxi957/articles/29b4b1dda5e956",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T10:03:03.000Z",
+   "excerpt": "2026年11月24日の正式リリースと同時にAA-Video-I2V v2.1で世界1位（Elo 1163 ±14）を獲得した480BスパースMoEモデル「MAGI-2」。約7分の1という高いコスト効率を支える技術基盤と、失敗時自動返還を備えた透明なクレジット設計を整理する。 オンライン、2026年11月24日 —— 動画生成AIを検証段階から実務フローへ組み込む際、エンジニアや制作チームが直面する最大の課題は「画質」だけではない。生成ごとの消費量が見えにくい従量課金や、エラー発生時のロスが予算管理を難しくしている。2026年11月24日に正式公開された動画モデル「MAGI-2」は、Ar..."
+  },
+  {
+   "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
+   "link": "https://gigazine.net/news/20261204-open-weight-model-score/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T10:00:00.000Z",
+   "excerpt": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しました。 続きを読む..."
+  },
+  {
+   "title": "HDDの記録密度、約2倍にできる可能性 AIで磁性材料の製造条件を特定 NIMS発表",
+   "link": "https://japan.cnet.com/article/35255859/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T09:55:00.000Z",
+   "excerpt": "物質・材料研究機構（NIMS）は12月3日、ハードディスクドライブ（HDD）の記録密度向上につながる磁性材料の製造条件を、実験データの自動解析とAIを組み合わせて見つけたと発表した。実験結果を次の条件の提案に生かす探索を2回繰り返し、データを記録する材料の結晶粒を小さくしながら、記録の保持に必要な磁気特性を確保した。"
+  },
+  {
+   "title": "Google、「AI検索」からサイトを除外する方法を案内 通常の検索結果はそのまま",
+   "link": "https://japan.cnet.com/article/35255858/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T09:35:00.000Z",
+   "excerpt": "Googleは12月2日、通常の検索結果への掲載に影響を与えず、生成AIを使った検索機能からサイトを除外できる設定について、サイト運営者向けの公式ガイドに案内を加えたと発表した。"
+  },
+  {
+   "title": "インスタ、本物そっくりのAI動画を「おすすめ」から除外へ ラベルなしが対象",
+   "link": "https://japan.cnet.com/article/35255854/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T09:20:00.000Z",
+   "excerpt": "Instagramは12月2日、本物の写真や動画、録音と見分けにくいAI生成の投稿を、AIラベルがなければ「おすすめ」の対象から外す変更を順次始めたと発表した。これまで開示を求めてきたリアルなAI生成の動画や音声に加え、実際の写真と見間違えるようなAI生成画像も対象になる。"
+  },
+  {
+   "title": "AI電子透かし元年！？ 音声から見る電子透かし with AudioSeal",
+   "link": "https://zenn.dev/port_inc/articles/ai-watermark-audioseal",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T09:03:22.000Z",
+   "excerpt": "この記事は、ポート株式会社 サービス開発部 Advent Calendar 2026 の5日目の記事です。 2026年、生成AIまわりでそこそこインパクトのあったニュースの一つが、Anthropic と OpenAI が、AIの書いた文章に電子透かしを入れ始めたことです。 Anthropic は2026年8月に、今後リリースする Claude のモデルではテキスト出力に統計的な電子透かしが入ると発表しました。それより前のモデルにも順次対応していくとしています OpenAI も2026年10月に、テキスト電子透かし「textGrain」を発表しました。EU のユーザー向けの ChatGPT..."
+  },
+  {
+   "title": "Elon Musk が語った、家事ロボの時期とデータセンターの現場（#48 要点解説）",
+   "link": "https://zenn.dev/talks_tldr_jp/articles/tldr48-musk-summary",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T09:00:10.000Z",
+   "excerpt": "この記事は、iConnections の TomorrowX Summit（2026-11-19 公開）で Elon Musk が語った内容を、紹介と論評を目的に要点抽出したものです。翻訳の全文ではなく、筆者の見解を含みます。網羅的な要約ではなく、元動画の代わりにはなりません。元動画: Musk が中国からリモートで出演し、Gavin Baker と Antonio Gracias の質問に答えた 55 分の登壇です。この記事では、ショート動画用に選んだ 10 本の範囲を 4 つのテーマにまとめます。宇宙、医療（Neuralink）、政治に関わる話題は扱いません。 聞き手が「ゴミ出しと皿..."
+  },
+  {
+   "title": "AirTrunk、日本に約3兆円を投資--AI需要拡大でデータセンター容量900MW増強へ",
+   "link": "https://japan.zdnet.com/article/35255865/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T08:52:00.000Z",
+   "excerpt": "AirTrunkは、日本国内における新たなデータセンター開発に約3兆円を投資する計画を発表した。"
+  },
+  {
+   "title": "生成AIを職場に定着させる最初の1か月は、作業を1つに絞って4週で回す",
+   "link": "https://zenn.dev/takahkok0812/articles/650efa619e988b",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T08:43:17.000Z",
+   "excerpt": "生成AIが社内で使われない原因は、ツールではなく「何に使うか」が決まっていないことが多いです。 最初の1か月は、AIに任せる作業を1つに絞ります。 4週間を「選ぶ → 作る → 使ってもらう → 直して残す」に分けると、月末に「使われている作業」が1つ残ります。 前回の記事では、契約しても使われないときは最初の1つの作業を決めるところから始める、という話を書きました。今回は、その1つを決めたあと、1か月でどう定着させるかを週ごとに書きます。 「議事録もメールも資料作りも全部AIで」と広げると、どれも中途半端になります。指示文の調整、結果の確かめ方、使う人への説明は、作業ごとに必要だからで..."
+  },
+  {
+   "title": "NVIDIA RTX Spark搭載のミニPCがMSIから登場",
+   "link": "https://pc.watch.impress.co.jp/docs/news/2162041.html",
+   "feedName": "PC Watch",
+   "lang": "ja",
+   "date": "2026-12-04T07:47:21.000Z",
+   "excerpt": "MSIは、NVIDIA RTX Sparkを搭載したミニPC「EdgeMesa N AI+ X-017JP」、「EdgeMesa N AI+ X-018JP」を12月11日に発売する。価格はオープンプライス。"
+  },
+  {
+   "title": "「プロダクトマネージャー Advent Calendar 2026」開幕、AI時代のチーム開発や役割変化など実務の知見を日替わり公開",
+   "link": "https://codezine.jp/article/detail/30599",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-04T07:15:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T07:00:00.000Z",
+   "excerpt": "横河電機は生産スケジューラ「FLEXSCHE」を手掛けるフレクシェを買収し、子会社化した。20年以上の協業を基盤に、グローバル提供体制の整備やERP／MESとの連携強化、AI活用による製品競争力向上を進める。"
+  },
+  {
+   "title": "「AIの利用を強要された」と主張し保護者グループがGoogleを提訴、学校でのGeminiの使用禁止を求める",
+   "link": "https://gigazine.net/news/20261204-google-parents-lawsuit/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T06:55:00.000Z",
+   "excerpt": "テキサス州の保護者グループが、Googleが有害なAIを生徒に強制的に使わせていると主張して、Googleに対し集団訴訟を起こしました。 続きを読む..."
+  },
+  {
+   "title": "音声モデル「Gemini 4 Live」登場。音声出力も翻訳も待ち時間が短縮",
+   "link": "https://pc.watch.impress.co.jp/docs/news/2162008.html",
+   "feedName": "PC Watch",
+   "lang": "ja",
+   "date": "2026-12-04T06:54:06.000Z",
+   "excerpt": "Googleは、従来モデルからレイテンシを低減したリアルタイム音声モデル「Gemini 4 Live」およびリアルタイム音声翻訳モデル「Gemini 4 Live Translate」を発表した。前者はAntigravityおよびGeminiアプリで利用可能となっているほか、Google検索に順次展開中。後者はGoogle翻訳およびGoogle Meet(対象のGoogle AIサブスクリプション加入者向け)に順次展開されている。そのほか、Google AI Studioでも利用できる。"
+  },
+  {
+   "title": "The Linux Foundation Japan、AIがセキュリティに与える影響の2026年調査レポート日本語版を公開",
+   "link": "https://codezine.jp/article/detail/30595",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-04T06:45:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "AIの性能や利用料金を比較して最適なモデルを自動選択するオープンソースのAIルーティングシステム「Tokedex」が登場",
+   "link": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T06:30:00.000Z",
+   "excerpt": "AIモデルの性能評価を行う独立機関のArtificial Analysisが、複数のAIモデルを用途に応じて使い分けるためのオープンソースのAIルーティングシステム「Tokedex」を発表しました。TokedexではArtificial Analysisが蓄積してきたAIモデルの性能や応答速度、利用料金などのデータを基に、条件に合ったAIモデルを自動で選択することができます。 続きを読む..."
+  },
+  {
+   "title": "Meta、スマホ風AI端末も視野に 「Muse」軸にスマートウォッチ再検討",
+   "link": "https://japan.cnet.com/article/35255849/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T06:30:00.000Z",
+   "excerpt": "Metaの最高技術責任者（CTO）が、スマートフォンに似た携帯端末を開発する可能性に言及した。AIエージェント「Muse」を軸に、発売を見送っていたスマートウォッチなどの開発計画も見直しているという。"
+  },
+  {
+   "title": "いすゞ自動車グループ、AI駆動型開発運用基盤を整備--AIエージェントを活用",
+   "link": "https://japan.zdnet.com/article/35255851/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T06:30:00.000Z",
+   "excerpt": "いすゞ自動車を中核とする企業グループのIT領域を担う、いすゞシステムサービスは、自律型AIソフトウェアエンジニア「Devin」を中核とするAI駆動型開発・運用基盤を整備し、AIエージェントの活用を推進している。"
+  },
+  {
+   "title": "メルカリ、AIサービスをゼロから検証する場「mercari0」始動。会話型検索「Q」とトレカ査定「T」を提供開始",
+   "link": "https://codezine.jp/article/detail/30594",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-04T06:30:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "情シス向け AI導入チェックリスト：最低限押さえておきたい5つのポイント",
+   "link": "https://zenn.dev/orcado_tsubasa/articles/ai-adoption-checklist-for-it-admin",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T06:26:30.000Z",
+   "excerpt": "ChatGPT や Microsoft 365 Copilot を、すでに一部の社員が使い始めている会社は少なくありません。一方で、「会社の情報を入れてよいか判断できない」ために、全社への展開が止まったままという話をよく聞きます。 この記事では、そうした会社で情報システムの担当者が最初に決めることを 5 つに絞り、決めることと確かめることを具体的に挙げました。根拠には、個人情報保護委員会、総務省と経済産業省、情報処理推進機構（IPA）が公開している資料を使っています。 読み終えると、最初の 1 か月で何を決め、何を確かめればよいかが分かるようにしています。対象は中小企業の情報システムの担..."
+  },
+  {
+   "title": "100万トークン対応の軽量マルチモーダルMoEモデルQwen4-35B-A3Bがリリース",
+   "link": "https://gihyo.jp/article/2026/12/qwen4-35b-a3b?utm_source=feed",
+   "feedName": "gihyo.jp",
+   "lang": "ja",
+   "date": "2026-12-04T06:18:00.000Z",
+   "excerpt": "Alibaba Qwenは2026年12月3日、総パラメータ数35B、アクティブパラメータ数3BのマルチモーダルMoEモデルQwen4-35B-A3Bを発表、Apache 2.0ライセンスのもとオープンウェイト版を公開した。"
+  },
+  {
+   "title": "2027年は「AI訴訟でCEO退任」も Forresterが警告する3つのリスク",
+   "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T06:00:00.000Z",
+   "excerpt": "米Forresterが2027年のセキュリティとリスクに関する予測を発表した。AIに重要な判断を任せた企業が過失を問われる訴訟で、CEOの退任や取締役会の刷新に発展するおそれがあるという。残る2つの予測では、攻撃者がいなくても起きる大規模な障害に、多くの組織が備えられていないと指摘している。"
+  },
+  {
+   "title": "EUのAI開発プロジェクト「OpenEuroLLM」が初のオープンモデル「Prelude 9B」を発表",
+   "link": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T05:53:00.000Z",
+   "excerpt": "EUのデジタル・ヨーロッパ計画の支援を受けて2025年に発足した、全公用語および社会・経済的に重要な言語に対応した完全オープンソースの基盤大規模言語モデル(LLM)群を開発するヨーロッパの官民共同プロジェクトが「OpenEuroLLM」です。そんなOpenEuroLLMが、初のオープンモデルとなる「Prelude 9B」を発表しました。 続きを読む..."
+  },
+  {
+   "title": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
+   "link": "https://gigazine.net/news/20261204-ai-play-slay-the-spire/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T05:40:00.000Z",
+   "excerpt": "ローグライクカードゲーム「Slay the Spire」を攻略するAI「Amber Eye」が個人開発者によって開発されました。開発者は自宅のPCで約1カ月にわたってAIに1380万回ものゲームをプレイさせた結果、最高難度で隠しボスまで撃破する勝率が90％に達したと報告しています。 続きを読む..."
+  },
+  {
+   "title": "OpenAIがAIの安全性測定方法を解説",
+   "link": "https://gigazine.net/news/20261204-measure-alignment/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T05:30:00.000Z",
+   "excerpt": "AIの振る舞いや目標を、人間の意図や安全性に沿うように調整することを「アライメント」と呼びます。このアライメントについて、OpenAIが社内で実施しているアライメントの効果の測定方法を解説しています。 続きを読む..."
+  },
+  {
+   "title": "東大との次世代AIインフラ連携は全産業に波及--シスコ幹部が重視する「同時並行」の戦略",
+   "link": "https://japan.zdnet.com/article/35255840/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T05:21:00.000Z",
+   "excerpt": "シスコシステムズは、持続可能で強固なAIインフラの実現および次世代技術人材の育成に向け、東京大学グリーントランスフォーメーション（GX）戦略推進センターと連携協定を締結した。Cisco Systemsのグローバルイノベーションオフィサーであるガイ・ディードリック氏に話を聞いた。"
+  },
+  {
+   "title": "業務AI「AWS Quick」にオフィスソフト機能追加、AIとの共同編集軸にMS対抗",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12213/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-04T05:20:00.000Z",
+   "excerpt": "米アマゾン・ウェブ・サービス（AWS）は、業務向けAIサービス「AWS Quick」にオフィスソフト機能を追加する。各ツール上でユーザー企業の複数の従業員やAIエージェントが同じファイルを共同編集する機能を訴求し、オフィスソフト市場で米マイクロソフトに挑む。"
+  },
+  {
+   "title": "Dataiku、AlteryxやSASの環境を移行する「Migrate＋」をリリース",
+   "link": "https://japan.zdnet.com/article/35255846/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T05:17:00.000Z",
+   "excerpt": "Dataikuは、AlteryxとSASの分析やワークフローをAIエージェント基盤「Dataiku Cobuild」に移行するためのサービスを開始した。"
+  },
+  {
+   "title": "AI時代にテスト設計を学び直す #4 AIが書いたテストを、何で・どう評価するか",
+   "link": "https://zenn.dev/a_maru/articles/906be301fda1e5",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T05:14:55.000Z",
+   "excerpt": "「AI時代にテスト設計を学び直す」シリーズの最終回です。これまでの3回は、次のとおりです。 #1：AI時代にテスト設計を学び直す #1 テスト0本の自作アプリで、あるべきテストピラミッドを描く #2：AI時代にテスト設計を学び直す #2 AIが書いたテストは、観点をどこまで拾えるか #3：AI時代にテスト設計を学び直す #3 頼み方を工夫したら、AIは観点をどこまで拾えるようになるか #2 では、AIが書いたテストは236件で、ほぼすべてが通ったにもかかわらず、17観点のうち完全に拾えたのは2つだけでした。この結果から、件数と成功率だけでは、AIの出力の評価にならないといえます。 最終回..."
+  },
+  {
+   "title": "AWSとOpenAIが協力してFDEを展開へ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T05:08:28.000Z",
+   "excerpt": "米Amazon Web Services（AWS）は、米ラスベガスで11月30日から年次イベント「AWS re:Invent 2026」を開催中です。"
+  },
+  {
+   "title": "画像生成AI「FLUX 3.1 Image」が登場、低価格＆高速でGoogleのNano Banana 2.1を超える性能",
+   "link": "https://gigazine.net/news/20261204-flux-3-1-image/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T05:05:00.000Z",
+   "excerpt": "AI開発企業のBlack Forest Labsが画像生成AI「FLUX 3.1 Image」を現地時間の2026年12月3日にリリースしました。 続きを読む..."
+  },
+  {
+   "title": "15BでQwen3.6-35B-A3Bより強い!? MiniCPM5-15B-A2.5B無償公開",
+   "link": "https://pc.watch.impress.co.jp/docs/news/2161978.html",
+   "feedName": "PC Watch",
+   "lang": "ja",
+   "date": "2026-12-04T04:56:01.000Z",
+   "excerpt": "総パラメータ数が半分以下ながら、「Qwen3.6-35B-A3B」をおおむね上回るとするLLMが登場した。OpenBMBは12月3日(中国時間)、スマートフォンやPC上のエージェント向けモデル「MiniCPM5-15B-A2.5B」をオープンウェイト(モデルの重み)として公開した。Hugging FaceおよびModelScopeからダウンロードでき、ライセンスはApache 2.0で、商用利用も可能。"
+  },
+  {
+   "title": "始動した「約3兆円」の新データセンター計画 “政府戦略”に基づき展開、建設地は？",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T04:30:00.000Z",
+   "excerpt": "データセンター事業者のAirTrunkが、日本国内に約3兆円を投じてデータセンターを新設することが分かった。政府の戦略に基づき、複数エリアに建設する。"
+  },
+  {
+   "title": "Meta、ラベルのないAIコンテンツをおすすめ非表示に",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161981.html",
+   "feedName": "Impress Watch",
+   "lang": "ja",
+   "date": "2026-12-04T04:16:52.000Z",
+   "excerpt": "Metaは2日(米国時間)、InstagramとFacebookにおいて、AI生成であることを示すラベルが付いていないリアルなAI生成コンテンツを、おすすめ表示の対象外とする取り組みを開始した。場合により、こうしたコンテンツを投稿するユーザーのプロフィールも対象外とする。"
+  },
+  {
+   "title": "AIに何を任せ、人は何を育てるか 朝日地球会議で3人が語った仕事・教育・報道の未来",
+   "link": "https://japan.cnet.com/article/35255814/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T04:10:00.000Z",
+   "excerpt": "法務や経理をAIに任せる一人会社、子どもや新人記者が自分で考える力、新聞社と読者の関係。朝日地球会議2026で川邊健太郎氏、平野未来氏、角田克氏が、それぞれの現場からAI時代の幸せを考えた。"
+  },
+  {
+   "title": "AI開発ルールを突き詰めていたら、MDDになっていた話 ― 再現性100%のコード生成",
+   "link": "https://zenn.dev/takapi1234/articles/047a97ee95e0ee",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-04T04:07:45.000Z",
+   "excerpt": "AIで実装を進めていくと、「AIをより詳細にハーネスしたい。」という考えになっていきます。 その結果、コーディング規約や確認ルールなどが次々と増えていき、気づいてみると、 「わずか数百行のコードを実装するだけでも半日かかる。」 といった状態に陥ってしまうことがあります。 AIを使って開発を効率化するはずが、逆にルールによって開発効率が落ちてしまう。 これでは、AIの力が発揮できず、本末転倒です。 何でそうなるのかと考えた時に、 「テキストでの命令には限界がある。」 ということになると思います。 基本設計くらいまでなら、それほど問題はないと思います。 しかし、実装はほぼデジタルな作業なので..."
+  },
+  {
+   "title": "Notion、文字起こしと要約を行うAIメモ作成機能「Notion Notetaker」を発表",
+   "link": "https://codezine.jp/article/detail/30577",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-04T04:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "Googleが医療特化型AI「MedGemma 2」を公開、電子カルテの参照や医学的な計算が可能でスマートフォンでもオフライン動作可能",
+   "link": "https://gigazine.net/news/20261204-google-deepmind-medgemma-2/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T03:55:00.000Z",
+   "excerpt": "Googleが2026年12月3日に、医療分野に特化したオープンモデル「MedGemma 2」を公開しました。MedGemma 2は医療に関する質問への回答や医療画像の分析に加え、電子カルテからの患者情報の取得や診療ガイドラインに基づく計算など、外部ツールを活用した複雑な処理に対応しています。また、スマートフォンやタブレットで完全にオフラインで動作する軽量モデルも用意されています。 続きを読む..."
+  },
+  {
+   "title": "富士通、LLMを最大10倍高速化する新技術--業務利用で実証へ",
+   "link": "https://japan.zdnet.com/article/35255838/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T03:55:00.000Z",
+   "excerpt": "富士通は、AIアーキテクチャーのFujitsu Kozuchi PHOTON」とモデル変換技術で「Transformer」のLLMの10倍高速化に成功にしたと発表した。業務利用でのPoCを行う。"
+  },
+  {
+   "title": "富士通が「フルスクラッチ国産モデル」を開発 性能は「Gemma 4 26B A4Bと同等以上」",
+   "link": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T03:49:26.000Z",
+   "excerpt": "富士通は、自社でフルスクラッチから学習した国産LLM「Fujitsu Kozuchi PHOTON 35B A3B」を発表した。"
+  },
+  {
+   "title": "非公式の「GTA6」PC移植版を開発中の人物がClaudeの脆弱性を悪用した疑いで逮捕される",
+   "link": "https://gigazine.net/news/20261204-gta6-unofficial-developer-arrested/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T03:20:00.000Z",
+   "excerpt": "PlayStation 5(PS5)およびXBOX Series X|S向けに発売された「グランド・セフト・オートVI(GTA6)」をPC版へ移植する試みが非公式で行われています。この試みに携わっていた人物の1人が、移植作業ではなくAIの不正利用を理由に法的措置に直面したと報じられました。 続きを読む..."
+  },
+  {
+   "title": "Meta、AIエージェント専用の小型端末「Muse Charm」 299ドル",
+   "link": "https://www.watch.impress.co.jp/docs/news/2161917.html",
+   "feedName": "Impress Watch",
+   "lang": "ja",
+   "date": "2026-12-04T03:15:41.000Z",
+   "excerpt": "Metaは、パーソナルAIエージェント「Muse」専用の小型デバイス「Muse Charm」を米国で発売した。価格は299ドル(約4.8万円)。MuseのWebサイトで先行販売しており、3日(米国時間)からは直営店舗「Meta Lab」でも販売する。対象は18歳以上で、初回生産分は数量限定。"
+  },
+  {
+   "title": "ITシステムの「暗号破り」、AIで早まる恐れ 米政府とIT大手が勧告 仮想通貨は暴落",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003719/",
+   "feedName": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-04T03:15:30.000Z",
+   "excerpt": "人工知能（AI）が悪用される懸念を背景に、米政府と米IT大手がそれぞれ、官民のサイバーセキュリティ強化を前倒しで進めるよう促す「勧告」を出した。"
+  },
+  {
+   "title": "AI搭載おもちゃが子どもにナイフや性について教える事件を受けAmazonが安全規則を強化",
+   "link": "https://gigazine.net/news/20261204-amazon-tightens-safety-rules-ai-toys/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T03:10:00.000Z",
+   "excerpt": "AmazonがAIを搭載したおもちゃに対して、追加の安全性およびプライバシー要件を求めるようになったことが明らかになりました。これはAI搭載おもちゃが子どもにナイフなどの危険物の所在を教えたり、性に関する露骨な話題を取り扱ったりしたことが問題視されていることが原因です。 続きを読む..."
+  },
+  {
+   "title": "日本語で人間っぽく会話できるAI「Haru-122B-A10B-Preview」が登場＆実際に話せるデモサイトも公開される",
+   "link": "https://gigazine.net/news/20261204-haru-122b-a10b-preview/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T02:53:00.000Z",
+   "excerpt": "日本に拠点を置くAI開発企業のhigurashiが音声会話AI「Haru-122B-A10B-Preview」を公開しました。 続きを読む..."
+  },
+  {
+   "title": "総パラメーター数2兆7400億の巨大AIモデル「MiniMax-M4」が登場、中国製AIチップでNVIDIA製チップを使う競合AIの3倍の処理量を達成",
+   "link": "https://gigazine.net/news/20261204-minimax-m4/",
+   "feedName": "GIGAZINE",
+   "lang": "ja",
+   "date": "2026-12-04T02:50:00.000Z",
+   "excerpt": "中国の上海に拠点を置くAI開発企業のMiniMaxが2026年12月4日に新型AIモデル「MiniMax-M4」を発表しました。MiniMax-M4は総パラメーター数が2兆7400億に達する巨大なAIモデルで、プログラミングやAIエージェントとしての性能を高めつつ、高価なメモリへの依存を減らすための新たな仕組みが導入されています。 続きを読む..."
+  },
+  {
+   "title": "「富岳」不正アクセス、ソフトウェア脆弱性でなく「設定の組み合わせ」突かれる 「AIを活用した最先端の対策」後に再開へ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003715/",
+   "feedName": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-04T02:38:47.000Z",
+   "excerpt": "富岳の運用は11月14日から停止中。「AIを活用した最先端のセキュリティ対策」などを講じた上で、再開を判断するとしている。"
+  },
+  {
+   "title": "OpenAIやAnthropicなど8社、耐量子暗号への早期移行を促す米政府の指針を支持 ——Cloudflareは移行完了目標を2029年から2027年末に前倒し",
+   "link": "https://gihyo.jp/article/2026/12/post-quantum-cryptography-joint-statement?utm_source=feed",
+   "feedName": "gihyo.jp",
+   "lang": "ja",
+   "date": "2026-12-04T02:07:08.000Z",
+   "excerpt": "OpenAIやAnthropicなど8社は2026年12月2日、耐量子暗号（PQC）への早期移行を促す米政府の指針を強く支持する共同声明を発表した。耐量子暗号は、将来の量子コンピューターによる攻撃に備えた暗号技術で、現在のコンピューターでも利用できる。"
+  },
+  {
+   "title": "熟練者の知見とAIで検図効率化へ、神奈川機器工業が専用アプリ導入",
+   "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news014.html",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T02:00:00.000Z",
+   "excerpt": "アクセラテクノロジは、神奈川機器工業における検図業務専用のAIアプリの導入事例を発表した。過去の承認済み図面や仕様書、熟練者の判断ノウハウを活用し、マルチモーダル生成AIによる図面の照合を通じて、検図業務の効率化と設計品質の向上を目指す。"
+  },
+  {
+   "title": "単価は下がるのに総コストは増える──RevCommが見る、AI導入企業の評価軸が「利用量」から「費用対効果」へ変わる理由",
+   "link": "https://codezine.jp/article/detail/30581",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-04T02:00:00.000Z",
+   "excerpt": "AIの利用単価は下がり続けているのに、企業が負担するAIの総コストは増えている。会話解析AI「MiiTel」を提供するRevComm（レブコム）は12月3日、メディア向けのAI勉強会を開き、取締役CAIOの橋本泰一氏が2026年のAIトレンドと2027年の予測を解説した。各種の調査から見えてきたのは、企業がAIを「どれだけ使ったか」ではなく「何が改善し、いくらかかったか」で評価し始めているという変化だ。AIを組み込んだプロダクトを企業に提供する側にとって、顧客のこの変化は何を意味するのか。勉強会の内容から整理する。"
+  },
+  {
+   "title": "OpenAI、AIのアライメントを測る3つの手法を解説 AIがテストを見抜く問題も",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003714/",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T01:47:40.000Z",
+   "excerpt": "OpenAIは、AIモデルのアライメント評価手法を解説するブログを公開した。既知リスクの定型テスト、学習・運用時の行動監視、AIエージェントによる敵対的監査の3手法を組み合わせているという。高性能化に伴いAIがテストを見抜く割合が高まっており、評価手法の改善に注力する方針だ。"
+  },
+  {
+   "title": "自社データセンターでClaudeやChatGPTを運用可能に 「AWS AI Factories」がサービス拡充へ",
+   "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003713/",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-04T01:41:06.000Z",
+   "excerpt": "米Amazon Web Servicesは、顧客のデータセンターにAI基盤を構築する「AWS AI Factories」の新たなサービスとして、OpenAIとAnthropicが提供するAIモデルの対応を発表しました。"
+  },
+  {
+   "title": "AIコンテンツ検出ツール「GPTZero」、「LinkedIn」投稿の42％をAI生成と判定",
+   "link": "https://japan.zdnet.com/article/35255822/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T01:33:00.000Z",
+   "excerpt": "AI生成コンテンツ検出ツールの「GPTZero」がSNSのコンテンツを検証し、全投稿の18％をAI生成と判定した。とりわけ「LinkedIn」では全体の42％をAI生成コンテンツが占めていた。"
+  },
+  {
+   "title": "仏Mistral、自動車の衝突を数秒でシミュレーションする新AI「Crashtral」発表",
+   "link": "https://japan.cnet.com/article/35255824/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T01:23:00.000Z",
+   "excerpt": "仏AI企業Mistralは、自動車の衝突をシミュレーションするAI「Mistral Crash Dynamics（Crashtral）」を発表した。"
+  },
+  {
+   "title": "AWSがFDEの認定制度を新設、パートナー向け まずNTTデータなど22社",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03840/120400005/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-04T01:20:00.000Z",
+   "excerpt": "米Amazon Web Services（AWS）がパートナー企業向けにFDE（Forward Deployed Engineer）の認定プログラムを新設した。まずNTTデータなど22社を認定した。AWSは自社の技術に精通したFDEを増やし、AI（人工知能）関連の製品・サービスの提供拡大に向けた起爆剤にしたい考えだ。"
+  },
+  {
+   "title": "名工大とQNX、SDV・フィジカルAI時代の組み込み人材育成で連携--RTOS教育をカリキュラム化",
+   "link": "https://japan.zdnet.com/article/35255823/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-04T00:54:00.000Z",
+   "excerpt": "国立大学法人名古屋工業大学と、BlackBerry Limited傘下の事業部門であるQNXは、ソフトウェア定義車両（SDV）やフィジカルAI時代を見据えた組み込みソフトウェア人材の育成で連携すると発表した。"
   }
  ],
  "features": {
@@ -1874,9 +1469,9 @@
  },
  "publication": {
   "revision": 1,
-  "contentRevision": "8edaa44a9af54028ba80debf720924e9a665f0cfe348cab1d990620fdf2df9bf",
+  "contentRevision": "f63c0598ff1ff6e740db09b8ce5965de353d6081d1ef67363f834df17d84bf31",
   "textState": "ready",
-  "updatedAt": "2026-12-03T20:41:45.513Z",
+  "updatedAt": "2026-12-05T02:37:48.633Z",
   "audioByVoice": {}
  }
 }
