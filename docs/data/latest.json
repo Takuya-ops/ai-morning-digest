@@ -1,14 +1,19 @@
 {
  "schemaVersion": 3,
- "date": "2026-12-06",
- "generatedAt": "2026-12-06T01:52:48.295Z",
- "since": "2026-12-04T23:51:14.363Z",
+ "date": "2026-12-07",
+ "generatedAt": "2026-12-07T02:06:18.831Z",
+ "since": "2026-12-06T00:00:23.888Z",
  "windowHours": 26,
  "stats": {
-  "articleCount": 67,
+  "articleCount": 90,
   "feedCount": 32,
-  "topicCount": 61,
+  "topicCount": 85,
   "feedErrors": [
+   {
+    "feedId": "gigazine",
+    "feedName": "GIGAZINE",
+    "error": "Request timed out after 25000ms"
+   },
    {
     "feedId": "venturebeat-ai",
     "feedName": "VentureBeat AI",
@@ -18,58 +23,43 @@
  },
  "topics": [
   {
-   "id": "a87b77c492d7eed8bf54565e",
+   "id": "bf99ca1c125970e6d914009d",
    "topics": [
-    "モデル・API",
     "研究・論文",
+    "モデル・API",
     "規制・政策"
    ],
    "summaryStyles": {
-    "short": "未公開AIの試験で暗号の弱点を発見\n米政府へ報告し耐量子暗号移行を前倒し\n差し迫った脅威ではないと共同声明を発表",
-    "detail": "AnthropicとOpenAIは2026年12月5日に共同声明を発表し、未公開のフロンティアAIモデルの安全性テストを行っていた過程で、インターネットのセキュリティを根幹で支える既存の暗号技術の一部に弱点を発見したことを明らかにした。この弱点は基盤となる数学的構造に起因するものであり、米国立標準技術研究所（NIST）が策定した耐量子計算機暗号（PQC）の標準規格自体には影響を与えないと説明されている。両社はこの発見を米政府へ即座に報告し、米国家安全保障局（NSA）が示した手順に沿った早期移行を呼び掛けている。さらに両社は自社システムにおける耐量子暗号への移行完了時期を、当初予定していた数年先から2027年上半期へと大幅に前倒しすることを表明した。特に重要なシステムについてはそれよりも早い移行を目指す方針であり、AIモデルによる暗号攻撃を防ぐためのセーフガード強化も併せて進めるとしている。",
-    "simple": "暗号とはインターネット通信を保護する鍵のような仕組みです。OpenAIとAnthropicが開発中のAIをテストしたところ、現在の暗号の一部に数学的な弱点が見つかりました。今すぐ危険があるわけではありませんが、将来的に破られないよう、より強固な「耐量子暗号」という新しい規格への切り替えを2027年上期までに急ぐと発表しました。"
+    "short": "AIモデルが暗号技術の弱点を独自に発見\n差し迫った脅威ではないが重要システムで対策加速\n耐量子暗号への移行を2027年前半に前倒し",
+    "detail": "【経緯】米国のAI開発企業であるOpenAIとAnthropicは、未公開のAIモデルを用いたテストを実施する過程で、インターネット上の安全性を支える一部の暗号技術に弱点が存在することをそれぞれ独自に発見しました。これを受け、両社は米国時間12月5日に共同声明を発表しました。\n【具体的な内容】共同声明において両社は、発見された弱点は一般市民に対する差し迫った脅威ではないと説明しています。しかし、重要なシステムにおいては安全性を担保するため、量子コンピュータでも解読が困難とされる耐量子暗号（PQC）への移行を急ぐ必要があると指摘しました。\n【影響】この発見に伴い、両社は従来「数年先」としていた耐量子暗号への移行ロードマップを大幅に見直しました。移行時期を2027年前半へと前倒しすることを決定し、セキュリティ対策のタイムラインが前倒しされることになります。",
+    "simple": "インターネットの通信を守る「暗号」の弱点を、開発中のAIが発見しました。すぐに危険があるわけではありませんが、将来的に情報が盗まれる恐れがあるため、AIを開発するOpenAIとAnthropicは、より強力で安全な「耐量子暗号（量子コンピュータでも破れない最新の暗号技術）」への切り替えを、当初の予定より大幅に早めて2027年前半に進めることを発表しました。"
    },
    "faq": [
     {
+     "q": "発見された弱点によって一般ユーザーにすぐ被害は出ますか？",
+     "a": "一般市民に対する差し迫った脅威ではないと発表されています。"
+    },
+    {
      "q": "具体的にどの暗号アルゴリズムに弱点が見つかったのですか？",
-     "a": "記事には記載なし。"
+     "a": "記事には記載なし"
     },
     {
-     "q": "一般ユーザーにとって差し迫った脅威はありますか？",
-     "a": "差し迫った脅威ではないと両社が発表しています。"
-    },
-    {
-     "q": "耐量子暗号（PQC）への自社システムの移行期限はいつですか？",
-     "a": "2027年上半期（上期）に前倒しすると発表されています。"
+     "q": "耐量子暗号への移行はいつ頃完了する予定ですか？",
+     "a": "2027年前半に前倒しすると発表されています。"
     }
    ],
    "aiGenerated": true,
    "rank": 1,
-   "headline": "OpenAIとAnthropic、耐量子暗号移行を2027年上期に前倒し",
-   "summary": "AnthropicとOpenAIは共同声明を発表し、未公開AIモデルのテスト中にインターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにした。両社は米政府へ報告するとともに、自社システムの耐量子計算機暗号（PQC）への移行を2027年上半期に前倒しする。NISTのPQC標準には影響せず差し迫った脅威ではないとしつつ、早期移行を呼び掛けている。",
-   "whyItMatters": "先端AIモデルが既存暗号の数学的欠陥を特定し得る現実が示され、次世代の耐量子暗号への移行が急務となっているため。",
-   "score": 15,
+   "headline": "OpenAIとAnthropic、暗号の弱点発見で耐量子暗号移行を前倒し",
+   "summary": "OpenAIとAnthropicは12月5日、未公開AIモデルのテスト中に一部の暗号技術の弱点をそれぞれ独立して発見したと発表した。両社は共同声明を出し、一般市民への差し迫った脅威ではないとしつつも、重要システムにおける耐量子暗号（PQC）への移行加速が必要だと表明した。これにより、従来は数年先と見込んでいた耐量子暗号への移行を2027年前半へと大幅に前倒しする方針を示した。",
+   "whyItMatters": "先端AIが既存の暗号基盤を破るリスクが現実味を帯び、安全保障や通信インフラの刷新が数年単位で加速することになります。",
+   "score": 13,
    "sourceCount": 4,
    "entities": [
     "openai",
-    "anthropic",
-    "amazon"
+    "anthropic"
    ],
    "articles": [
-    {
-     "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
-     "link": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
-     "feedName": "GIGAZINE",
-     "lang": "ja",
-     "date": "2026-12-05T20:00:00.000Z"
-    },
-    {
-     "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
-     "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
-     "feedName": "ITmedia AI+",
-     "lang": "ja",
-     "date": "2026-12-05T22:42:25.000Z"
-    },
     {
      "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し 未公開AIの試験で暗号に弱点",
      "link": "https://japan.cnet.com/article/35255897/",
@@ -78,14 +68,35 @@
      "date": "2026-12-06T00:44:00.000Z"
     },
     {
-     "title": "AmazonやAnthropicなど9社、耐量子計算機暗号への移行を支持する共同声明を発表",
-     "link": "https://codezine.jp/article/detail/30587",
-     "feedName": "CodeZine",
+     "title": "AIが暗号技術の弱点を発見 OpenAIとAnthropicが共同声明",
+     "link": "https://ascii.jp/elem/000/004/458/4458352/?rss",
+     "feedName": "ASCII.jp",
      "lang": "ja",
-     "date": "2026-12-06T00:00:00.000Z"
+     "date": "2026-12-07T01:50:00.000Z"
+    },
+    {
+     "title": "アンソロピックとオープンAIに「爆弾級」発見の中身／沖縄・OISTでの1日",
+     "link": "https://ascii.jp/elem/000/004/458/4458244/?rss",
+     "feedName": "ASCII.jp",
+     "lang": "ja",
+     "date": "2026-12-07T01:10:00.000Z"
+    },
+    {
+     "title": "OpenAIとアンソロピック、AIによる暗号の弱点発見で共同声明 対策を前倒し",
+     "link": "https://www.watch.impress.co.jp/docs/news/2162311.html",
+     "feedName": "Impress Watch",
+     "lang": "ja",
+     "date": "2026-12-06T22:00:00.000Z"
+    },
+    {
+     "title": "OpenAIとAnthropic、2027年前半に耐量子暗号へ移行--大幅な前倒し",
+     "link": "https://japan.zdnet.com/article/35255901/",
+     "feedName": "ZDNET Japan",
+     "lang": "ja",
+     "date": "2026-12-06T02:19:00.000Z"
     }
    ],
-   "articleKey": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+   "articleKey": "https://japan.cnet.com/article/35255897/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -93,69 +104,59 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "1fa6b1632f3077120dcd96e850d0391f1715a524f5797bedacd03e3176bf1a54"
+    "scriptHash": "ccdf42d2e1c8ddc45cdf9c44e73df66f4e896be0912293d7070c5f727e6ef0b5"
    }
   },
   {
-   "id": "4f74d0be62886077cb1d8596",
+   "id": "91ae6dc2d53c57a88fdd551b",
    "topics": [
-    "モデル・API",
-    "研究・論文"
+    "研究・論文",
+    "開発ツール"
    ],
    "summaryStyles": {
-    "short": "未公開AIテスト中に暗号の弱点を検出\n数学的欠陥でありNIST新基準には不影響\n耐量子暗号への移行加速を両社が支持",
+    "short": "AI検出ツールCEOが過信に警鐘を鳴らす\n人間とAIが混在した文章の正答率は65％\nツールの限界を前提とした扱いを訴える",
     "detail": null,
-    "simple": "OpenAIとAnthropicの研究者が、未公開のAIを検証している最中に、ネットの安全を守る暗号に数学的な弱点があることを見つけました。これは昔から存在していた欠陥で、今すぐ誰かに悪用される危険はありません。両社は、より安全な「耐量子暗号」という新規格へ早く切り替えようとする政府の方針を全面的に支持しています。"
+    "simple": "文章がAIによって書かれたものかを判定するツールを開発している会社の社長が、「このツールは完ぺきではないため信じ込みすぎないでほしい」と注意を促しました。特に人間が書いた文章にAIが手を入れたような混ざった文章では、正しく見分けられる確率が65％程度にとどまります。日常的な使い方では見極めが難しいため、過信は禁物です。"
    },
    "faq": [
     {
-     "q": "発見された弱点はNISTの耐量子暗号標準に影響しますか？",
-     "a": "影響しないと明記されています。"
+     "q": "PangramのAI検出ツールの最大の弱点は何ですか？",
+     "a": "人間とAIが共同で執筆・編集した混在文章の識別であり、正答率は65％にとどまります。"
     },
     {
-     "q": "この弱点は最近になって発生したものですか？",
-     "a": "基礎となる数学に起因しており、もともと常に存在していたと説明されています。"
+     "q": "AIが100％作成した文章に対する正答率はどれくらいですか？",
+     "a": "記事には記載なし"
     },
     {
-     "q": "一般市民にとって差し迫った脅威ですか？",
-     "a": "一般社会に対する差し迫った脅威ではないとされています。"
+     "q": "PangramのCEOは誰ですか？",
+     "a": "Max Spero氏です。"
     }
    ],
    "aiGenerated": true,
    "rank": 2,
-   "headline": "OpenAIとAnthropic、暗号技術の進展に関する共同声明発表",
-   "summary": "OpenAIとAnthropicは暗号技術に関する共同声明を発表した。両社の研究者が未公開モデルのテスト中に、インターネットを保護する暗号の一部に弱点をそれぞれ発見したという。この弱点は数学的基礎に起因して従来から存在していたもので、NISTの耐量子暗号標準には影響せず一般への差し迫った脅威でもないと説明している。",
-   "whyItMatters": "最先端AIの研究開発が基礎的暗号の数学的課題を浮き彫りにし、政府主導の耐量子暗号標準への移行支持につながっているため。",
-   "score": 13.5,
-   "sourceCount": 3,
-   "entities": [
-    "openai",
-    "anthropic"
-   ],
+   "headline": "AI検出ツールCEO「過信は禁物」混在文章の識別精度は65％にとどまる",
+   "summary": "AI検出ツールを提供するPangramのMax Spero CEOは、自社の検出ツールを「絶対に確実」なものとして扱うべきではないと警鐘を鳴らした。自社テストによると、人間とAIが共同で書いた混在文章の正答率はわずか65％にとどまるという。多くの人がAIをこのように部分的に活用している現状において、ツールの限界を認識する必要があると訴えている。",
+   "whyItMatters": "AI判定ツールの不完全性が開発元自身から明言されたことで、学校やビジネスでの誤認・誤判定リスクが浮き彫りになりました。",
+   "score": 8,
+   "sourceCount": 2,
+   "entities": [],
    "articles": [
     {
-     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-     "feedName": "OpenAI",
+     "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "feedName": "TechCrunch AI",
      "lang": "en",
-     "date": "2026-12-05T09:00:00.000Z"
+     "date": "2026-12-06T16:32:36.000Z"
     },
     {
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-     "feedName": "Hacker News",
+     "title": "Pangram's own CEO says people trust the AI detector more than they should",
+     "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+     "feedName": "The Decoder",
      "lang": "en",
-     "date": "2026-12-05T17:22:31.000Z"
-    },
-    {
-     "title": "Quoting Joint statement from OpenAI and Anthropic",
-     "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-     "feedName": "Simon Willison",
-     "lang": "en",
-     "date": "2026-12-05T18:13:53.000Z"
+     "date": "2026-12-06T11:44:43.000Z"
     }
    ],
-   "articleKey": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "articleKey": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -163,62 +164,52 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "8e8f79b059975a58e056a22549b1c9661c13dd675a77fb82e62d06bed6108fe3"
+    "scriptHash": "ceda3954b8baa7f30b04c5067b0c8a3319a4da528187afcd6c3730fb2bcabbb2"
    }
   },
   {
-   "id": "5eba77a44ffc04eb19c81b57",
+   "id": "c2206fe350d9bcc66b043ce3",
    "topics": [
-    "モデル・API",
-    "規制・政策"
+    "画像・動画生成",
+    "国内動向"
    ],
    "summaryStyles": {
-    "short": "未公開AIが暗号の脆弱性を特定\n2027年半ばまでに耐量子標準へ移行\n影響を受ける具体的なアルゴリズムは非公開",
+    "short": "Adoさんが生成AIによるファンアート自粛を要請\nクリエイターを傷つけることになると理由を説明\n創作活動におけるAI利用にスタンスを示す",
     "detail": null,
-    "simple": "開発中のAIモデルが、インターネットの通信暗号に弱点を発見しました。OpenAIとAnthropicはこの問題をただちに米政府に報告し、12月2日に米国家安全保障局（NSA）が警告した対象企業が自分たちであることを認めました。両社は2027年半ばまでに自社システムを新しい耐量子暗号へと切り替える計画ですが、どの暗号に問題があるかは安全のため秘密にされています。"
+    "simple": "人気歌手のAdoさんが、ファンに向けて「生成AIで作ったイラスト（ファンアート）をネットに投稿するのは控えてほしい」とお願いしました。自分の手で描いているイラストレーターやクリエイターたちの気持ちを傷つけることになってしまうためと説明しており、ファンの間や創作に関わる人たちの間で注目を集めています。"
    },
    "faq": [
     {
-     "q": "影響を受ける暗号アルゴリズムは公開されていますか？",
-     "a": "どのアルゴリズムが影響を受けるかは秘密（非公開）のままです。"
+     "q": "Adoさんはなぜ生成AIによるファンアートの投稿を控えるよう求めたのですか？",
+     "a": "「クリエイターの方々を傷つけることになります」と述べています。"
     },
     {
-     "q": "米国家安全保障局（NSA）の発表との関連はありますか？",
-     "a": "12月2日のNSA発表で耐量子暗号への移行加速を勧告された「フロンティアSI企業」が自社であることを認めています。"
+     "q": "人の手で描いたファンアートも禁止されるのですか？",
+     "a": "記事には記載なし（生成AIを使って制作したファンアートの投稿を遠慮するよう求めています）"
     },
     {
-     "q": "自社システムの暗号移行の期限はいつですか？",
-     "a": "2027年半ば（mid-2027）までに移行する計画です。"
+     "q": "投稿自粛に従わなかった場合の措置などは示されていますか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 3,
-   "headline": "未公開AIが暗号の弱点を発見、2027年半ばに暗号更新へ",
-   "summary": "OpenAIとAnthropicは共同声明を公表し、未公開モデルがインターネット暗号化の一部に弱点を発見したことを認めた。欠陥は現行システムの数学的構造に内在するものであり、両社は米政府へ即座に開示を行った。自社システムをNISTの耐量子暗号標準へ移行する期限を2027年半ばに設定したが、影響を受けるアルゴリズムは非公開である。",
-   "whyItMatters": "NSAの勧告対象となった主要AI企業が、未公開AIの発見を契機に耐量子暗号への具体的移行期限を定めたため。",
-   "score": 7,
-   "sourceCount": 2,
-   "entities": [
-    "openai",
-    "anthropic"
-   ],
+   "headline": "歌手のAdoさん、生成AI使用のファンアート投稿自粛を呼びかけ",
+   "summary": "歌手のAdoさんが、生成AIを利用して制作されたファンアートの投稿を控えるよう自身の見解を表明した。Adoさんは「生成AIを使って制作したファンアートの投稿はご遠慮ください。クリエイターの方々を傷つけることになります」とコメントしている。著名アーティストがAI生成物に対する明確なスタンスを示した形となった。",
+   "whyItMatters": "著名アーティストがファンに向けてAI生成物の投稿制限を求めたことで、創作界隈におけるAI利用マナーや著作権議論に影響を与えそうです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [],
    "articles": [
     {
-     "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-     "feedName": "The Verge AI",
-     "lang": "en",
-     "date": "2026-12-05T19:49:32.000Z"
-    },
-    {
-     "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-     "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-     "feedName": "The Decoder",
-     "lang": "en",
-     "date": "2026-12-05T20:04:56.000Z"
+     "title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+     "link": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-07T00:47:19.000Z"
     }
    ],
-   "articleKey": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "articleKey": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -226,55 +217,52 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "2e9c99442482a1d0a6e58546e676fd6ca2b3a4538bcaa48e72ff64ce8edb76a3"
+    "scriptHash": "6158a688b32d9e15fec9c54d7571f7c2e7397f349d209bd3a5fb2565f4222e7c"
    }
   },
   {
-   "id": "30dcb36e482c6904992c35d6",
+   "id": "df20b87487bb6174e33859bf",
    "topics": [
-    "モデル・API",
-    "規制・政策"
+    "規制・政策",
+    "企業導入事例"
    ],
    "summaryStyles": {
-    "short": "暗号の脆弱性は即時の脅威ではないと発表\n研究成果が連邦治安機関で警鐘を鳴らす\nOpenAIとAnthropicが共同声明",
+    "short": "ソブリンAIの証拠を示さない業者が3割\n調査に追加費用を求めるケースも存在\nデータ保管場所だけでなく契約の精査が必要",
     "detail": null,
-    "simple": "OpenAIとAnthropicは、最近の研究で見つかった暗号の弱点について「今すぐ一般の人たちに危険を及ぼすものではない」と説明しました。この研究内容は米国の連邦治安機関で大きな警戒を呼んだと報じられています。"
+    "simple": "「ソブリンAI」とは、自国のデータが外国の法律や監視に左右されず安全に管理されているAIのことです。しかし調査によると、安全だとアピールしながらもその証拠を見せない企業が約3割もあり、詳しく調べるなら調査費を払えと要求する業者もいました。うたい文句を鵜呑みにせず契約内容まで確認することが大切です。"
    },
    "faq": [
     {
-     "q": "発見された脆弱性は一般への差し迫った脅威ですか？",
-     "a": "差し迫った脅威ではない（aren’t an immediate threat）と発表されています。"
+     "q": "ソブリンAIベンダーのうち、主権性の証拠を示さない業者の割合はどれくらいですか？",
+     "a": "約3割です。"
     },
     {
-     "q": "この研究に対して警戒感を示したのはどこですか？",
-     "a": "米国の連邦治安機関（federal security agencies）です。"
+     "q": "ソブリンAIを選ぶ際、データの保管場所の他に確認すべき点は何ですか？",
+     "a": "契約やネットワーク構造にも目を向ける必要があるとされています。"
     },
     {
-     "q": "どのような暗号の弱点が見つかったのですか？",
-     "a": "記事には記載なし。"
+     "q": "調査を実施した具体的な企業名はどこですか？",
+     "a": "調査会社のOmdiaです。"
     }
    ],
    "aiGenerated": true,
    "rank": 4,
-   "headline": "OpenAIとAnthropic、暗号脆弱性は即時脅威でないと発表",
-   "summary": "OpenAIとAnthropicは共同声明を発表し、自社の研究で発見された暗号の脆弱性について、公衆に対する差し迫った脅威ではないと表明した。両社の最新の研究成果は米国の連邦治安機関で警鐘を鳴らす事態となったとみられるが、両社は安全性を評価した上で現状の危険度を説明している。",
-   "whyItMatters": "AI研究による暗号脆弱性の発見が米国の連邦治安機関を警戒させるほどの安全保障上の関心事となったため。",
+   "headline": "「自称ソブリンAI」の実態、3割が証拠開示を拒否Omdia調査",
+   "summary": "調査会社Omdiaの調査により、「ソブリンAI」を掲げるベンダーの実態が明らかになった。調査によると、ソブリン性（自国のデータ主権）の証拠を提示しない事業者が約3割に上り、詳細を調べたい場合は追加費用を顧客に求めるケースもあるという。選定時にはデータの保管場所だけでなく契約やネットワークの確認が必要と指摘されている。",
+   "whyItMatters": "「データの主権性」をアピールするAIサービスに実態が伴わないリスクが明らかになり、企業の厳格な調達基準が求められます。",
    "score": 4.5,
    "sourceCount": 1,
-   "entities": [
-    "openai",
-    "anthropic"
-   ],
+   "entities": [],
    "articles": [
     {
-     "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "feedName": "TechCrunch AI",
-     "lang": "en",
-     "date": "2026-12-05T20:22:40.000Z"
+     "title": "“自称ソブリンAI”のあきれた実態 「ソブリン性の証拠は見せない」が3割、「調べたいなら自腹で」のむちゃ振りも",
+     "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-07T00:45:00.000Z"
     }
    ],
-   "articleKey": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "articleKey": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news017.html",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -282,52 +270,53 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "f50abb5bcc7ef2c29ed6d5be01b54057a22888064517fe32d10cd409b90bb488"
+    "scriptHash": "9fe7b4a469fda51ba1c2f2b4dff0039704bcf70f37b20b780a49be2bc5bf42d2"
    }
   },
   {
-   "id": "5b5935909a68680576d4b613",
+   "id": "01a11369b0b176a346002e3d",
    "topics": [
-    "音声",
-    "規制・政策"
+    "企業導入事例",
+    "開発ツール",
+    "国内動向"
    ],
    "summaryStyles": {
-    "short": "完全AI生成の楽曲をサブスク配分から除外\nAI音楽の完全な削除や収益停止は見送り\nYouTubeが収益方針を一部見直し",
+    "short": "みんなの銀行がLLMアクセス一元管理基盤を構築\n利用コスト増や監査対応の課題を解決\n開発効率化と金融ガバナンスの両立を目指す",
     "detail": null,
-    "simple": "YouTubeは、すべてAIで作られた音楽に対して、有料会員の月額料金から支払われる収益分配をやめる方針を発表しました。ただし、AIが作った楽曲をYouTubeから消去したり、広告などを含むすべての収益化を全面的に禁止したりするわけではありません。"
+    "simple": "みんなの銀行が、エンジニアがAI（大規模言語モデル＝LLM）を使ってシステムを開発する際に、「誰がどれくらいAIを使ったか」をまとめて管理する仕組みを作りました。AIを自由に使うと利用料金が高額になったり、銀行として必要な安全チェック（監査）が難しくなったりするため、利用状況を一括管理して安全に使う工夫をしています。"
    },
    "faq": [
     {
-     "q": "AI生成音楽はYouTubeから削除されますか？",
-     "a": "削除するまでには至っていません。"
+     "q": "一元管理基盤を整備した背景にある課題は何ですか？",
+     "a": "誰がどれほどLLMを使ったか不明になることによる利用コストの増加や、監査への対応といった課題です。"
     },
     {
-     "q": "AI生成音楽のすべての収益化が停止されますか？",
-     "a": "全面的な収益化停止（fully demonetizing）には至っていません。"
+     "q": "この基盤を共同で整備している開発企業はどこですか？",
+     "a": "みんなの銀行のシステム開発・運営を担うゼロバンク・デザインファクトリーです。"
     },
     {
-     "q": "どのような楽曲がサブスクリプション配分の除外対象になりますか？",
-     "a": "完全にAIによって生成された楽曲（fully AI tracks）です。"
+     "q": "具体的にどのクラウド基盤やツールを使って一元管理を実現していますか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 5,
-   "headline": "YouTube、完全生成AIの楽曲をサブスク収益分配から除外へ",
-   "summary": "YouTubeは、完全にAIによって生成された音楽トラックについて、有料サブスクリプションからの収益分配を停止する方針を明らかにした。プラットフォームからAI生成音楽を完全に削除したり、全面的な収益化停止を行ったりする措置は見送ったものの、AI生成コンテンツに対する報酬の見直しに踏み切った形だ。",
-   "whyItMatters": "大手動画配信サービスが完全AI生成音楽のマネタイズに制限を設け、クリエイターエコノミーの分配基準を見直し始めたため。",
+   "headline": "みんなの銀行、AI開発のLLM利用・コストを一元管理する基盤を整備",
+   "summary": "みんなの銀行とゼロバンク・デザインファクトリーは、AI駆動開発の拡大に伴う課題を解決するため、LLMへのアクセスを一元管理する基盤を整備した。開発現場で誰がどれだけLLMを使用したか把握できず、コスト増加や監査対応が難航する問題に対処する。この仕組みにより、開発効率化と金融機関としての厳格なガバナンスの両立を目指す。",
+   "whyItMatters": "金融機関におけるAI活用の現場で、利用コストの適正化と監査対応（ガバナンス）を両立するための実践例となります。",
    "score": 4.5,
    "sourceCount": 1,
    "entities": [],
    "articles": [
     {
-     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-     "feedName": "TechCrunch AI",
-     "lang": "en",
-     "date": "2026-12-05T18:51:03.000Z"
+     "title": "AI駆動開発で陥る「誰がどれほどLLMを使ったのか不明」、みんなの銀行はどう対処？",
+     "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-06T23:00:00.000Z"
     }
    ],
-   "articleKey": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "articleKey": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news018.html",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -335,270 +324,52 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "d5a1d236dab7d2d78f94a810899f596da2f2f789292f2126b21928080b102f78"
+    "scriptHash": "ae90c76d7941247899ec686a432dd605f198f5786b73af463b28eb6df2d6531f"
    }
   },
   {
-   "id": "d713d88d2fef15b8559f3bec",
+   "id": "34bce75475c2bc7d16b51fd3",
    "topics": [
-    "規制・政策"
+    "開発ツール",
+    "国内動向"
    ],
    "summaryStyles": {
-    "short": "ファンCEOが米議会の非公開証言に出席\n「記憶にない」と138回発言\n「知らない」と122回回答",
+    "short": "AIの台頭で書ける言語だけでは武器にならない\n元ニコ動のエンジニアが生存戦略を提示\n時代に左右されない高付加価値スキルが鍵",
     "detail": null,
-    "simple": "AI半導体大手NVIDIAのジェンスン・ファンCEOが、アメリカ議会の非公開の聴聞で証言した際、「覚えていません」と138回、「知りません」と122回も回答したことが明らかになりました。"
+    "simple": "AIがプログラムコードを自動で作れるようになったため、「プログラミング言語をたくさん知っている」こと自体の価値が下がりつつあります。元ニコニコ動画の開発者が、AIを使いこなすこれからの時代において、エンジニアが生き残り価値を高め続けるために本当に必要となるスキルについて解説しています。"
    },
    "faq": [
     {
-     "q": "ファンCEOは何回「記憶にない」と証言しましたか？",
-     "a": "138回です。"
+     "q": "なぜ「書ける言語」がエンジニアの武器になりにくくなっているのですか？",
+     "a": "生成AIがコーディング作業そのものを担うようになってきているためです。"
     },
     {
-     "q": "ファンCEOは何回「知らない」と証言しましたか？",
-     "a": "122回です。"
+     "q": "AI時代に価値が上がるとされるスキルの具体的な内容は記事に書かれていますか？",
+     "a": "記事には記載なし（スキルの正体を語るという紹介にとどまります）"
     },
     {
-     "q": "米議会が調査している具体的な内容は記事に記載されていますか？",
-     "a": "記事には記載なし。"
+     "q": "解説を行っているエンジニアの具体的な氏名は誰ですか？",
+     "a": "記事には記載なし"
     }
    ],
    "aiGenerated": true,
    "rank": 6,
-   "headline": "NVIDIAのファンCEO、米議会の非公開証言で記憶なしを連発",
-   "summary": "NVIDIAのジェンスン・ファンCEOが、米議会で行われた非公開の証言において、「記憶にない（I do not recall）」と138回、「知らない（I don’t know）」と122回にわたり述べたことが報じられた。同社に対する追及が深まる中、経営トップの議会における答弁の実態が明らかになっている。",
-   "whyItMatters": "AI半導体を独占するNVIDIAのトップが米議会調査で詳細な証言を回避しており、今後の規制や調査の動向に影響するため。",
+   "headline": "プログラミング言語はもう武器にならない？元ニコ動技術者が語る戦略",
+   "summary": "生成AIがコーディングを担う時代において、扱えるプログラミング言語や開発ツールだけではエンジニアの市場価値を示しにくくなっている。研究開発から事業立ち上げまでを経験した元ニコニコ動画のエンジニアが、AI時代に真に価値が上がるスキルの正体について語った。開発環境の激変に伴う新たなエンジニアの生存戦略が示されている。",
+   "whyItMatters": "AIによる自動生成がコード作成を代替する中で、ソフトウェアエンジニアに求められるコアスキルの変容を提示しています。",
    "score": 4.5,
-   "sourceCount": 1,
-   "entities": [
-    "nvidia"
-   ],
-   "articles": [
-    {
-     "title": "Jensen Huang does not recall",
-     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-     "feedName": "TechCrunch AI",
-     "lang": "en",
-     "date": "2026-12-05T16:45:11.000Z"
-    }
-   ],
-   "articleKey": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-   "editorial": {
-    "method": "ai_summary",
-    "language": "ja",
-    "status": "ready"
-   },
-   "narration": {
-    "language": "ja",
-    "scriptHash": "5e287b2d27653a2c60e8cfee2e821d4a2a56a07113ea977a090163dac8b7ceb0"
-   }
-  },
-  {
-   "id": "39c310c23ba3fb012435f791",
-   "topics": [
-    "規制・政策"
-   ],
-   "summaryStyles": {
-    "short": "四半期報告書の提出が遅延\nSEC書類で経営トップの姿勢を問題視\nファンCEOへの調査が継続中",
-    "detail": null,
-    "simple": "NVIDIAが米国の金融規制当局（SEC）に提出した書類で、四半期ごとの財務報告が遅れている原因として「経営トップの姿勢に問題があった」と説明しました。ジェンスン・ファンCEOへの調査が続く中、自社の幹部を批判する異例の事態です。"
-   },
-   "faq": [
-    {
-     "q": "四半期報告書の提出が遅れている理由は何ですか？",
-     "a": "「経営トップの姿勢（tone at the top）」に問題があったためと説明されています。"
-    },
-    {
-     "q": "誰に対する調査が続いていますか？",
-     "a": "ジェンスン・ファンCEOに対する調査が続いています。"
-    },
-    {
-     "q": "財務報告書の遅延に関する具体的な修正内容や期限は記載されていますか？",
-     "a": "記事には記載なし。"
-    }
-   ],
-   "aiGenerated": true,
-   "rank": 7,
-   "headline": "NVIDIA、SEC提出書類で自社首脳陣に問題と指摘",
-   "summary": "NVIDIAは米証券取引委員会（SEC）への新たな提出書類の中で、四半期報告書の提出遅延の理由として「経営トップの姿勢（tone at the top）」に問題があったと言及した。ジェンスン・ファンCEOに対する調査が続く中、自社の首脳陣に非があるとする指摘を公式文書で行う異例の展開となっている。",
-   "whyItMatters": "AI業界の主軸であるNVIDIAが決算提出遅延の背景として経営陣の姿勢を挙げ、企業ガバナンスへの懸念が浮上したため。",
-   "score": 4,
-   "sourceCount": 1,
-   "entities": [
-    "nvidia"
-   ],
-   "articles": [
-    {
-     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-     "feedName": "TechCrunch AI",
-     "lang": "en",
-     "date": "2026-12-05T01:29:08.000Z"
-    }
-   ],
-   "articleKey": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-   "editorial": {
-    "method": "ai_summary",
-    "language": "ja",
-    "status": "ready"
-   },
-   "narration": {
-    "language": "ja",
-    "scriptHash": "9f06901c9ba280c7600527945b24218899f5eebb7380dd91172297dd558d5b1e"
-   }
-  },
-  {
-   "id": "8070e13f8298167de8bf94c6",
-   "topics": [
-    "モデル・API",
-    "資金調達・M&A"
-   ],
-   "summaryStyles": {
-    "short": "年換算売上高は約500億ドル規模で推移\n新モデルの請求トラブルで四半期売上は横ばい\n広告収入は改善傾向の兆し",
-    "detail": null,
-    "simple": "AI開発大手のOpenAIの年間換算売上が約500億ドル（約7〜8兆円規模）に達していると報じられました。最近の四半期は売上が伸び悩みましたが、新しいAIモデルの利用料金の請求トラブルが影響したとされています。一方で広告による収入は伸びている可能性があります。"
-   },
-   "faq": [
-    {
-     "q": "OpenAIの年換算売上高はいくらと報じられていますか？",
-     "a": "約500億ドル（$50B）です。"
-    },
-    {
-     "q": "四半期売上が停滞した要因は何ですか？",
-     "a": "2つの新しいフロンティアモデルにおける請求トラブル（billing issue）があったとされています。"
-    },
-    {
-     "q": "改善している可能性がある収益源は何ですか？",
-     "a": "広告収入（ad revenue）です。"
-    }
-   ],
-   "aiGenerated": true,
-   "rank": 8,
-   "headline": "OpenAIの年換算売上高が約500億ドル規模で推移と報道",
-   "summary": "OpenAIの年換算売上高が約500億ドル前後で推移していると報じられた。直近の四半期売上は停滞したとされるものの、同社によれば2つの新たなフロンティアモデルで発生した請求・課金トラブルが原因だったという。その一方で、広告関連の売上は改善している可能性があると伝えられている。",
-   "whyItMatters": "OpenAIの急成長が課金システムの問題で一時停滞した可能性と、新たな広告収益化の進展が示唆されているため。",
-   "score": 4,
-   "sourceCount": 1,
-   "entities": [
-    "openai"
-   ],
-   "articles": [
-    {
-     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-     "feedName": "TechCrunch AI",
-     "lang": "en",
-     "date": "2026-12-05T00:14:47.000Z"
-    }
-   ],
-   "articleKey": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-   "editorial": {
-    "method": "ai_summary",
-    "language": "ja",
-    "status": "ready"
-   },
-   "narration": {
-    "language": "ja",
-    "scriptHash": "718b855ad7e56095ba2f11e2ff0f9a371f22db260ff9102afb4727c4dd7a1bfb"
-   }
-  },
-  {
-   "id": "dcdb472b1120b10887668745",
-   "topics": [
-    "モデル・API",
-    "エージェント"
-   ],
-   "summaryStyles": {
-    "short": "Claudeに100ドルのドローンを与える実験\n指示に基づきハードウェアを操作\nHacker Newsで話題に",
-    "detail": null,
-    "simple": "AIの「Claude」に、約100ドルで買える安価なドローンと指示を与えて動かしてみたという開発者の実験ブログが、技術系掲示板で紹介されました。AIに現実の機械を操作させる実証テストです。"
-   },
-   "faq": [
-    {
-     "q": "実験に使用されたドローンの価格はいくらですか？",
-     "a": "100ドルです。"
-    },
-    {
-     "q": "どのAIモデルが使用されましたか？",
-     "a": "Claudeです。"
-    },
-    {
-     "q": "ドローンは具体的にどのような飛行や制御を行いましたか？",
-     "a": "記事には記載なし。"
-    }
-   ],
-   "aiGenerated": true,
-   "rank": 9,
-   "headline": "Claudeに100ドルのドローンと指示を与えた実験記事が投稿",
-   "summary": "Hacker Newsにて、開発者がAnthropicのAI「Claude」に100ドルのドローンといくつかの指示を与えて制御・操作させた実験に関する個人ブログ記事が共有された。安価な民生用ハードウェアと大規模言語モデルを組み合わせた自律的タスク遂行の試みとしてコミュニティで紹介されている。",
-   "whyItMatters": "LLMを用いた安価なハードウェア制御やロボティクス応用の個人開発事例として注目されているため。",
-   "score": 3.5,
-   "sourceCount": 1,
-   "entities": [
-    "claude"
-   ],
-   "articles": [
-    {
-     "title": "I gave Claude a $100 drone and some instructions",
-     "link": "https://oleksgorpynich.com/blog/claude-drone",
-     "feedName": "Hacker News",
-     "lang": "en",
-     "date": "2026-12-05T23:13:03.000Z"
-    }
-   ],
-   "articleKey": "https://oleksgorpynich.com/blog/claude-drone",
-   "editorial": {
-    "method": "ai_summary",
-    "language": "ja",
-    "status": "ready"
-   },
-   "narration": {
-    "language": "ja",
-    "scriptHash": "791c05686c72c3e301c29f5ee8743f2516f91b33cc460af5f01dd548722d7034"
-   }
-  },
-  {
-   "id": "ea1ea82aff364a7e6d64e56e",
-   "topics": [
-    "企業導入事例",
-    "規制・政策"
-   ],
-   "summaryStyles": {
-    "short": "Palantirのパーティ開催で芸術施設に非難\nフェスティバル中止や警備員の逮捕へ発展\nスタッフの多くは直前まで知らされず",
-    "detail": "ニューヨーク・ブルックリンのレッドフックにある非営利アート施設「Pioneer Works」が、防衛・情報機関向けのデータ分析やAI技術を提供するPalantirのホリデーパーティのために会場を貸し出したことで、激しい批判に晒されている。この件を受けてPioneer Worksは謝罪に追い込まれた。施設に所属するレジデントのDJ Haramを含む多数のアーティストが公に抗議の声を上げ、同施設で開催予定だった文学芸術フェスティバル「Press Play」が開催中止を余儀なくされた。さらに、イベント会場の外で行われていた抗議活動を取材していたメディア「Hell Gate」の記者に対し、警備員が暴行を働いたとして逮捕される騒動にまで発展した。報道によれば、施設の現場スタッフのほとんどは、直前になるまで誰がスペースを貸し切りで利用しているのか知らされていなかったという。",
-    "simple": "ニューヨークのアート施設が、軍や治安機関と関わりが深いデータ企業Palantirのパーティに会場を貸したことで、アーティストたちから激しい批判を受けました。予定されていた芸術祭が中止になり、抗議取材中の記者を警備員が殴って逮捕される騒動にまで発展しています。"
-   },
-   "faq": [
-    {
-     "q": "この騒動の影響で中止になったイベントは何ですか？",
-     "a": "文学芸術フェスティバル「Press Play」です。"
-    },
-    {
-     "q": "警備員が逮捕された理由は何ですか？",
-     "a": "抗議デモを取材していたHell Gateの記者に暴行を加えたためです。"
-    },
-    {
-     "q": "施設のスタッフは事前に貸出先を知っていましたか？",
-     "a": "報道によると、ほとんどのスタッフは直前まで誰がスペースを借りているか知らされていませんでした。"
-    }
-   ],
-   "aiGenerated": true,
-   "rank": 10,
-   "headline": "ブルックリンの芸術施設、Palantirのパーティ開催で猛反発",
-   "summary": "ブルックリンの非営利アート施設Pioneer Worksが、データ分析企業Palantirのホリデーパーティ会場として利用されたことで激しい反発に直面している。施設側は謝罪に追い込まれ、所属アーティストらの反発や文学アートフェスティバルの中止、抗議デモを取材していた記者に警備員が暴行を加えて逮捕される事態に発展した。",
-   "whyItMatters": "防衛関連のAI・データ企業と文化・芸術コミュニティとの倫理的対立が、イベント中止や暴力事件にまで深刻化したため。",
-   "score": 3.5,
    "sourceCount": 1,
    "entities": [],
    "articles": [
     {
-     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-     "feedName": "The Verge AI",
-     "lang": "en",
-     "date": "2026-12-05T22:46:47.000Z"
+     "title": "「書ける言語」はもう武器にならない？ 元ニコ動のエンジニアが語るAI時代の生存戦略",
+     "link": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-06T22:00:00.000Z"
     }
    ],
-   "articleKey": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "articleKey": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003707/",
    "editorial": {
     "method": "ai_summary",
     "language": "ja",
@@ -606,34 +377,809 @@
    },
    "narration": {
     "language": "ja",
-    "scriptHash": "f3b471c0df2b329e47d9cc7907a26a213f601ff58f2c038981a7bfc1562ef6b6"
+    "scriptHash": "903de179f545e0af57bbf6204d90a4b902d16bfcb2e14a851554a83f7ebf5e2f"
+   }
+  },
+  {
+   "id": "6b3dfd11e408c0dd78b241f6",
+   "topics": [
+    "企業導入事例",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "関西電力が脱JTCを目指しAI施策を推進\n会議に厳しい指摘を行う「AI悪魔」を導入\nIT戦略室長が組織文化の変革を語る",
+    "detail": null,
+    "simple": "関西電力が、古い日本型企業体質（JTC）から抜け出すためにユニークなAI活用を進めています。会議の中に「AI悪魔」という役割のAIを参加させ、話し合っている内容に対して容赦なく批判やダメ出しをさせることで、これまでの慣習にとらわれない新しい発想や改革を生み出そうとしています。"
+   },
+   "faq": [
+    {
+     "q": "「AI悪魔」は会議でどのような役割を担っていますか？",
+     "a": "会議で「ダメ出し3連発」を行うなど、議論に対して厳しい指摘を行う役割を担っています。"
+    },
+    {
+     "q": "関西電力がこの取り組みを通じて目指している目標は何ですか？",
+     "a": "“脱JTC”（伝統的な日本企業気質からの脱却）です。"
+    },
+    {
+     "q": "「AI悪魔」に使われているAIのモデル名や技術基盤は何ですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 7,
+   "headline": "関西電力、会議にダメ出しする「AI悪魔」導入で“脱JTC”目指す",
+   "summary": "関西電力は伝統的な日本企業（JTC）気質からの脱却を目指し、AIファーストを掲げた独自のDX戦略を推進している。同社は会議に「AI悪魔」を導入し、議論に対してあえて厳しいダメ出しを3連発させるなどのユニークな施策を実行している。IT戦略室長が組織風土の変革に向けた具体的なアプローチと道筋を明かした。",
+   "whyItMatters": "大手インフラ企業がAIを意思決定の批判的検証や組織文化の変革ツールとして大胆に活用するモデルケースです。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [],
+   "articles": [
+    {
+     "title": "関西電力の会議には「悪魔」がいる……AIが「ダメ出し3連発」 “脱JTC”目指すユニークなDX戦略とは？",
+     "link": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-06T22:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://www.itmedia.co.jp/business/articles/2612/07/news012.html",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "cd4f8ff3697ec1f2d25abccbe301bde1f5b4ff8e8f962117592f0af584ae0925"
+   }
+  },
+  {
+   "id": "931fe20ae0fb83c9d2ca7f00",
+   "topics": [
+    "企業導入事例",
+    "開発ツール",
+    "国内動向"
+   ],
+   "summaryStyles": {
+    "short": "中国銀行がローコードでAIアプリを内製開発\n銀行の厳格な統制を保ちつつ4カ月で完成\n開発期間を従来比で50％削減することに成功",
+    "detail": null,
+    "simple": "中国銀行が、難しいプログラムを一から書かずにアプリを作れる「ローコード」という仕組みを導入しました。銀行特有の厳しい安全ルールを守りながら、外部に頼らず自社スタッフで開発を行い、AIを使ったアプリをたった4カ月で完成させ、従来の半分にまで開発期間を短縮しました。"
+   },
+   "faq": [
+    {
+     "q": "中国銀行が開発したAIアプリの開発期間はどれくらいですか？",
+     "a": "4カ月です。"
+    },
+    {
+     "q": "ローコード基盤の導入によって開発期間はどれほど削減されましたか？",
+     "a": "開発期間を50％削減しました。"
+    },
+    {
+     "q": "開発されたAIアプリの具体的な機能や用途は何ですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 8,
+   "headline": "中国銀行、ローコード基盤でAIアプリを4カ月開発開発期間を半減",
+   "summary": "中国銀行は、金融機関ならではの厳格な統制体制を維持しながら、ローコード基盤を活用した内製開発を本格化させた。この取り組みにより、同行はAIアプリケーションをわずか4カ月で開発し、従来と比べて開発期間を50％削減することに成功したという。銀行業界における迅速なアプリ開発と内製化の成功事例となっている。",
+   "whyItMatters": "規制やセキュリティの厳しい地方銀行において、ローコードと内製化によるAIアプリ開発の大幅な短期化を実証しました。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [],
+   "articles": [
+    {
+     "title": "銀行の厳しい統制下でもAIアプリを4カ月で開発 開発期間50％減、中国銀行の内製開発戦略",
+     "link": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-06T22:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://kn.itmedia.co.jp/kn/article/2612/07/2000003721/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "66702b8e77c4b72ba1232256715c55ad62d18c214c6aa780b3344c142a55722c"
+   }
+  },
+  {
+   "id": "a0765ba70107a7d3c8f842a9",
+   "topics": [
+    "エージェント",
+    "研究・論文"
+   ],
+   "summaryStyles": {
+    "short": "AIエージェントの成否はモデル性能にあらず\nAWS発表を分析したIDCアナリストが指摘\nモデル能力以外の運用基盤の重要性に注目",
+    "detail": null,
+    "simple": "AIが自分で判断して仕事をこなす「AIエージェント」がうまくいくかどうかは、AI頭脳（モデル）の賢さだけで決まるわけではないと専門家が指摘しました。Amazonのクラウド（AWS）の最新発表を分析した結果、AIの能力自体は足りており、実用化にはモデル以外の別の仕組みが重要であると分析しています。"
+   },
+   "faq": [
+    {
+     "q": "IDCのアナリストは何件のAWS発表を分析しましたか？",
+     "a": "AWS re:Inventで行われた63件の発表を分析しました。"
+    },
+    {
+     "q": "アナリストによると、AIエージェントに欠けていないものは何ですか？",
+     "a": "能力（モデルの性能）そのものは欠けていないと指摘しています。"
+    },
+    {
+     "q": "アナリストが最終的に最も重要だと指摘した具体的な要素は何ですか？",
+     "a": "記事には記載なし"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 9,
+   "headline": "AIエージェントの成否は「モデル性能」ではないIDCがAWS発表分析",
+   "summary": "AWSの年次イベント「AWS re:Invent」の発表内容を分析したIDCのアナリストは、AIエージェントの成果を分けるのはモデル性能そのものではないと指摘した。会場で新型半導体や最新AIモデルが次々と発表される中で、エージェントの実用化において本当に欠けている要素は何か、アナリスト独自の視点から注目点を論じている。",
+   "whyItMatters": "AIエージェントの実務適用において、単なる基盤モデルのスペック競争から周辺インフラや運用設計への関心移行を示しています。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [
+    "aws"
+   ],
+   "articles": [
+    {
+     "title": "AIエージェントの成果を分けるのは「モデル性能」ではない IDCがAWSの発表を分析",
+     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+     "feedName": "ITmedia AI+",
+     "lang": "ja",
+     "date": "2026-12-06T22:00:00.000Z"
+    }
+   ],
+   "articleKey": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "d119154d088b22b1a941573ac05c46256bb3577250cfac86e15e6507150b3369"
+   }
+  },
+  {
+   "id": "2a85c7e34ed3dd7f116b953c",
+   "topics": [
+    "資金調達・M&A",
+    "開発ツール"
+   ],
+   "summaryStyles": {
+    "short": "AI開発ツールAnythingがサービスを終了\n評価額1億ドル到達からわずか1年での撤退\n顧客には競合のReplitへの移行を案内",
+    "detail": null,
+    "simple": "AIに向かって大まかな指示を出すだけでアプリを作ってくれる「バイブコーディング」で注目され、約150億円相当（1億ドル）の企業価値がついた新興企業「Anything」が、アプリ作成ツールの提供を終了しました。評価額1億ドルになってからたった1年での撤退となり、顧客にはライバルであるReplitの利用を勧めています。"
+   },
+   "faq": [
+    {
+     "q": "Anythingのサービス終了時の企業評価額はいくらでしたか？",
+     "a": "1億ドル（100Mドル）です。"
+    },
+    {
+     "q": "評価額1億ドルに到達してからサービス終了までどのくらいの期間でしたか？",
+     "a": "1年後です。"
+    },
+    {
+     "q": "Anythingは利用客に対してどの移行先サービスを推奨していますか？",
+     "a": "競合サービスのReplitです。"
+    }
+   ],
+   "aiGenerated": true,
+   "rank": 10,
+   "headline": "評価額1億ドルのAI開発「Anything」がアプリ構築サービス終了",
+   "summary": "自然言語での対話型開発を行う「バイブコーディング」で注目され、評価額1億ドルに達していたスタートアップのAnythingが、AIアプリ構築ツールの提供を終了した。企業評価額が1億ドルに到達してからわずか1年でのサービス終了となった。同社は現在利用している顧客に対し、競合ツールであるReplitへの移行を推奨している。",
+   "whyItMatters": "高額な企業価値がついた注目AIスタートアップであっても、熾烈な競争や事業転換により急速にサービス終了へ追い込まれる厳しさを示しています。",
+   "score": 4.5,
+   "sourceCount": 1,
+   "entities": [],
+   "articles": [
+    {
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "feedName": "TechCrunch AI",
+     "lang": "en",
+     "date": "2026-12-06T21:42:49.000Z"
+    }
+   ],
+   "articleKey": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+   "editorial": {
+    "method": "ai_summary",
+    "language": "ja",
+    "status": "ready"
+   },
+   "narration": {
+    "language": "ja",
+    "scriptHash": "a4930b3fbcadc225107078f620c8beec8c192ee47ec016442c5e7aa51fbd74b3"
    }
   }
  ],
  "others": [
   {
-   "title": "Antigravity が Gemini の利用上限をリセットなど、12/6 の AI ニュース",
-   "link": "https://qiita.com/xdaily/items/d9f3eb76891f9872ebf6",
+   "title": "Claude Code の PreToolUse フックと onFailure を Windows 実機で確かめた（2.1.336）",
+   "link": "https://qiita.com/YUNARI/items/332ed3af1046c3ee31ef",
    "feedName": "Qiita 生成AI",
    "lang": "ja",
-   "date": "2026-12-06T01:33:10.000Z",
-   "excerpt": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年12月6日更新。今日は 12 本です。 毎朝メールで受け取る場合はこちら。 今日の 3 本 Antigravity、全ユーザーの Gemini の利用上限..."
+   "date": "2026-12-07T01:58:24.000Z",
+   "excerpt": "Claude Code の「フック」（hooks）と「権限ルール」（permissions）で、git push・.env の読み出し・DB を消すコマンドなどを止める設定を作り、Windows 10・Claude Code 2.1.336 の上で実際に止まるかを確かめまし..."
   },
   {
-   "title": "暇なので自作言語使ってノーコードした",
-   "link": "https://qiita.com/masamunekunmaxpower/items/cc2a8ca8a16f42063d86",
+   "title": "2026年12月7日 今日のQiitaトレンド記事をポッドキャストで聴こう！",
+   "link": "https://qiita.com/ennagara128/items/e725777092ca05242448",
    "feedName": "Qiita 生成AI",
    "lang": "ja",
-   "date": "2026-12-06T01:32:26.000Z",
-   "excerpt": "二次創作から生まれた自作言語「PG」でノーコード開発特化型の自律合議システムを構築してみた はじめに 『トリッカル・もちもちほっぺ大作戦』の二次創作に登場する架空のプログラミング言語を、生成AIの支援を受けて現実に実装しています。 その言語が PG Language Int..."
+   "date": "2026-12-07T01:57:57.000Z",
+   "excerpt": "前日夜の最新トレンド記事のAIポッドキャストを毎日朝7時に更新しています。 通勤中などにながら聴きしよう！ （Qiita投稿は通勤には間に合わないと思われますが） フィードバックとか助かりますのでください ↓こちらから 出典 そろそろ Active Directory は..."
   },
   {
-   "title": "AIで大量に開発できる時代だからこそ、私は「作りすぎない開発」を選ぶ",
-   "link": "https://qiita.com/duck_ahiru_Z/items/69e55090d22d3659eb1b",
+   "title": "Muse に頼んで「予約の変更」をホームページで受け付ける段取り",
+   "link": "https://qiita.com/kakusan2022/items/3b5a0b2ed8e8d0069958",
    "feedName": "Qiita 生成AI",
    "lang": "ja",
-   "date": "2026-12-06T01:16:03.000Z",
-   "excerpt": "はじめに AIのおかげで、アプリやサービスを作ることが本当に簡単になったと思います。 僕自身、ITの世界に本格的に飛び込んだのは、AIがかなり優秀になってきた頃でした。 なので、最初からAIにコードを書いてもらいながら開発することも多かったですし、正直、コードをほとんど書..."
+   "date": "2026-12-07T01:52:48.000Z",
+   "excerpt": "私は開発者ではありません。個人でいろいろ調べるのが好きな者として、気になったサービスを整理して紹介しています。 Sakupa は、アカウント登録なしで、いつもの AI に静的サイトの公開と運用を頼める MCP サーバーです。30 日間の無料プレビューがあり、そのあと残すサイ..."
+  },
+  {
+   "title": "今週の AI 技術書：新刊 5 冊・近日発売 3 冊（12/7）",
+   "link": "https://qiita.com/ai_shinkan/items/293e3d37d368e0ac1edd",
+   "feedName": "Qiita 生成AI",
+   "lang": "ja",
+   "date": "2026-12-07T01:51:38.000Z",
+   "excerpt": "AI・LLM を扱う技術書の新刊を毎週まとめています。出版社が公開している内容紹介と目次をもとに、扱っているテーマと向いている読者を一冊ずつ書いています。 2026年12月7日時点の情報です。 新刊 業務に組み込むためのローカルLLM入門 ──環境構築・RAG・..."
+  },
+  {
+   "title": "約1.3LでローカルLLMを運用！ MSI、最大128GBメモリー搭載AI PC「EdgeMesa N AI+」発売へ",
+   "link": "https://ascii.jp/elem/000/004/458/4458336/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T01:00:00.000Z",
+   "excerpt": "MSIはNVIDIA RTX Spark搭載の小型AI PC「EdgeMesa N AI+」2モデルを12月11日に発売。最大128GBのユニファイドメモリーと4TB SSDを備え、ローカルLLMやAIエージェント運用に対応する。約1.3Lの筐体にWindows 11 Proを搭載し、画像生成や動画編集、最大4画面出力にも対応。"
+  },
+  {
+   "title": "デジタル庁、AI前提の規制見直しやAIエージェントの論点を整理した専門調査会資料を公開",
+   "link": "https://codezine.jp/article/detail/30593",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-07T01:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "文書作成やエージェント機能活用などを解説、「世界一やさしいClaude」がAmazon Kindleストアの日替わりセールに",
+   "link": "https://internet.watch.impress.co.jp/docs/shopping/2162335.html",
+   "feedName": "INTERNET Watch",
+   "lang": "ja",
+   "date": "2026-12-07T00:30:00.000Z",
+   "excerpt": "Amazon.co.jpKindleストアの日替わりセールで、「世界一やさしいClaude」がセール対象になっている。"
+  },
+  {
+   "title": "ボーカル制作の工程を、パソコン1台で。MetAI、音声データを外部に送らない完全ローカルのAIボーカルスタジオ「MetAI Music Studio」を提供開始 音楽制作会社・スタジオ・音楽教室向け",
+   "link": "https://ascii.jp/elem/000/004/458/4458357/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:20:00.000Z",
+   "excerpt": "ボーカル制作の工程を、パソコン1台で。MetAI、音声データを外部に送らない完全ローカルのAIボーカルスタジオ「MetAI Music Studio」を提供開始 音楽制作会社・スタジオ・音楽教室向け"
+  },
+  {
+   "title": "【AI副業詐欺】返金無料相談会を12月7日から実施 よくある手口を4つの類型に整理して公開",
+   "link": "https://ascii.jp/elem/000/004/458/4458371/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "【AI副業詐欺】返金無料相談会を12月7日から実施 よくある手口を4つの類型に整理して公開"
+  },
+  {
+   "title": "GTMF 2026東京｜Agentが増えるほど問われるのは、AIのデータ統制とトークン管理。",
+   "link": "https://ascii.jp/elem/000/004/458/4458361/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "GTMF 2026東京｜Agentが増えるほど問われるのは、AIのデータ統制とトークン管理。"
+  },
+  {
+   "title": "DAIJOBU株式会社、生成AI・AIエージェント全般に対応した「AIガバナンス・セキュリティ構築支援サービス」を提供開始",
+   "link": "https://ascii.jp/elem/000/004/458/4458360/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "DAIJOBU株式会社、生成AI・AIエージェント全般に対応した「AIガバナンス・セキュリティ構築支援サービス」を提供開始"
+  },
+  {
+   "title": "研修を「受けて終わり」にしない。療育・保育の学びを現場の実践につなげるAI学習支援サービス「ふりかえりNOTE」を提供開始",
+   "link": "https://ascii.jp/elem/000/004/458/4458359/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "研修を「受けて終わり」にしない。療育・保育の学びを現場の実践につなげるAI学習支援サービス「ふりかえりNOTE」を提供開始"
+  },
+  {
+   "title": "【参加無料】お昼の40分で学べる！障害福祉専門AIアプリ「AI支援さん」の最新機能と福祉・介護現場のAI活用事例を紹介するオンラインセミナーを12/8（火）・12/24（木）に開催",
+   "link": "https://ascii.jp/elem/000/004/458/4458358/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "【参加無料】お昼の40分で学べる！障害福祉専門AIアプリ「AI支援さん」の最新機能と福祉・介護現場のAI活用事例を紹介するオンラインセミナーを12/8（火）・12/24（木）に開催"
+  },
+  {
+   "title": "AIガバナンスの運用モデルを見直す［後編］ ―AI活用の拡大に対応する体制と導入の進め方",
+   "link": "https://gihyo.jp/article/2026/11/ai-governance-model-02?utm_source=feed",
+   "feedName": "gihyo.jp",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "本稿では前後編の2回にわたり、この状況に対応するためのAIガバナンスの運用モデルを解説します。後編となる今回は、各チームのAI活用を妨げずにガバナンスを全社に行き渡らせる運用モデルと、その導入の進め方を取り上げます。"
+  },
+  {
+   "title": "同じ現場にいるはずなのに、見えているものが違う ～器が広がることで変わる成長段階～",
+   "link": "https://codezine.jp/article/detail/30230",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-07T00:00:00.000Z",
+   "excerpt": "この連載では、AIの時代にエンジニアがどう育つのかを、全8回で考えていきます。第1回から第3回では、何が足りなくなったのか、器とは何か、器はどんな形をしているのかを考えます。 第6回は、見え方が変わっていく八つの段を手がかりに、得意なやり方を磨いた先で何が起きるのかを整理します。正しいことを言っているのに周りに響かない方や、自分がどこまで成長できているのかを確かめたい方にぜひ読んでいただきたいです。"
+  },
+  {
+   "title": "Equity Consulting Group CAIO 大澤昇平の論文、AI分野最大の国際学会「NeurIPS 2026」に採択 12月10日にシドニーで発表",
+   "link": "https://ascii.jp/elem/000/004/458/4458372/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-06T23:50:00.000Z",
+   "excerpt": "Equity Consulting Group CAIO 大澤昇平の論文、AI分野最大の国際学会「NeurIPS 2026」に採択 12月10日にシドニーで発表"
+  },
+  {
+   "title": "Kiei、ものづくり太郎氏を迎えた講演会を名古屋で開催 AI時代の製造業における変革を議論",
+   "link": "https://ascii.jp/elem/000/004/458/4458374/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-06T23:42:59.000Z",
+   "excerpt": "Kiei、ものづくり太郎氏を迎えた講演会を名古屋で開催 AI時代の製造業における変革を議論"
+  },
+  {
+   "title": "TSMC、米国で最先端「1.4ナノ」半導体も生産へ トランプ氏も起工式に出席",
+   "link": "https://japan.cnet.com/article/35255912/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-06T23:37:00.000Z",
+   "excerpt": "台湾積体電路製造（TSMC）は米国時間12月4日、米アリゾナ州に建設する先端半導体の第5工場の起工式を開いたと発表した。フェニックスで拡張する「南キャンパス」の全体計画も公表した。AIやスマートフォン向けの先端半導体を米国内で増産する狙いだ。"
+  },
+  {
+   "title": "フライル、2027年1月28日（木）に「Flyle CX Conference」を開催 テーマは「AIが顧客と話す時代、顧客体験が企業の競争力を決める」",
+   "link": "https://ascii.jp/elem/000/004/458/4458379/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-06T23:30:00.000Z",
+   "excerpt": "フライル、2027年1月28日（木）に「Flyle CX Conference」を開催 テーマは「AIが顧客と話す時代、顧客体験が企業の競争力を決める」"
+  },
+  {
+   "title": "自治体向けAIヘルプデスク「CompassOne」を公開 職員のPCの困りごとを、AIがその場で調べて直す",
+   "link": "https://ascii.jp/elem/000/004/458/4458376/?rss",
+   "feedName": "ASCII.jp",
+   "lang": "ja",
+   "date": "2026-12-06T23:30:00.000Z",
+   "excerpt": "自治体向けAIヘルプデスク「CompassOne」を公開 職員のPCの困りごとを、AIがその場で調べて直す"
+  },
+  {
+   "title": "AIを活用したSNS誹謗中傷対策・分析サービス「BODYGUARD」、BBSSが提供開始",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2162214.html",
+   "feedName": "INTERNET Watch",
+   "lang": "ja",
+   "date": "2026-12-06T23:30:00.000Z",
+   "excerpt": "BBSS株式会社は12月3日、AIを活用したSNS誹謗中傷対策・分析サービス「BODYGUARD」の提供を開始した。公式サイトにて問い合わせを受け付けている。"
+  },
+  {
+   "title": "【西田宗千佳のイマトミライ】AIエージェント時代もインフラの本命は「AWS」 CPU、セキュリティ、オープンモデル",
+   "link": "https://www.watch.impress.co.jp/docs/series/nishida/2162317.html",
+   "feedName": "Impress Watch",
+   "lang": "ja",
+   "date": "2026-12-06T23:20:00.000Z",
+   "excerpt": "今年も、Amazonのクラウドインフラサービス部門である「Amazon Web Services」(AWS)の年次開発者会議「re:Invent 2026」を取材してきた。"
+  },
+  {
+   "title": "Google Meet、会議の内容を「数分の動画」に自動要約する新機能",
+   "link": "https://japan.cnet.com/article/35255911/",
+   "feedName": "CNET Japan",
+   "lang": "ja",
+   "date": "2026-12-06T23:17:00.000Z",
+   "excerpt": "米Googleは12月3日、「Google Meet」で会議の要点を短い動画に自動でまとめる機能を発表した。録画とAIによる議事メモを有効にした会議が対象で、提供開始時は英語の会議に限る。"
+  },
+  {
+   "title": "AIで企業システムの開発・保守・改修を行うサービス「Genisys」、Sky Netが提供 脆弱性診断の費用は10万円程度から",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2162212.html",
+   "feedName": "INTERNET Watch",
+   "lang": "ja",
+   "date": "2026-12-06T23:00:00.000Z",
+   "excerpt": "株式会社Sky Netは12月4日、企業システムの開発・保守・改修をAIが行うサービス「Genisys」の提供を開始した。同社のウェブサイトにおいて、先行利用の申し込み（ウェイトリスト登録）を受け付けている。"
+  },
+  {
+   "title": "GoogleとMozilla、WebブラウザのPQC対応を加速 Chromeは2027年3月に一部従来暗号の認証局を信頼対象外に",
+   "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003755/",
+   "feedName": "ITmedia NEWS",
+   "lang": "ja",
+   "date": "2026-12-06T22:56:22.000Z",
+   "excerpt": "GoogleとMozillaは、AIによる暗号解析研究の進展を受け、Webブラウザ「Chrome」と「Firefox」の耐量子暗号（PQC）への移行を加速する方針を発表した。Googleは2027年3月15日以降、暗号規格「P-256」を使う認証局（CA）の証明書をChromeで信頼しない方針で、両社とも新証明書「MTC」の導入を進める。"
+  },
+  {
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "link": "https://twitter.com/game00dev/status/2129709935953076495",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-06T22:53:09.000Z",
+   "excerpt": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 133 # Comments: 32"
+  },
+  {
+   "title": "Anthropic、OpenAIら米テック大手9社、ポスト量子暗号へ早期移行を支持する共同声明。米政府3機関の声明を受け",
+   "link": "https://internet.watch.impress.co.jp/docs/news/2162211.html",
+   "feedName": "INTERNET Watch",
+   "lang": "ja",
+   "date": "2026-12-06T22:30:00.000Z",
+   "excerpt": "米国のテクノロジー企業9社（Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle）は12月2日（現地時間）、ポスト量子暗号（PQC：post-quantum cryptography）への早期移行を求める米政府の方針を強く支持するとの共同声明を発表した。"
+  },
+  {
+   "title": "AIエージェント新潮流 人の役割はサポートへ",
+   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600014/113000240/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T22:00:00.000Z",
+   "excerpt": "AIエージェントへの仕事の任せ方が一変した。性能が向上し、人の作り込みが必要な部分もAIに任せられるようになった。これにより、人が手を加える領域は絞られつつある。変化の中心にあるキーワードが「スキル」「ループ」「ハーネス」だ。3つのキーワードを手掛かりに、AIエージェントへの仕事の任せ方がどのように変化したのかを解説する。"
+  },
+  {
+   "title": "AX（Agent Experience）",
+   "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600009/112500237/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T22:00:00.000Z",
+   "excerpt": "AX（Agent Experience、エージェント体験）とは、AIエージェントにとっての使いやすさを指す言葉である。人間にとっての使いやすさを表す「UX」になぞらえたもので、AIが目的に合ったWebサイトやソフトウエアを探し当て、その機能を正しく操作できるかに着目する。"
+  },
+  {
+   "title": "【Hothotレビュー】約95万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測",
+   "link": "https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html",
+   "feedName": "PC Watch",
+   "lang": "ja",
+   "date": "2026-12-06T21:27:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "【笠原一輝のユビキタス情報局】AWSのGPUキラー新製品「Trainium3SR」と「Trainium4」の正体",
+   "link": "https://pc.watch.impress.co.jp/docs/column/ubiq/2162222.html",
+   "feedName": "PC Watch",
+   "lang": "ja",
+   "date": "2026-12-06T21:11:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+   "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+   "feedName": "TechCrunch AI",
+   "lang": "en",
+   "date": "2026-12-06T21:03:40.000Z",
+   "excerpt": "This was probably inevitable."
+  },
+  {
+   "title": "「Claude」を使って2時間でカスタム業務アプリを構築する方法",
+   "link": "https://japan.zdnet.com/article/35255653/",
+   "feedName": "ZDNET Japan",
+   "lang": "ja",
+   "date": "2026-12-06T21:00:00.000Z",
+   "excerpt": "ClaudeはカスタムのArtifactsをデスクトップアプリに変換できるようになった。米ZDNET記者が検証したところ、重要な制限事項と驚くべき能力を発見している。"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "feedName": "TechCrunch AI",
+   "lang": "en",
+   "date": "2026-12-06T20:29:22.000Z",
+   "excerpt": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia."
+  },
+  {
+   "title": "NSA weighing restrictions on AI-powered cryptography work",
+   "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-06T20:29:13.000Z",
+   "excerpt": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 122 # Comments: 92"
+  },
+  {
+   "title": "Learnings from running an LLM honeypot network",
+   "link": "https://vectoral.com/blog/llm-honeypot-network",
+   "feedName": "Hacker News",
+   "lang": "en",
+   "date": "2026-12-06T20:02:17.000Z",
+   "excerpt": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 71 # Comments: 12"
+  },
+  {
+   "title": "Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+   "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-06T20:00:00.000Z",
+   "excerpt": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存されるのか、なぜ外部から見つかるのか、そして今できる対策を整理する。"
+  },
+  {
+   "title": "学習支援アプリ作成の下準備、OllamaやFlaskを導入しよう",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03812/110200001/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T20:00:00.000Z",
+   "excerpt": "パソコンのローカル環境でLLM（大規模言語モデル）を動かす「ローカルLLM」を組み込むことで、ローカルLLMがテスト問題を無限に生成できる「学習支援アプリ」の作り方を解説します。"
+  },
+  {
+   "title": "AIで文字の認識精度を高めた「AI OCR」、文脈の考慮や特定項目の抽出も",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/01679/110400311/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T20:00:00.000Z",
+   "excerpt": "OCR（Optical Character Recognition：光学文字認識）にAIを組み合わせ、認識精度や機能を高めた技術。従来のOCRが苦手だった手書き文字の読み取り精度が向上し、文脈を考慮した文字認識も可能になる。"
+  },
+  {
+   "title": "DXは辛気臭い業務改革より攻めの方が簡単、立てこもるIT部員を引きずり出せ",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00148/112500465/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T20:00:00.000Z",
+   "excerpt": "攻めのDX（デジタルトランスフォーメーション）と守りのDXのうち、どちらが簡単か分かるだろうか。私も勘違いしていたが、実は攻めのDXの方が圧倒的に簡単なのだ。これはAX（AIトランスフォーメーション）でも同じ。つまり、業務改革は難易度マックスだが、新ビジネス創出はさほど難しくないのだ。"
+  },
+  {
+   "title": "「トング仮説」は本当か、フィジカルAIに最適なロボットハンド考察",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00138/120302158/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T20:00:00.000Z",
+   "excerpt": "フィジカルAIで動くロボットの手は、何本指がいいのか。従来のルールベースで制御する産業用ロボットでは、2本指のグリッパーが主流だ。では、制御がフィジカルAIに変わっても、同じなのだろうか。取材を進めるうちに、「何を重視するか」で選択する指の数が分かってきた。比較表でまとめつつ、AIロボットに最適な多指ハンドを考察する。"
+  },
+  {
+   "title": "中国車メーカーのヒューマノイド開発加速、小鵬が27年に接客で 1500の触覚",
+   "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03367/120100054/",
+   "feedName": "日経クロステック",
+   "lang": "ja",
+   "date": "2026-12-06T20:00:00.000Z",
+   "excerpt": "中国シャオペンが新しいヒューマノイドロボットを公開した。E2E自動運転と同じAI基盤や自社開発のAI半導体を搭載する。"
+  },
+  {
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "feedName": "The Verge AI",
+   "lang": "en",
+   "date": "2026-12-06T19:11:59.000Z",
+   "excerpt": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a \"legacy approach to software.\" … Read the full story at The Verge."
+  },
+  {
+   "title": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+   "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T17:34:57.000Z",
+   "excerpt": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder."
+  },
+  {
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "feedName": "The Verge AI",
+   "lang": "en",
+   "date": "2026-12-06T16:21:15.000Z",
+   "excerpt": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move, Universal Music Group's Chief Digital Officer Michael Nash, said that \"YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool w … Read the full story at The Verge."
+  },
+  {
+   "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+   "link": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+   "feedName": "Publickey",
+   "lang": "ja",
+   "date": "2026-12-06T15:58:21.000Z",
+   "excerpt": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティングやサーバサイドレンダリング（SSR）、静的サイト生成（SSG）など多数の機能を備えています。 Next.js 16.5では、Rust製のJavaScript/TypeScriptバンドラーであるTurbopackのコンパイルが大幅に高速化さ……"
+  },
+  {
+   "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+   "link": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T15:00:07.000Z",
+   "excerpt": "生成AIによって、ソフトウェア開発は大きく変わり始めています。 コード生成だけでなく、設計、テスト、レビュー、障害解析など、SDLC（Software Development Life Cycle）の多くの工程でAIが利用されるようになりました。 開発効率や品質が向上するのはもちろん重要です。 しかし、本当に大きな変化はそこではないのかもしれません。 AIを使って速くなるのは、開発者だけではないからです。 攻撃者もAIを使えます。 その前提に立つと、これからのセキュリティ設計では「脆弱性を作りこまないこと」だけでなく、 脆弱性が見つかり、攻撃が始まっても生き残れること まで考えてシステム..."
+  },
+  {
+   "title": "Less news coverage pushed Claude users to seek more voting guidance",
+   "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T14:01:43.000Z",
+   "excerpt": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder."
+  },
+  {
+   "title": "週刊 ローカルLLM＆AIコーディングツール更新まとめ（11/28〜12/4）",
+   "link": "https://zenn.dev/girigiri_se/articles/09a44d1a0b7cc0",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T14:00:06.000Z",
+   "excerpt": "Open WebUI と Ollama を使い始めた自分が、毎週の更新を整理して、自分の環境で試した記録です。 今週は Ollama に2つの正式版が出ました。一方で、Open WebUI と Cline は正式なリリースがありませんでした。 対象期間は 2026年11月28日（土）〜12月4日（金）（日本時間）です。 Ollama 0.40.20 / 0.40.21：Gemma 4 のツール呼び出しが失敗したときの扱いを修正。/api/show にコンテキスト長と複数ライセンスの項目が追加 Claude Code 2.1.333〜2.1.336：--allowedTools と --t..."
+  },
+  {
+   "title": "人が誰も想像できない革新的な創造性をAIが生んだら、私たちは幸せになれるのか",
+   "link": "https://zenn.dev/syoshida07/articles/1b48287134a1cd",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T13:42:46.000Z",
+   "excerpt": "ここに6枚の絵があります。 AIが描いたものと、人間が描いたものが混ざっていますが、どれがAIか直感で選んでみてください・・・・ ChatGPT、Claude、Gemini、Copilot etcなど代表的なAIに、AIで描かれたのはどれかと尋ねてみました、AIなら癖を見抜けるのではないか・・そう期待したのですが、結果は、どのAIも100%正解することはできませんでした。 AIを作りを使いこなしているはずのAI自身でさえ完全には見分けられない、ということは私たち人間の直感はなおさら当てにならない、ということになります。 そしてもう一つ気になることがあります、見分けられないのなら、私たちは..."
+  },
+  {
+   "title": "Gemini Decision 1に人生オワタ2、右ジャンプばかり",
+   "link": "https://zenn.dev/acntechjp/articles/zenn-gemini-decision1-owata2",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T13:22:39.000Z",
+   "excerpt": "確率だけを返す Gemini Decision 1 に、ゲーム画面を見せて『人生オワタの大冒険2』の最初の穴を越えさせた。答えを待つ間もゲームが進む条件で、向こう岸に渡れたのは40回中2回だった。事前に決めた比べる相手(右優先のルール)は0回で、偶然の差と区別できなかった 答えを待つ間もゲームが進む条件で画面だけを渡すと、Decision 1 の答えは187回すべて「右ジャンプ」だった。そこで、モデルなしで右ジャンプを繰り返すだけの対照を後から足すと、40回中14回渡れた。答えが返るまでゲームを止めると、Decision 1 は20回すべてで、この繰り返しと同じ結果になった 足場に乗れた..."
+  },
+  {
+   "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+   "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T13:00:23.000Z",
+   "excerpt": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as having an \"unhurried nature.\" The article Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it appeared first on The Decoder."
+  },
+  {
+   "title": "12月の済み表は第2週の出口を1行で閉じる — 入口で割り振った箱を週の終わりに済みの数へ写す形",
+   "link": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-2shu-deguchi-1gyou",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T12:49:16.000Z",
+   "excerpt": "済み表（12月）は、月頭に受け取った初期値を第1週の入口と第1週の出口の2行で1週回し、第2週の入口では出口から写した残りの数を受け取りました。入口で割り振った箱は、週の間では済みの数へ写りません。今日は、その割り振りを週末に済みの数へ閉じる形 — 第2週の出口の1行を定めます。 第2週の出口は、入口の1行の下から始めます。週の終わりに出すのは出口の1行だけです。 決まりは1つにします。 第2週で閉じるのは出口の1行だけです。入口の1行も月次の欄も、出口の隣では開き返しません 出口の行の上は第2週の入口、その元は第1週の出口から写した残りの数です。12月の数が済みの数と混ざらないのは、中..."
+  },
+  {
+   "title": "段は飛ばせても、チェックは飛ばせない：AI エージェントの倍率の階段を現場に落とす",
+   "link": "https://zenn.dev/idaeo_ainews/articles/addy-ambition-checks-ladder",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T11:41:20.000Z",
+   "excerpt": "Addy Osmani 氏が 2026 年 12 月 2 日に X で公開した記事「Your Ambition is your Agent's Bottleneck.」を読みました。本記事は、IDAEO がその記事を翻案して解説するものです。Addy Osmani 氏本人が書いたものではありません。原文は末尾のリンクから読めます。ここでは原文から、設計と検証に関わる「倍率の階段」と「先に『良い』を書く」を取り上げます。 原文は、AI エージェントで仕事を何倍にするかを階段で説明します。段ごとに、詰まる場所が違います。 2x：道具で詰まる 5x：手順で詰まる 10x：検証（verifica..."
+  },
+  {
+   "title": "介護の年末の利用料とご家族への請求、AIはどこまで任せられますか？ — 請求の1行で決める",
+   "link": "https://zenn.dev/satoshimizuhara/articles/ai-agent-care-newyear-billing-receipt",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T11:33:15.000Z",
+   "excerpt": "昨日は、12月の年末の在庫と備品の締めの下ごしらえの仕事で、介護の現場に寄せて読む44回目を書いた。本稿はその45回目で、昨日予告した通り、同じ介護の現場に12月の年末の利用料の締めとご家族への請求の下ごしらえの仕事を置く。昨日の1階の事務室の隣の備品庫と各棟の棚の上の在庫の1行と発注の1通の仕事は44回目に置いた。本稿で置くのは、その奥の、1階の事務室の請求台帳の上で12月分を締め直す年末の利用料の締めとご家族への請求の段取りの仕事、当月の実績と算定と上限の重みで載せ先と繰り越しを決める請求の1行と領収の1枚の仕事だ。12月下旬の利用料の締めの日程表の下書き（12月下旬の各棟の順）、利..."
+  },
+  {
+   "title": "GASで生成AIのAPIを呼ぶ鍵をスクリプト プロパティに置いたら、誰から見えるのかを数える",
+   "link": "https://zenn.dev/rakuwork_kobo/articles/gas-ai-api-key-script-properties-editors",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T11:26:45.000Z",
+   "excerpt": "スプレッドシートの GAS から生成AIの API を呼ぶとき、鍵をコードに直書きせず、スクリプト プロパティに置くのは定番です。ただ、これで隠れるのは「コードだけを見た人」からです。表の編集者からは隠れません。 公式の説明でどこまで見えるかを並べ、Claude の Messages API を呼ぶ短いコードと、共有の一覧から「鍵を読める人」を数える点検の関数を載せます。例のアドレスは架空です。コードは工房の模擬環境でだけ動かしていて、本物の API と Google では流していません。確かめた範囲は最後の節に書きました。 Apps Script のガイドでは、スクリプト プロパティは..."
+  },
+  {
+   "title": "AI models may be building Plato's vision of one shared factual world",
+   "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T11:10:17.000Z",
+   "excerpt": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the models tested share a compact, universal space for knowledge. The article AI models may be building Plato's vision of one shared factual world appeared first on The Decoder."
+  },
+  {
+   "title": "Excelの月次の数値でAIに任せるのは注釈の下書きまで — 増減の理由は人間が確める",
+   "link": "https://zenn.dev/yoshitokinosita/articles/0066-excel-ai-hendou-chuushaku",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T11:02:48.000Z",
+   "excerpt": "前回の年末の通し点検の段では、複数の帳に散る締め工程の残を、1枚の点検の雛形に集めて置く位置にしました。今回は席を、締めのあとに仕上げる数値の帳に替えます。12月は年内の締めと翌年の前準備が同じ週に重なるため、数値の帳は日をまたいで差し替えが起き、前月比の跳ねが科目や取引先の行で目につく月です。帳を読む側の人が知りたいのは、跳ねた行の数字そのものより、行の横に添えられた理由の一言です。添え忘れは提出の後に初めて見つかって、書き直しは報告の締切を詰めます。この回では、変動の大きい行を拾わせ、行ごとの注釈の案を下書きさせる段を扱います。 注釈の下書きは、数値を作る段でも、帳の形を整える段でも..."
+  },
+  {
+   "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+   "link": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T09:57:43.000Z",
+   "excerpt": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up appeared first on The Decoder."
+  },
+  {
+   "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "feedName": "The Decoder",
+   "lang": "en",
+   "date": "2026-12-06T09:47:05.000Z",
+   "excerpt": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The article A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web appeared first on The Decoder."
+  },
+  {
+   "title": "画像生成AIのUIデザイン案を、伸縮するWeb UIの部品にする",
+   "link": "https://zenn.dev/megrou/articles/bar-tab-roulette-mockup-to-webapp",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T09:04:40.000Z",
+   "excerpt": "開発の背景と、この開発から生まれた問題意識は、本編「AIで英語UIを作ったら、翻訳よりも難しい問題に直面した」に書いた。 ChatGPT に「この画面を格好良くしたい」と頼んで返ってきたデザイン案が、次の画像だ。 当初は、この画像から部品を切り出して使うつもりだった。しかし、次の 4 つの理由でやめた。 部品を 1 つずつ、文字の入っていない画像として描き直してもらった。文字はすべて HTML のテキストとして上に載せる。文言を変えても画像を作り直す必要がなく、読み上げにも対応できる。 部品ごとに、CSS でどう使い、どう伸び縮みさせるかを先に決めた。 部品を頼むプロンプトでは、見た目の..."
+  },
+  {
+   "title": "AIで英語UIを作ったら、翻訳よりも難しい問題に直面した",
+   "link": "https://zenn.dev/megrou/articles/ai-era-indie-dev-01-english-ui",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T09:04:40.000Z",
+   "excerpt": "以前、BABYMETALのグッズに「FOX SIGN」ルーレット栓抜きというものがあった。 「FOX SIGN」ルーレット栓抜き | BABYMETAL | A!SMART これをきっかけに、飲み会で誰が酒代を払うかを決める、ちょっとしたWebアプリを作った。 ゲームの仕組みは至って単純だ。参加者の名前を登録し、栓抜きを回す。止まった先にいる人が酒代を払う。それだけのゲームである。 今回、このミニゲームのUIを全面的に刷新することにした。 せっかく作り直すのであれば、20世紀のアメリカの酒場をイメージしたデザインにしてみたい。そして、この遊びの文化的背景を尊重するという意味でも、UIの言..."
+  },
+  {
+   "title": "生成AIの指示文は「使った回数」と「直した回数」の2つだけ数えて直す",
+   "link": "https://zenn.dev/takahkok0812/articles/babf28652acdaf",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T06:53:38.000Z",
+   "excerpt": "職場で使い始めた指示文（プロンプト）は、感想を集めても直す場所が分かりません。 数えるのは「使った回数」と「結果を手で直した回数」の2つだけで足ります。 直した回数が多い指示文は、直した箇所を3つ集めてから1か所ずつ直します。使った回数が少ない指示文は、指示文ではなく使い方メモを見直します。 前回は、使い方メモを「どこに貼る・どこを見る・誰に聞く」の3項目で書く話をしました。今回は、生成AIを定着させる最初の1か月の4週目、使い始めた指示文を直す段階の話です。 使い始めて1週間たったころに「使ってみてどうでしたか」と聞くと、返ってくるのは「便利でした」「ちょっと微妙でした」のような感想で..."
+  },
+  {
+   "title": "組織で AI を導入するときの統制の考え方",
+   "link": "https://zenn.dev/orcado_tsubasa/articles/ai-governance-preventive-detective-controls",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T06:47:18.000Z",
+   "excerpt": "AI の利用ルールを作っても、それだけでは、ルールが守られているかどうかは分かりません。ルールを守ってもらうには、ルールに沿った使い方しかできないようにする仕組みと、ルールから外れた使い方に気づく仕組みが要ります。 この記事では、内部統制で使われる「予防的統制」と「発見的統制」の考え方に沿って、AI の導入で使える管理者向けの設定を整理します。そのうえで、設定と記録では防げないところを、ガイドラインと研修でどう補うかを書きます。 設定で防ぎ、記録で見つけ、それでも残るところを教育で補う、という 3 つの層で考えると、何から手を付けるかを決めやすくなります。 社内で何を決めるかは、以前の記..."
+  },
+  {
+   "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告 開発企業に3つの要請",
+   "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+   "feedName": "ITmedia AI+",
+   "lang": "ja",
+   "date": "2026-12-06T06:38:32.000Z",
+   "excerpt": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。"
+  },
+  {
+   "title": "Gemini・ChatGPT・Claudeのプロンプト書式を公式ガイドから比較する",
+   "link": "https://zenn.dev/taiyaki_sec9/articles/04b5e860e4d363",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T06:37:14.000Z",
+   "excerpt": "生成AIに指示を与える際，MarkdownやXML，JSONなど，さまざまな書式が使用されている． しかし，どのような書式が各生成AIで推奨されているのか，具体的にどのような構造でプロンプトを記述すればよいのかは，意外と知られていない． そこで今回は，Google，OpenAI，Anthropicの公式ドキュメントを基に，プロンプトの書式について整理する． 各社の公式ドキュメントでは，以下のようなプロンプトの記述方法が紹介されている． 共通しているのは，指示・背景・入力データなどを明確に分離することである． 本記事は，各社の公式API向けドキュメントを基に整理したものである．書式別の回答..."
+  },
+  {
+   "title": "フロントエンドカンファレンス東京2026に参加しました",
+   "link": "https://zenn.dev/tk_1/articles/b4fd8c33703055",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T06:32:47.000Z",
+   "excerpt": "12月5日、渋谷のAbema Towersで開催されたフロントエンドカンファレンス東京2026に参加しました。 会場。ダルマのデザインがいい！！ 先週のハッカソンに続いて、2週連続の外部イベントでした。 今年はReact Tokyo フェス 2026とHono Conference in Tokyo 2026にも参加していて、フロントエンド系のイベントはReact Tokyo フェスに続いて2回目です。 今回、特に印象に残ったのは、仕事で何を生み出すかを問い直す本田雅人さんの話と、動画編集アプリを題材にしたAmagiさんの話です。2つの登壇を聞いて、AIで作りやすくなった今、自分は技術と..."
+  },
+  {
+   "title": "Jasperの料金、日本語の記事はいまだに$39と言う — 2026年の公式は$69",
+   "link": "https://zenn.dev/ai_saasradar/articles/f9f8b1e2af0874",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T06:27:36.000Z",
+   "excerpt": "見積もりを出す前に、AIライティングツールの相場を確認しようとして、日本語の比較記事を3本開いた。Jasperの月額は、記事によって$39、$49、$69と書いてあった。念のため公式サイトを開くと$69で、$39のプランはもう残っていない。 同じ会社の同じサービスについて、3つの数字が同時に出回っている状態です。この記事では、その食い違いがどこから来たのかを公式ページの記録でたどり、2026年の$69で何が付くのか、同じ人数で使ったときに他のツールとどう並ぶのかを、料金だけで比べます。 先に結論を3行で書きます。 2026年12月6日時点の公式料金は、Pro が1席あたり月$69、年払い..."
+  },
+  {
+   "title": "CoCo Automationsで月次コスト管理レポートを自動配信してみた",
+   "link": "https://zenn.dev/acntechjp/articles/27329d9f2589d9",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T06:00:05.000Z",
+   "excerpt": "こんにちは。アクセンチュアで Snowflake を中心にデータ・AI基盤の構築・活用支援をしている、Snowflake Partner Champion FY26 に任命されたハマノ です。 今回、「Snowflake Partner Champion Program アドベントカレンダー 2026」の取り組みに参加して、この記事を書いています。6日目です。 こうやって記事を通じて知見を共有し合える横のつながりがパートナー同士でできるのは、いいことですよね。 さて本題です。 Snowflake の Cortex Code（CoCo）Automations を使って、 「毎月月初に、先月..."
+  },
+  {
+   "title": "[AI エージェントシリーズ] 検索順位の次は、AIの推薦枠――エージェントは広告経済をどう組み替えるか（第1回）",
+   "link": "https://zenn.dev/mstmt/articles/2026-12-03-ai-agent-series-1",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T05:32:07.000Z",
+   "excerpt": "本稿は LinkedIn に掲載していた記事の内容の転載である。 元記事は こちら 生成AIに携わるソフトウェアエンジニアとして私が注目するのは、AIが検索を速くすることだけではない。利用者が何を知り、何を比較し、どの事業者へたどり着くのかを決めてきた「発見の接点」が、検索エンジンやSNSから個人のAIエージェントへ移り始める可能性である。 従来、企業が顧客に見つけてもらうには、検索結果の順位、広告枠、比較サイト、メディアの記事、SNSの推薦フィードなど複数の入口を通る必要があった。利用者は候補を開き、サイトを移動し、口コミを読み、広告や編集記事に接触しながら自分で比較した。検索エンジン..."
+  },
+  {
+   "title": "ChatGPTとNereoをMCPで接続してみた ― 音声会話でAI動画を制作する",
+   "link": "https://zenn.dev/keita2399/articles/chatgpt-nereo-mcp-voice-video",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T05:14:09.000Z",
+   "excerpt": "最近、私が取り組んでいるのは、AIとの音声会話を起点とした作業環境の構築です。 キーボードから指示を入力するのではなく、AIと会話しながら作業を進める。「ナイトライダー」のKITTのような存在を、現在の技術で実現できないかと考えています。 そんな中、これまで公開してきた技術記事をきっかけに、AIコンテンツ生成サービス「Nereo」からパートナープログラムへのお誘いをいただきました。 NereoはMCPに対応しており、ChatGPTから直接画像や動画を生成できます。早速、実験してみることにしました。 【PR】本記事はNereoのパートナープログラムに参加して制作した記事です。Nereoから..."
+  },
+  {
+   "title": "Vercelが「AI SDK 7.1」を公開、実行中エージェントへの介入やバッチ処理に対応",
+   "link": "https://codezine.jp/article/detail/30588",
+   "feedName": "CodeZine",
+   "lang": "ja",
+   "date": "2026-12-06T04:00:00.000Z",
+   "excerpt": ""
+  },
+  {
+   "title": "なぜAIは添付ファイルを無視するような設計になっているのか ― AI開発の「思考の設計」",
+   "link": "https://zenn.dev/tosh1000950/articles/c1ea3ab3ba1561",
+   "feedName": "Zenn 生成AI",
+   "lang": "ja",
+   "date": "2026-12-06T03:56:51.000Z",
+   "excerpt": "前編では、動画生成AIのGoogle Flowに画像を添付したのに画像がまるごと無視され、テキストだけから別の動画が生成された話を書いた。結論は「これはバグではなく、破綻率・計算コスト・利用者の離脱率とのトレードオフとして意図的にそう設計され、許容されているもの」だった。 では、なぜ頭の良いエンジニアたちが、添付ファイルを無視するような設計を良しとしているのか。この記事ではその掘り下げを書く。素材は、生成AI（Gemini）との対話記録と公開情報の整理である。 ▶ 前編：「Google Flowで添付画像が無視されるのはなぜか ― 画像を「起点」に固定するための注意点」 AIに「考えなく..."
   },
   {
    "title": "HTC、小型AI端末「VIVEE」を日本などで発売 1万9900円",
@@ -650,374 +1196,6 @@
    "lang": "ja",
    "date": "2026-12-06T00:50:00.000Z",
    "excerpt": "YouTubeは12月4日、曲全体をAIで生成した楽曲を、音楽の定額サービスの収益分配から外し始めたと発表した。利用者が支払う料金のうち、音楽を制作するアーティストに届く分を増やす狙いだ。"
-  },
-  {
-   "title": "AIに任せても理解を手放さない：新人エンジニアが工夫している3つのこと",
-   "link": "https://qiita.com/Naru-1028/items/ea88345157025c8aed3f",
-   "feedName": "Qiita 生成AI",
-   "lang": "ja",
-   "date": "2026-12-06T00:07:58.000Z",
-   "excerpt": "はじめに この記事はリンクアンドモチベーション Advent Calendar 2026 の6日目の記事です。 2026年に新卒で入社した、エンジニア1年目の日比野です。業務では Claude Code に実装を手伝ってもらいながら、チケットを進めています。 AI に任せ..."
-  },
-  {
-   "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
-   "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-06T00:00:00.000Z",
-   "excerpt": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。 続きを読む..."
-  },
-  {
-   "title": "OpenAI「dots」の開放とエージェント分散化への不安",
-   "link": "https://www.watch.impress.co.jp/docs/topic/watchplus/2161795.html",
-   "feedName": "Impress Watch",
-   "lang": "ja",
-   "date": "2026-12-06T00:00:00.000Z",
-   "excerpt": "Impress Watchニュースレターに掲載した記事です。ニュースレターは無料で、毎週編集部員が会員向けのコラムなどをお送りしています。登録はこちらから。"
-  },
-  {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "feedName": "Simon Willison",
-   "lang": "en",
-   "date": "2026-12-05T23:57:34.000Z",
-   "excerpt": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself. I've also updated the datasette.io homepage to show the advent calendar: Tags: sqlite , youtube , ai , datasette , generative-ai , llms , datasette-agent , datasette-charts"
-  },
-  {
-   "title": "datasette-llm 0.2a0",
-   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "feedName": "Simon Willison",
-   "lang": "en",
-   "date": "2026-12-05T23:12:52.000Z",
-   "excerpt": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key here Previously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH . Tags: llm , datasette , generative-ai , datasette-agent , ai , llms"
-  },
-  {
-   "title": "米国家安全保障局による耐量子暗号に関する緊急警告--わかりやすく解説",
-   "link": "https://japan.zdnet.com/article/35255890/",
-   "feedName": "ZDNET Japan",
-   "lang": "ja",
-   "date": "2026-12-05T22:00:00.000Z",
-   "excerpt": "米国家安全保障局（NSA）は、ポスト量子暗号化への即時移行を求めている。近年のAIの発見は、その理由を説明するのに役立つと同時に、現在の暗号化技術がどれだけ長く通用するのかという、厄介な疑問を提起している。"
-  },
-  {
-   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-   "feedName": "Hacker News",
-   "lang": "en",
-   "date": "2026-12-05T21:20:56.000Z",
-   "excerpt": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 154 # Comments: 50"
-  },
-  {
-   "title": "All-Attention Transformer",
-   "link": "https://arxiv.org/abs/1907.01470",
-   "feedName": "Hacker News",
-   "lang": "en",
-   "date": "2026-12-05T20:52:00.000Z",
-   "excerpt": "Article URL: https://arxiv.org/abs/1907.01470 Comments URL: https://news.ycombinator.com/item?id=50777717 Points: 30 # Comments: 8"
-  },
-  {
-   "title": "Anthropic is not living up to its ideals",
-   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-   "feedName": "Hacker News",
-   "lang": "en",
-   "date": "2026-12-05T20:43:01.000Z",
-   "excerpt": "Article URL: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals Comments URL: https://news.ycombinator.com/item?id=50777628 Points: 272 # Comments: 182"
-  },
-  {
-   "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-   "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T20:00:14.000Z",
-   "excerpt": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder."
-  },
-  {
-   "title": "DeepSeek Harness (dsh) で DeepSeek V4 を55%オフで使う設定",
-   "link": "https://zenn.dev/sunsiyuan/articles/deepseek-harness-provider",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T17:42:51.000Z",
-   "excerpt": "この記事で使っている HaryAI は筆者が運営しているサービスです。 この設定は OpenAI Chat Completions 互換のカスタムプロバイダーなので、DeepSeek の公式 API キーを持っているなら base URL とキーを公式のものに差し替えるだけでそのまま使えます。 DeepSeek Harness（dsh）は DeepSeek 自身が配っているエージェントで、Web UI とデスクトップアプリの両方で動きます。Settings に HaryAI を一度追加するだけで、DeepSeek V4 を公式価格の55%オフで動かせます。 dsh で選べる DeepSe..."
-  },
-  {
-   "title": "Claude Code の Stop フックで、承認したのに実行していない作業に気づいた —— 受信箱は空だった",
-   "link": "https://zenn.dev/ai_shihan/articles/7c7ef5e035fe17",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T17:36:31.000Z",
-   "excerpt": "AI の席に「承認された」という知らせが届くことだけを頼りにすると、届かなかった時に作業が止まったままになります。 席が返答を終える時に、承認の一覧の側から「GO 済みで閉じていない物」を調べると、知らせの道と別の場所で気づけます。 私の環境では、Claude Code の Stop フックがこの役をしました。 私は X などの発信を Claude Code の席に任せています。判断が要る件は、席や別の席が「判断のカード」を積み、私がボードで選びます。選ぶと、実行する席へ知らせが届く作りです。 12月4日の夕方、X の運用についてのカード 5 枚に GO を押したのは私です。 そのあとの..."
-  },
-  {
-   "title": "なぜ、頭が悪い人が賢いAIを使うとおかしな文章が生成できるのか？",
-   "link": "https://zenn.dev/pdfractal/articles/fe8b93c4e8a4c5",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T16:42:35.000Z",
-   "excerpt": "AIの発達によって、専門知識を持たない人でも、高度な専門用語や具体的な数値を用いた文章を書けるようになりました。しかし、AIが高度な知識を持っているにもかかわらず、それを利用して生成された文章が、全体として極めて非論理的な内容になっていることがあります。しかも、個々の記述は相当に正確であるため、従来の粗雑な文章よりも誤りを見抜くことが困難です。 この現象を理解するためには、AIの知能だけでなく、AIを利用する人間の認知能力と知的誠実性に着目する必要があります。本稿でいう「頭が悪い」とは、対象分野の知識を適切に理解し、知識間の関係を検証する能力が不足していることを指します。問題が深刻になる..."
-  },
-  {
-   "title": "【アドベントカレンダー5日目】余っていたClaude APIを使って、生き物が実際にそこで生きていることが想像できる架空の宇宙を作った話",
-   "link": "https://zenn.dev/kamijoharuto/articles/advent-2026-worldbuilding-universe",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T16:41:23.000Z",
-   "excerpt": "みなさん、こんにちは、長岡技術科学大学修士1年のはるじょーと申します！ 今日はアドカレ5日目で、合計15本になる予定です。毎日ネタ探しとネタ作りを無限ループしつつ、ブログも書かなきゃの状態なので、日常をブログに支配されてきています。これを機に、ブログを起点に生活してみるのも悪くないかなとちょっと思いはじめてきました。 皆さん、ゲームの設定資料集とか好きですか？自分は生き物の図鑑がとても好きで、ゲームの設定資料集はそれに似ていると感じるので、読み物として面白いなぁと思いながらその世界に浸っています。 読み手として楽しんでいるコンテンツって、作りたくなりますよね。試しにゲームや物語の設定をL..."
-  },
-  {
-   "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-   "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T16:07:52.000Z",
-   "excerpt": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder."
-  },
-  {
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "link": "https://mistral.ai/products/vibe/",
-   "feedName": "Hacker News",
-   "lang": "en",
-   "date": "2026-12-05T15:38:36.000Z",
-   "excerpt": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 324 # Comments: 119"
-  },
-  {
-   "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T15:36:48.000Z",
-   "excerpt": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response. The article Doordash confirms hackers used AI tools to breach customer data across four countries appeared first on The Decoder."
-  },
-  {
-   "title": "Built with Claude Japan 2026で審査員特別賞を受賞したので、AI開発の実践知を技術書にまとめました",
-   "link": "https://zenn.dev/takashishibata/articles/2178f12a2e109e",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T15:05:19.000Z",
-   "excerpt": "2026年11月、応募者5,500人超のハッカソン「Built with Claude: Japan 2026」に参加し、審査員特別賞を受賞しました。 Built with Claude: Japan 2026にて審査員特別賞を受賞 今回の受賞を一つの節目として、これまでのハッカソンで培ってきた実践知を技術書にまとめました。 ハッカソンを通じて感じたのは、AIにコードを書かせる技術だけでなく、AIとともに開発を指揮する技術の重要性です。 AIに賛同ではなく、批判的なレビューを求める 実装前に完成形を可視化し、認識を合わせる 機能の多さではなく、価値を基準に優先順位を決める こうした実践知..."
-  },
-  {
-   "title": "REALITY の社内 AI プラットフォームで、誰でも AI に仕事を頼めるようにするまで",
-   "link": "https://zenn.dev/reality_tech/articles/d03601dfcf6a0c",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T15:00:05.000Z",
-   "excerpt": "この記事は REALITY Advent Calendar 2026 の6日目の記事です。 昨日は @haru_9949 による「TestFlight・SandboxでStoreKitのサブスクを検証・初回リリースする際の注意点」でした。 REALITY でサーバーエンジニアをしている、あさだです。 社内向けに、ブラウザと Slack から使える AI プラットフォームを作っています。 REALITY では生成 AI の社内ガイドラインを決めていて、Vertex AI を経由すれば、社員は自分の社内アカウントで Claude Code などの AI ツールを業務に使えるようになっています..."
-  },
-  {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "feedName": "The Verge AI",
-   "lang": "en",
-   "date": "2026-12-05T15:00:00.000Z",
-   "excerpt": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software. As Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene. Of course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concer"
-  },
-  {
-   "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
-   "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T14:01:59.000Z",
-   "excerpt": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for AI. The article YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists appeared first on The Decoder."
-  },
-  {
-   "title": "お題の伝え方3通りでAIが作るゲームを各1本採点：先に固定した評価表とseed 3通りの自動テスト",
-   "link": "https://zenn.dev/localai_lab/articles/a779c339a7015f",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T13:55:56.000Z",
-   "excerpt": "部隊が自動で前進・射撃し、左右どちらのゲートを通るかで人数が変わる縦進行のブラウザゲームを、同じAIに頼みました。お題は文章だけ（P1）、仕様書（P2）、文章＋見本画面（P3）の3通りで、各1本を100点で採点しています。 評価表と自動テストの組み方、点の読み方が中心です。画面や各版の講評はサイトの記事にあります（リンクは記事の最後にあります）。 合計は仕様書のP2が86点、文章だけのP1が85点で、差は1点。 端寄せ・文字どおりは、入力位置の読み方（後述） REFは最小限の絵で自動テストを満たすように作った手本で、お題の比較には入れない お題の伝え方の差は型・端末・その和で判定し、10..."
-  },
-  {
-   "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
-   "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T13:32:45.000Z",
-   "excerpt": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder."
-  },
-  {
-   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-   "link": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T13:10:04.000Z",
-   "excerpt": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder."
-  },
-  {
-   "title": "12月の済み表は第2週の入口を1行で開ける — 出口で閉じた残りの数を週のはじめに写す形",
-   "link": "https://zenn.dev/yukihayama/articles/eigyou-ai-geppo-2shu-iriguchi-1gyou",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T12:55:20.000Z",
-   "excerpt": "済み表（12月）は、月頭に受け取った初期値の下に入口の1行を出して第1週に入り、週末に出口の1行で済みの数へ閉じました。出口で閉じたとき、割り振った箱のうち済まなかった箱は残りの数として残っています。今日は、その残りの数を週のはじめに受け取る形 — 第2週の入口の1行を定めます。 第2週の入口は、第1週の出口の行の下から始めます。週のはじめに出すのは入口の1行だけです。 決まりは1つにします。 第2週で開くのは入口の1行だけです。第1週の出口の行も初期値の欄も、入口の隣では開き返しません 入口の行の上は第1週の出口、その元は月頭に月次の下段から写した初期値です。12月の数が済みの数と混ざ..."
-  },
-  {
-   "title": "DeNA「AI社員」の社内規則、書き忘れがちな4つの境界",
-   "link": "https://zenn.dev/dekita/articles/dena-ai-employee-overtime-token-budget",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T12:09:46.000Z",
-   "excerpt": "DeNAは2026年11月20日、AIエージェントを組織の一員として配属・育成できる「AI社員 by DeNA」を外部企業向けに発表しました。社内では30名のAI社員が購買、インフラ、IT品質管理、営業などの部門で稼働しており、会計システムの開発・保守チームでは8営業日で52.6時間分の業務を担いました。11月から事前登録を開始し、料金は初期費用と従量課金を含む月額制です。 AIをチャットボットではなく「社員」として受け入れる場合、技術仕様だけでなく社内規則の書き方が問われます。本稿は、日本の現場が規則に書き忘れがちな4つの境界を整理します。 AI社員は個人に紐づかない固有のアカウントを..."
-  },
-  {
-   "title": "Excelの年末の通し点検でAIに任せるのは雛形の作りまで — 未了の印は人間が振る",
-   "link": "https://zenn.dev/yoshitokinosita/articles/0065-excel-ai-nenmatsu-checklist",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T11:01:42.000Z",
-   "excerpt": "前回の入金の消込の段では、請求の行と入金の行を1枚の器で照らし、差の行の位置の決めを人間の段に残して閉じました。今回は席を締め全体の通しの点検に替えます。12月は年の閉じの月で、翌年の帳の切り替えと年内の締めが同じ週に重なり、工程の順番が前倒しになったり、日をまたいで回り直したりの現場が増えます。締めの指示は口伝と複数の帳に散るため、確かめた項目の残りがどこに置かれているか読み返せないと、年の終わりに残った点検が宙に浮きます。数字そのものより、残った項目を見失わない位置の下ごしらえとして、締め工程に点検の雛形を起こさせます。この回では、締め工程の行に点検の雛形を下書きさせる段を扱います。..."
-  },
-  {
-   "title": "AIにコードを解説してもらうときは、処理を一行ずつ追う",
-   "link": "https://zenn.dev/sinytnk/articles/b177d6a79a0d73",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T11:00:06.000Z",
-   "excerpt": "初出：noteの記事 AIのコード解説を読んで「分かった」と思ったら、別の入力で結果を予想してみます。最初から全部読むより、値が変わる行を一つずつ追うと、自分が迷っている箇所が見えます。 次の関数は、空欄を飛ばし、90以上の値だけを数えます。Pythonの None は、ここでは値が入っていないことを表します。total は、その時点までに条件を満たした件数です。リスト [90, None, 89, 93] を左から順に追います。 None の行では、比較の行まで進みません。「空欄も90と比較する」と考えていたなら、解説を聞き直す箇所はそこです。 今度は「条件を > 90 に変えたら、最..."
-  },
-  {
-   "title": "FDEのフリーランス単価は月75〜100万円台が中心。案件4サイトと正社員求人9件を数えた（2026年12月）",
-   "link": "https://zenn.dev/devoctane/articles/fde-freelance-tanka-2026-12",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T10:50:49.000Z",
-   "excerpt": "FDE（Forward Deployed Engineer）のフリーランス案件の単価は、月75〜100万円台が中心だった。2026年12月5日に案件サイト4つを開いて数えた結果だ。バックエンドエンジニア案件の平均月単価76.9万円（フリーランスボード調べ）と比べると、中心は少し上にある。ただ、100万円を超える案件で役割まで分かるものは要件定義やPM寄りで、実装だけの案件はバックエンドの相場とあまり変わらない。 先に断っておくと、自分にFDEの経験は無い。SESの会社員と自社開発を経て独立したバックエンドエンジニアで、最初の案件は月67万円、1年後に交渉で70万円、2026年6月からは直..."
-  },
-  {
-   "title": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-   "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T10:50:03.000Z",
-   "excerpt": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder."
-  },
-  {
-   "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-   "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T10:29:04.000Z",
-   "excerpt": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder."
-  },
-  {
-   "title": "ChatGPTが出した出典を確かめる方法｜実在チェックと『主張と合っているか』の確認手順",
-   "link": "https://zenn.dev/osk_dougu/articles/49351d0fd58817",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T10:29:04.000Z",
-   "excerpt": "ChatGPTに「根拠になる資料も教えて」と頼むと、論文名や報告書名、URLがきれいに並んだ答えが返ってきます。けれど、その出典が実在するとは限りません。実在する著者名と、実在しない論文タイトルを組み合わせた「それらしい出典」は珍しくありません。 この記事では、AIが出した出典を仕事で使う前に確かめる手順を紹介します。ポイントは2つあります。1つ目は「出典が実在するか」。2つ目は「その出典が、AIの主張を本当に裏付けているか」です。2つ目を飛ばすと、実在する資料なのに主張と無関係、というズレを見落とします。 なお、この記事の作例はすべて架空のものです。実在の制度や論文は登場しません。 出..."
-  },
-  {
-   "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-   "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-   "feedName": "The Decoder",
-   "lang": "en",
-   "date": "2026-12-05T10:12:38.000Z",
-   "excerpt": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder."
-  },
-  {
-   "title": "生成AIを「魔法」と呼ぶのをやめた日",
-   "link": "https://zenn.dev/futuresky/articles/40e5f4492bd6f0",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T10:07:05.000Z",
-   "excerpt": "― 現場で20年コードを書いてきたエンジニアが、いま本当に伝えたいこと こんにちは。 ソフトウェアエンジニアとして、20年ほどものづくりの現場にいます。 業務システム、検索エンジン、機械学習基盤。 いろいろなものを作り、そして同じくらい壊してきました。 ここ数年は、生成AIを使ったプロダクト開発が仕事の中心になっています。 今日は、その現場で僕が見てきた「生成AIの本当の姿」について書いてみます。 少し長くなりますが、お付き合いいただけたら嬉しいです。 「すごい」と「使える」のあいだ 初めて大規模言語モデル（LLM）を触ったとき、正直に言うと震えました。 自然な日本語で質問すると、自然な..."
-  },
-  {
-   "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
-   "link": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
-   "feedName": "GIGAZINE",
-   "lang": "ja",
-   "date": "2026-12-05T09:33:00.000Z",
-   "excerpt": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。 続きを読む..."
-  },
-  {
-   "title": "会議が終わったあとの仕事はAIにお任せ！ 議事録からメール作成までこなせる「Plaud Note Pro Flow Edition」が20％オフ",
-   "link": "https://ascii.jp/elem/000/004/458/4458249/?rss",
-   "feedName": "ASCII.jp",
-   "lang": "ja",
-   "date": "2026-12-05T09:00:00.000Z",
-   "excerpt": "文字起こしや議事録作成に加え、メールやレポートの作成にもAIを活用できる「Plaud Note Pro Flow Edition」が20％オフに。ウェアラブル型の「Plaud NotePin S」もお買い得です。"
-  },
-  {
-   "title": "Verificationだけでなく、AIが間違える前提で信頼性を設計するAI Reliabilityの方がしっくりくる",
-   "link": "https://zenn.dev/r_kaga/articles/722e2756e9229c",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T08:35:07.000Z",
-   "excerpt": "ポエムです！ なぜ個人ならmain直pushでいいのに、チームだと不安なのかという問いから 最近、AIコーディングの議論の中で Verification Engineering（検証エンジニアリング） や、Formal Verification、形式手法 という言葉を目にする機会が増えてきました。 ここでいうVerificationには、静的解析やテスト・レビュー体制を整えてAIがslopを出す前に捕まえるアプローチ（Verification Engineering）から、半導体設計や航空機・OSカーネルのように一度リリースしたらやり直しが効かない世界で重視されてきた数学的な証明（For..."
-  },
-  {
-   "title": "はじめまして、ISZ 仕訳AI です：会計・税務に生成AIを組み込むための6つの設計原則",
-   "link": "https://zenn.dev/shiwake_ai/articles/32aa6c341dc89f",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T08:33:51.000Z",
-   "excerpt": "はじめまして。ISZ 仕訳AI の開発チームです。 ISZ 仕訳AI は、中小企業・個人事業主と税理士・会計事務所のための AI ネイティブ会計・税務申告サービスです。AI と会話しながら、記帳から決算書・申告書の作成、e-Tax・eLTAX の電子申告まで進められます。 この Zenn では、会計・税務という「間違いが許されない領域」に生成 AI をどう組み込むか、その設計思想を中心に書いていきます。最初の記事として、私たちが何を作っていて、何を大事にしているかを紹介します。 まずは 90 秒の紹介動画で、全体の流れをご覧ください。 これまでの会計ソフトは、人が入力することを前提に作ら..."
-  },
-  {
-   "title": "100文字の入力チェックに何ミリ秒かかる？ 日本語の6項目をCPUで判定してみた",
-   "link": "https://zenn.dev/legacytoolsdev/articles/e84d0ef7a4c0b6",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T08:27:49.000Z",
-   "excerpt": "こんにちは、k-wadaです。 問い合わせフォームの送信処理にプライバシーチェックを足すとして、 僕が実装前に知りたいのはこの１つでした。 「送信ボタンを押した人を何秒待たせるか」 僕が作った日本語の分類モデル Safe Privacy Detect で測ったところ、 100文字の入力で中央値は 11.7ミリ秒。 ただ、プロセスを起動して最初の結果が返るまでは 3.7秒。 フォームに組み込むなら、この差のほうが気になる。 暖気が足りていない、、、 入力例は一つだけ。「先月から整形外科に通院しています。」 この一文について知りたいのは、健康情報の有無だけとは限らない。 氏名が含まれるか、ほ..."
-  },
-  {
-   "title": "RTX 5070でメモリ16GBか、RTX 5060でメモリ24GBか。どちらも21万9800円のレノボ「LOQ」",
-   "link": "https://ascii.jp/elem/000/004/458/4458097/?rss",
-   "feedName": "ASCII.jp",
-   "lang": "ja",
-   "date": "2026-12-05T08:00:00.000Z",
-   "excerpt": "レノボのゲーミングノートPC「LOQ」2モデルがAmazonのブラックフライデーセールの対象に。RTX 5070搭載モデルは過去価格248,000円から11％オフ、RTX 5060搭載モデルは参考価格338,800円から35％オフとなり、どちらも219,800円で販売中。前者は17.3型の大画面に16GBメモリ・512GB SSD、後者は15.3型の画面に24GBメモリ・1TB SSDを搭載する。同じ予算でも、GPUの性能を優先するか、メモリやSSDの容量を取るかで選ぶモデルが変わってきそうだ。"
-  },
-  {
-   "title": "生成AIの使い方メモは3項目だけ書く：「どこに貼る・どこを見る・誰に聞く」",
-   "link": "https://zenn.dev/takahkok0812/articles/365823c33a1001",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T06:54:02.000Z",
-   "excerpt": "指示文（プロンプト）を作っても、使い方の説明がないと作った本人しか使いません。 使い方メモに書くのは「どこに何を貼るか」「結果のどこを確かめるか」「困ったら誰に聞くか」の3項目だけで足ります。 長い説明書は読まれません。1画面に収まる量にして、つまずいた場面が出るたびに1行ずつ足します。 前回は、生成AIを職場に定着させる最初の1か月を4週に分けて進める話を書きました。今回は、その3週目で使う「使い方メモ」の書き方を具体的に書きます。 指示文がよくできていても、次のような理由で使われなくなります。 どの画面を開いて、何を貼ればいいのか分からない 出てきた結果をそのまま使っていいのか分から..."
-  },
-  {
-   "title": "記憶のないLLMエージェントを毎時cronで回す — Markdownに処理済み時刻と通知キューを残す",
-   "link": "https://zenn.dev/kenta_goto/articles/llm-agent-state-file",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T06:53:17.000Z",
-   "excerpt": "検索キーワードを広げた日、案件が一度に242件増えました。精査の結果は「見込み」1件、「要確認」1件。 これを毎時回すには、前回どこまで読んだかと、まだ通知していない案件を、次の実行に引き継ぐ必要があります。この2つを、精査ジョブが毎回読み書きする Markdown（状態ファイル）に残しています。この記事は、その状態ファイルと差分処理の設計の話です。 クラウドワークスの新着案件を対象に、2段のパイプラインを運用しています。 収集側の話は前回の記事（監査の話）に書いたので、ここでは精査側——LLM エージェントを定時実行で回し続けるための設計——に絞ります。 登場人物は4つだけです。 GA..."
-  },
-  {
-   "title": "中小企業の情シスが Claude を全社で使い始めるまでにすること",
-   "link": "https://zenn.dev/orcado_tsubasa/articles/claude-team-rollout-for-it-admin",
-   "feedName": "Zenn 生成AI",
-   "lang": "ja",
-   "date": "2026-12-05T06:37:15.000Z",
-   "excerpt": "前回の記事「情シス向け AI導入チェックリスト：最低限押さえておきたい5つのポイント」では、AI を導入するときに社内で決めることをまとめました。 この記事では対象を Claude に絞り、中小企業の情シスが全社で使い始めるまでに何をするかを、順番に書きます。チャットとデスクトップアプリに加えて、開発で使う Claude Code も扱います。 中小企業なら、まず Team の契約から始めることを推奨します。 Claude の会社向けの契約には Team と Enterprise があります。Team の契約は 2 人から使え、作る人は会社のメールアドレスで登録します。 Team の契約..."
-  },
-  {
-   "title": "Quoting Lawrence Lessig",
-   "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "feedName": "Simon Willison",
-   "lang": "en",
-   "date": "2026-12-05T06:14:18.000Z",
-   "excerpt": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff. &mdash; Lawrence Lessig , Against AI-shaming Tags: lawrence-lessig , ai-ethics , ai"
-  },
-  {
-   "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも",
-   "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
-   "feedName": "ITmedia NEWS",
-   "lang": "ja",
-   "date": "2026-12-05T00:29:59.000Z",
-   "excerpt": "Google傘下のYouTubeは、人間のアーティスト保護に向け、完全AI生成楽曲を音楽サブスクリプションの収益分配対象から除外する取り組みを段階的に導入していると発表した。アーティストの歌声をAIで模倣したコンテンツを検出する業界初のツールも提供し、おすすめ表示でも人間による質の高い楽曲を優先する。"
-  },
-  {
-   "title": "Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表",
-   "link": "https://codezine.jp/article/detail/30584",
-   "feedName": "CodeZine",
-   "lang": "ja",
-   "date": "2026-12-05T00:00:00.000Z",
-   "excerpt": ""
   }
  ],
  "features": {
@@ -1025,9 +1203,9 @@
  },
  "publication": {
   "revision": 1,
-  "contentRevision": "98392abcba76453a7fa9c477d805fb0033a80b928ed94f889e3b2e3f1c7f36af",
+  "contentRevision": "230abf0943676d09853987686a1b90fce33be1a1265987e6f90ae4380f57b3f3",
   "textState": "ready",
-  "updatedAt": "2026-12-06T01:52:48.297Z",
+  "updatedAt": "2026-12-07T02:06:18.832Z",
   "audioByVoice": {}
  }
 }
